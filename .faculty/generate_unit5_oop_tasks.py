@@ -173,38 +173,45 @@ s.____()''',
 )
 cells_b += task_block(
     "**Task 2**\n\nWrite a Python program that demonstrates multiple and multilevel inheritance.\n\n**File:** `Unit-5B_Task-2_Multiple_Multilevel_Inheritance.py`",
-    "- Multilevel: `A → B → C` (grandchild uses both levels)\n"
-    "- Multiple: `class C(A, B):` combines two parents\n"
+    "- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)\n"
+    "- Multiple: `class Employee(Person, Job):` combines two parents\n"
     "- Call methods from each parent through the child",
-    '''# Multilevel
-class A:
-    def feature_a(self):
-        print("Feature A")
+    '''# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = ____
 
-class B(____):
-    def feature_b(self):
-        print("Feature B")
+class Employee(____):
+    def show_role(self):
+        print(self.name, "is an employee")
 
-class C(____):
-    def feature_c(self):
-        print("Feature C")
+class Manager(____):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
 
-# Multiple
-class Father:
-    def skill_f(self):
-        print("Father skill")
+mgr = Manager(____)  # e.g. "Srinivas"
+mgr.____()
+mgr.____("CSE")
 
-class Mother:
-    def skill_m(self):
-        print("Mother skill")
+# Multiple: Employee inherits Person and Job
+class Person:
+    def __init__(self, name):
+        self.name = name
 
-class Child(____, ____):
-    pass
+class Job:
+    def __init__(self, salary):
+        self.salary = salary
 
-obj = C()
-obj.feature_a(); obj.feature_b(); obj.feature_c()
-ch = Child()
-ch.____(); ch.____()''',
+class Employee(____, ____):
+    def __init__(self, name, salary):
+        Person.____(self, name)
+        Job.____(self, salary)
+
+    def details(self):
+        print(self.name, "earns", self.salary)
+
+emp = Employee(____, ____)  # e.g. "Srinivas", 50000
+emp.____()''',
 )
 cells_b += task_block(
     "**Task 3**\n\nWrite a Python program that demonstrates method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`",

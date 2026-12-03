@@ -347,8 +347,8 @@ Demonstrates both multiple inheritance and a multilevel chain.
 - Simple class hierarchies (no user input required)
 
 **Process**
-- Multilevel: `A → B → C` (grandchild uses both levels)
-- Multiple: `class C(A, B):` combines two parents
+- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)
+- Multiple: `class Employee(Person, Job):` combines two parents
 - Call methods from each parent through the child
 
 **Output**
@@ -359,42 +359,49 @@ Demonstrates both multiple inheritance and a multilevel chain.
 **Program structure** (fill in the blanks):
 
 ```python
-# Multilevel
-class A:
-    def feature_a(self):
-        print("Feature A")
+# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = ____
 
-class B(____):
-    def feature_b(self):
-        print("Feature B")
+class Employee(____):
+    def show_role(self):
+        print(self.name, "is an employee")
 
-class C(____):
-    def feature_c(self):
-        print("Feature C")
+class Manager(____):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
 
-# Multiple
-class Father:
-    def skill_f(self):
-        print("Father skill")
+mgr = Manager(____)  # e.g. "Srinivas"
+mgr.____()
+mgr.____("CSE")
 
-class Mother:
-    def skill_m(self):
-        print("Mother skill")
+# Multiple: Employee inherits Person and Job
+class Person:
+    def __init__(self, name):
+        self.name = name
 
-class Child(____, ____):
-    pass
+class Job:
+    def __init__(self, salary):
+        self.salary = salary
 
-obj = C()
-obj.feature_a(); obj.feature_b(); obj.feature_c()
-ch = Child()
-ch.____(); ch.____()
+class Employee(____, ____):
+    def __init__(self, name, salary):
+        Person.____(self, name)
+        Job.____(self, salary)
+
+    def details(self):
+        print(self.name, "earns", self.salary)
+
+emp = Employee(____, ____)  # e.g. "Srinivas", 50000
+emp.____()
 ```
 
 ### Example
 
 | Item | Details |
 |------|---------|
-| **Example output** | `Feature A` / `Feature B` / `Feature C`<br>`Father skill` / `Mother skill` |
+| **Example output** | `Srinivas is an employee`<br>`Srinivas manages CSE department`<br>`Srinivas earns 50000` |
 
 <a href="../../.faculty/solutions/n0u4vd.md" target="_blank" rel="noopener noreferrer">View solution</a> (try the task first)
 

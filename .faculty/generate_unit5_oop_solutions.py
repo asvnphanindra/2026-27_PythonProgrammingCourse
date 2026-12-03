@@ -147,45 +147,49 @@ s.show()
 s.show_course()'''),
         md("**Task 2**\n\nDemonstrate multiple and multilevel inheritance.\n\n**File:** `Unit-5B_Task-2_Multiple_Multilevel_Inheritance.py`"),
         code('''# Example solution: multilevel and multiple inheritance
-# Multilevel: A -> B -> C
-class A:
-    def feature_a(self):
-        print("Feature A")
+# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = name
 
 
-class B(A):
-    def feature_b(self):
-        print("Feature B")
+class Employee(Person):
+    def show_role(self):
+        print(self.name, "is an employee")
 
 
-class C(B):
-    def feature_c(self):
-        print("Feature C")
+class Manager(Employee):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
 
 
-# Multiple: Child inherits Father and Mother
-class Father:
-    def skill_f(self):
-        print("Father skill")
+mgr = Manager("Srinivas")
+mgr.show_role()
+mgr.department("CSE")
 
 
-class Mother:
-    def skill_m(self):
-        print("Mother skill")
+# Multiple: Employee inherits Person and Job
+class Person:
+    def __init__(self, name):
+        self.name = name
 
 
-class Child(Father, Mother):
-    pass
+class Job:
+    def __init__(self, salary):
+        self.salary = salary
 
 
-obj = C()
-obj.feature_a()
-obj.feature_b()
-obj.feature_c()
+class Employee(Person, Job):
+    def __init__(self, name, salary):
+        Person.__init__(self, name)
+        Job.__init__(self, salary)
 
-ch = Child()
-ch.skill_f()
-ch.skill_m()'''),
+    def details(self):
+        print(self.name, "earns", self.salary)
+
+
+emp = Employee("Srinivas", 50000)
+emp.details()'''),
         md("**Task 3**\n\nDemonstrate method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`"),
         code('''# Example solution: method overriding
 class Animal:
