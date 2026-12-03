@@ -173,27 +173,10 @@ s.____()''',
 )
 cells_b += task_block(
     "**Task 2**\n\nWrite a Python program that demonstrates multiple and multilevel inheritance.\n\n**File:** `Unit-5B_Task-2_Multiple_Multilevel_Inheritance.py`",
-    "- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)\n"
     "- Multiple: `class Employee(Person, Job):` combines two parents\n"
+    "- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)\n"
     "- Call methods from each parent through the child",
-    '''# Multilevel: Person -> Employee -> Manager
-class Person:
-    def __init__(self, name):
-        self.name = ____
-
-class Employee(____):
-    def show_role(self):
-        print(self.name, "is an employee")
-
-class Manager(____):
-    def department(self, dept):
-        print(self.name, "manages", dept, "department")
-
-mgr = Manager(____)  # e.g. "Srinivas"
-mgr.____()
-mgr.____("CSE")
-
-# Multiple: Employee inherits Person and Job
+    '''# Multiple: Employee inherits Person and Job
 class Person:
     def __init__(self, name):
         self.name = name
@@ -211,7 +194,24 @@ class Employee(____, ____):
         print(self.name, "earns", self.salary)
 
 emp = Employee(____, ____)  # e.g. "Srinivas", 50000
-emp.____()''',
+emp.____()
+
+# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = ____
+
+class Employee(____):
+    def show_role(self):
+        print(self.name, "is an employee")
+
+class Manager(____):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
+
+mgr = Manager(____)  # e.g. "Srinivas"
+mgr.____()
+mgr.____("CSE")''',
 )
 cells_b += task_block(
     "**Task 3**\n\nWrite a Python program that demonstrates method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`",

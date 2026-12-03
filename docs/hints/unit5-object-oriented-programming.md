@@ -347,8 +347,8 @@ Demonstrates both multiple inheritance and a multilevel chain.
 - Simple class hierarchies (no user input required)
 
 **Process**
-- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)
 - Multiple: `class Employee(Person, Job):` combines two parents
+- Multilevel: `Person → Employee → Manager` (grandchild uses both levels)
 - Call methods from each parent through the child
 
 **Output**
@@ -359,23 +359,6 @@ Demonstrates both multiple inheritance and a multilevel chain.
 **Program structure** (fill in the blanks):
 
 ```python
-# Multilevel: Person -> Employee -> Manager
-class Person:
-    def __init__(self, name):
-        self.name = ____
-
-class Employee(____):
-    def show_role(self):
-        print(self.name, "is an employee")
-
-class Manager(____):
-    def department(self, dept):
-        print(self.name, "manages", dept, "department")
-
-mgr = Manager(____)  # e.g. "Srinivas"
-mgr.____()
-mgr.____("CSE")
-
 # Multiple: Employee inherits Person and Job
 class Person:
     def __init__(self, name):
@@ -395,13 +378,30 @@ class Employee(____, ____):
 
 emp = Employee(____, ____)  # e.g. "Srinivas", 50000
 emp.____()
+
+# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = ____
+
+class Employee(____):
+    def show_role(self):
+        print(self.name, "is an employee")
+
+class Manager(____):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
+
+mgr = Manager(____)  # e.g. "Srinivas"
+mgr.____()
+mgr.____("CSE")
 ```
 
 ### Example
 
 | Item | Details |
 |------|---------|
-| **Example output** | `Srinivas is an employee`<br>`Srinivas manages CSE department`<br>`Srinivas earns 50000` |
+| **Example output** | `Srinivas earns 50000`<br>`Srinivas is an employee`<br>`Srinivas manages CSE department` |
 
 <a href="../../.faculty/solutions/n0u4vd.md" target="_blank" rel="noopener noreferrer">View solution</a> (try the task first)
 

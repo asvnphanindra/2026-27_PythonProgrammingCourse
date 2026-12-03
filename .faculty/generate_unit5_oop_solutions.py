@@ -146,28 +146,7 @@ s = Student("Anu", "Python")
 s.show()
 s.show_course()'''),
         md("**Task 2**\n\nDemonstrate multiple and multilevel inheritance.\n\n**File:** `Unit-5B_Task-2_Multiple_Multilevel_Inheritance.py`"),
-        code('''# Example solution: multilevel and multiple inheritance
-# Multilevel: Person -> Employee -> Manager
-class Person:
-    def __init__(self, name):
-        self.name = name
-
-
-class Employee(Person):
-    def show_role(self):
-        print(self.name, "is an employee")
-
-
-class Manager(Employee):
-    def department(self, dept):
-        print(self.name, "manages", dept, "department")
-
-
-mgr = Manager("Srinivas")
-mgr.show_role()
-mgr.department("CSE")
-
-
+        code('''# Example solution: multiple and multilevel inheritance
 # Multiple: Employee inherits Person and Job
 class Person:
     def __init__(self, name):
@@ -189,7 +168,28 @@ class Employee(Person, Job):
 
 
 emp = Employee("Srinivas", 50000)
-emp.details()'''),
+emp.details()
+
+
+# Multilevel: Person -> Employee -> Manager
+class Person:
+    def __init__(self, name):
+        self.name = name
+
+
+class Employee(Person):
+    def show_role(self):
+        print(self.name, "is an employee")
+
+
+class Manager(Employee):
+    def department(self, dept):
+        print(self.name, "manages", dept, "department")
+
+
+mgr = Manager("Srinivas")
+mgr.show_role()
+mgr.department("CSE")'''),
         md("**Task 3**\n\nDemonstrate method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`"),
         code('''# Example solution: method overriding
 class Animal:
