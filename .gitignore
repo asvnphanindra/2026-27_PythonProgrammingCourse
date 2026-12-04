@@ -7,3 +7,6 @@ tools/vscode-classroom-profile/
 
 # Local lecture/deck PDFs (keep out of the repo)
 *.pdf
+
+# Faculty-local eval question bank and generated sheets (not committed for now)
+.faculty/eval-tasks/
