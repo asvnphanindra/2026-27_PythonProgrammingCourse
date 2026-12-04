@@ -4,20 +4,23 @@ Demonstrate method overriding using inheritance.
 
 ```python
 # Example solution: method overriding
-class Animal:
-    def sound(self):
-        print("Some sound")
+class Shape:
+    def area(self):
+        print("Undefined")
 
 
-class Dog(Animal):
-    def sound(self):
-        print("Bark")
+class Square(Shape):
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        print("Square:", self.side * self.side)
 
 
-a = Animal()
-d = Dog()
-a.sound()
-d.sound()
+s1 = Shape()
+s2 = Square(4)
+s1.area()
+s2.area()
 ```
 
 [Back to hint](../../docs/hints/unit5-object-oriented-programming.md#unit-5b-task-3) · [Back to lab tasks](../../docs/lab-tasks/unit5-object-oriented-programming.md)

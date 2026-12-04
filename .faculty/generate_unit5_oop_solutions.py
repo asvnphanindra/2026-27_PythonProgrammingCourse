@@ -192,20 +192,23 @@ mgr.show_role()
 mgr.department("CSE")'''),
         md("**Task 3**\n\nDemonstrate method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`"),
         code('''# Example solution: method overriding
-class Animal:
-    def sound(self):
-        print("Some sound")
+class Shape:
+    def area(self):
+        print("Undefined")
 
 
-class Dog(Animal):
-    def sound(self):
-        print("Bark")
+class Square(Shape):
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        print("Square:", self.side * self.side)
 
 
-a = Animal()
-d = Dog()
-a.sound()
-d.sound()'''),
+s1 = Shape()
+s2 = Square(4)
+s1.area()
+s2.area()'''),
         md("**Task 4**\n\nDemonstrate polymorphism using method overriding.\n\n**File:** `Unit-5B_Task-4_Polymorphism_Method_Overriding.py`"),
         code('''# Example solution: polymorphism with method overriding
 class Shape:

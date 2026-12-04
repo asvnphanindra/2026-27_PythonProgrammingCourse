@@ -215,21 +215,24 @@ mgr.____("CSE")''',
 )
 cells_b += task_block(
     "**Task 3**\n\nWrite a Python program that demonstrates method overriding using inheritance.\n\n**File:** `Unit-5B_Task-3_Method_Overriding.py`",
-    "- Parent defines a method (for example `sound`)\n"
+    "- Parent defines a method (for example `area`)\n"
     "- Child defines the same method name with new behaviour\n"
     "- Optionally call parent version with `super().method()`",
-    '''class Animal:
-    def sound(self):
-        print(____)  # e.g. "Some sound"
+    '''class Shape:
+    def area(self):
+        print(____)  # e.g. "Undefined"
 
-class Dog(Animal):
-    def sound(self):
-        print(____)  # e.g. "Bark"
+class Square(____):
+    def __init__(self, side):
+        self.side = side
 
-a = Animal()
-d = Dog()
-a.____()
-d.____()  # overridden''',
+    def area(self):
+        print("Square:", self.side * ____)
+
+s1 = Shape()
+s2 = Square(____)  # e.g. 4
+s1.____()
+s2.____()  # overridden''',
 )
 cells_b += task_block(
     "**Task 4**\n\nWrite a Python program that demonstrates polymorphism using method overriding.\n\n**File:** `Unit-5B_Task-4_Polymorphism_Method_Overriding.py`",

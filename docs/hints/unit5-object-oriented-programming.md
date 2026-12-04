@@ -421,7 +421,7 @@ Child class redefines a method that already exists in the parent.
 - Optional values for parent/child objects
 
 **Process**
-- Parent defines a method (for example `display`)
+- Parent defines a method (for example `area`)
 - Child defines the same method name with new behaviour
 - Optionally call parent version with `super().method()`
 
@@ -433,25 +433,29 @@ Child class redefines a method that already exists in the parent.
 **Program structure** (fill in the blanks):
 
 ```python
-class Animal:
-    def sound(self):
-        print(____)  # e.g. "Some sound"
+class Shape:
+    def area(self):
+        print(____)  # e.g. "Undefined"
 
-class Dog(Animal):
-    def sound(self):
-        print(____)  # e.g. "Bark"
+class Square(____):
+    def __init__(self, side):
+        self.side = side
 
-a = Animal()
-d = Dog()
-a.____()
-d.____()  # overridden
+    def area(self):
+        print("Square:", self.side * ____)
+
+s1 = Shape()
+s2 = Square(____)  # e.g. 4
+s1.____()
+s2.____()  # overridden
 ```
 
 ### Example
 
 | Item | Details |
 |------|---------|
-| **Example output** | `Some sound`<br>`Bark` |
+| **Example input** | square side `4` |
+| **Example output** | `Undefined`<br>`Square: 16` |
 
 <a href="../../.faculty/solutions/o1v5we.md" target="_blank" rel="noopener noreferrer">View solution</a> (try the task first)
 
