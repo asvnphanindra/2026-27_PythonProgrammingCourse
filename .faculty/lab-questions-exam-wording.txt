@@ -1,0 +1,166 @@
+Lab questions — exam wording
+Numbers match lab-questions-extract.txt (1–115).
+Skipped: 1, 2, 3, 57, 64, 115.
+
+UNIT I: Computational Thinking and Python Fundamentals
+
+1. skipped
+2. skipped
+3. skipped
+4. Write a Python program to read a person's name as a string and age as an integer, then display both values.
+5. Write a Python program to read two numbers and display their sum.
+6. Write a Python program to read the number of pens as an integer and the price per pen as a floating-point value. Calculate the total cost and display the total cost together with the data types of the quantity, the price and the total cost.
+7. Write a Python program to read temperature in Celsius as a floating-point value, convert it to Fahrenheit using F = (C × 9/5) + 32, and display the Fahrenheit temperature.
+8. Write a Python program to read two integers, swap them without using a third variable, and display the values after swapping.
+9. Write a Python program to read the length and breadth of a rectangle as floating-point values and display its area and perimeter.
+10. Write a Python program to read two integers a and b and display their sum, difference, product, true division result, floor division result, remainder, and a raised to the power b.
+11. Write a Python program to read an integer and display True if the number is even and False if the number is odd (use the remainder operator).
+12. Write a Python program to read two integers and display the Boolean results of the comparisons greater than, less than, greater than or equal to, less than or equal to, equal to, and not equal to.
+13. Write a Python program to read a candidate's age and years of work experience as integers. Display "Eligible" if age is at least 18 and experience is at least 2; otherwise display "Not eligible".
+14. Write a Python program to read a word as a string and a character as a string of length 1. Display True if the character occurs in the word and False otherwise. Then display True if the character does not occur in the word and False otherwise.
+15. Write a Python program that creates two list variables that refer to the same list object, and a third list with the same elements but as a new object. Display the results of comparing the pairs using is and is not.
+16. Write a Python program to read three integers p, q and r. Evaluate and display the result of the expression p - q + r * 2. In one sentence, state the order in which the operators are applied.
+17. Write a Python program to read principal, time in years and rate of interest, calculate simple interest using SI = (principal × time_years × rate) / 100, and display the simple interest.
+18. Write a Python program to read principal, time in years and rate of interest. Calculate Amount = principal × (1 + rate/100) ** time_years and compound interest CI = Amount − principal. Display the amount and the compound interest.
+19. Write a Python program to read three integers a, b and c. Evaluate and display the results of a + b * c and (a + b) * c. In one sentence, state why the two results differ (if they do).
+20. Write a Python program to read a positive integer count and display the sum of the first count natural numbers using the formula count × (count + 1) / 2.
+21. For the problem of reading two numbers and displaying their sum: write the algorithm and draw the flowchart (in addition to any other answering scheme required by the question paper).
+
+UNIT II: Control Structures and Strings
+
+A. Conditional Statement Programs
+
+22. Write a Python program to read an integer and display "Positive" if it is greater than 0, "Negative" if it is less than 0, and "Zero" if it is equal to 0.
+23. Write a Python program to read three floating-point numbers and display the largest value among them using nested if.
+24. Write a Python program to read three floating-point numbers and display the smallest value among them using nested if.
+25. Write a Python program to read a year as an integer and display "Leap year" or "Not a leap year". A year is a leap year if it is divisible by 400, or divisible by 4 but not by 100.
+26. Write a Python program to read a person's age as an integer. Display "Eligible to vote" if age is at least 18; otherwise display "Not eligible to vote".
+27. Write a Python program to read an integer mark such that 0 ≤ mark ≤ 100. Display the grade: "A" if mark ≥ 90; "B" if 80 ≤ mark < 90; "C" if 70 ≤ mark < 80; otherwise "D".
+28. Write a Python program to read a positive integer and display whether it is prime. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself.
+29. Write a Python program to read three angles of a triangle as floating-point values in degrees. Display "Valid" if all angles are greater than 0 and their sum is 180; otherwise display "Invalid".
+
+B. Iterative Statement Programs
+
+30. Write a Python program to read a positive integer N and display all integers from 1 to N inclusive, one per line, using a for loop.
+31. Write a Python program to read an integer (use its absolute value for digit processing if required) and display the sum of the digits of its absolute value.
+32. Write a Python program to read a non-negative integer and display the integer obtained by reversing its decimal digits. Leading zeros in the reverse form need not be preserved (for example, 120 reversed is 21).
+33. Write a Python program to read a positive integer and display its multiplication table for multipliers 1 through 10 in the form: number × i = product for each i from 1 to 10.
+34. Write a Python program to read a non-negative integer and display its factorial, where 0! = 1 and n! = 1 × 2 × … × n for n ≥ 1.
+35. Write a Python program to read a positive integer N and display all prime numbers between 1 and N inclusive, one per line.
+36. Write a Python program to read a positive integer N, then read N integers, and display the largest among them.
+37. Write a Python program to read a positive integer N, then read N numbers as floating-point values, and display their sum and average.
+38. Write a Python program to read a positive integer N and display the first N terms of the Fibonacci sequence defined by F₁ = 0, F₂ = 1 and Fₖ = Fₖ₋₁ + Fₖ₋₂ for k ≥ 3.
+39. Write a Python program to read a positive integer and display whether it is an Armstrong number. For this question, assume a 3-digit number: it is Armstrong if the sum of the cubes of its digits equals the number.
+40. Write a Python program to read a non-negative integer and display whether it is a palindrome number (reads the same forwards and backwards; for example, 121).
+41. Write a Python program to read a positive integer and display its multiplication table for multipliers 1 through 10 using a while loop.
+42. Write a Python program to read a non-negative integer and display the number of digits in its decimal representation. The number 0 has one digit.
+43. Write a Python program that displays the integers from 1 to 10, but stops before displaying 8 (so 8 and later values are not displayed). Use a loop and a break statement.
+44. Write a Python program that displays every integer from 1 to 20 inclusive that is not a multiple of 3. Use a loop and a continue statement.
+45. Write a Python program that displays the integers from 1 to 10 subject to: the value 5 must not be displayed; display must stop when 8 is reached (8 itself is not displayed). The program must also contain exactly one use of the pass statement.
+
+C. Pattern Generation Programs
+
+46. Write a Python program to read a positive integer n and display a right-angled triangle of asterisks with n rows, where row i contains i asterisks separated by a single space. For n = 4:
+*
+* *
+* * *
+* * * *
+47. Write a Python program to read a positive integer n and display an inverted right-angled triangle of asterisks with n rows, where row 1 contains n asterisks and each next row has one fewer. Asterisks on a row are separated by a single space. For n = 4:
+* * * *
+* * *
+* *
+*
+48. Write a Python program to read a positive integer n and display a right-angled triangle of numbers with n rows in which row i contains the integers 1, 2, …, i separated by spaces. For n = 4:
+1
+1 2
+1 2 3
+1 2 3 4
+49. Write a Python program to read a positive odd integer n and display a diamond pattern of asterisks with n rows at the widest point (or the nearest standard diamond for n rows). Use a single space between asterisks on the same row. For n = 5 show a clear diamond of stars.
+50. Write a Python program to read a positive integer n and display the first n rows of Pascal's triangle. Entries on the same row must be separated by a single space. For n = 5:
+1
+1 1
+1 2 1
+1 3 3 1
+1 4 6 4 1
+51. Write a Python program to read a positive integer n and display Floyd's triangle with n rows (consecutive positive integers starting from 1; row i has i numbers). For n = 4:
+1
+2 3
+4 5 6
+7 8 9 10
+
+D. String Manipulation Programs
+
+52. Write a Python program to read a first name and a last name as strings. Display: (i) the concatenation of first name, a space, and last name; (ii) the first name repeated 3 times; (iii) the first three characters of the last name.
+53. Write a Python program to read a sentence as a string and display: (i) its length; (ii) the uppercase form; (iii) the lowercase form; (iv) the sentence after removing leading and trailing spaces; (v) the list of words obtained by splitting on spaces.
+54. Write a Python program to read a string and display "Palindrome" if it reads the same forwards and backwards (treat uppercase and lowercase as the same and ignore spaces); otherwise display "Not a palindrome".
+55. Write a Python program to read a string and display its reverse.
+56. Write a Python program to read a sentence and display four integers: the number of vowels, consonants, digit characters, and space characters. Vowels are a, e, i, o, u in either case. Consonants are other alphabetic characters.
+57. skipped
+58. Write a Python program to read a string and display each distinct non-space character together with its frequency of occurrence.
+59. Write a Python program to read two strings and display "Anagram" if they contain exactly the same characters with the same frequencies, ignoring letter case and spaces; otherwise display "Not an anagram".
+
+UNIT III: Lists, Tuples, Sets and Functions
+
+60. Write a Python program to read five integers into a list, display the list, and then display each element one per line by traversing the list.
+61. Write a Python program that starts with the list [10, 20, 30]. Append 40, insert 15 at index 1, remove 20, sort the list, reverse the list, and display the list after each operation.
+62. Write a Python program to read five integers into a list and display the largest and the smallest element.
+63. Write a Python program to read a positive integer n, then read n integers into a list, and display a new list with duplicates removed while preserving the order of first occurrence.
+64. skipped
+65. Given student = ("Anu", 101, 8.5), where the elements represent name, roll number and CGPA, write a Python program to display the tuple and then display each field separately using indexing.
+66. Given point1 = (2, 5) and point2 = (7, 1), write a Python program that displays: (i) the concatenation of the two tuples; (ii) the slice containing the last two elements of that concatenation; (iii) the unpacked values of point1 as two separate variables printed on one line.
+67. Write a Python program to read two integers, swap them using tuple unpacking, and display the values after swapping.
+68. Given scores = (18, 22, 15, 25), write a Python program that displays the maximum score and the minimum score.
+69. Given set_a = {"PY101", "MA102", "CS103"} and set_b = {"MA102", "CS103", "EN104"}, write a Python program that displays the union, the intersection, and the difference set_a − set_b.
+70. Write a Python program that starts with an empty set, adds the integers 1, 2 and 3, removes 2, attempts discard of 9 (which must not raise an error), and displays whether 3 is a member of the set and the final set.
+71. Given rolls = [11, 12, 11, 13, 12], write a Python program that converts the list to a set and displays the number of unique roll numbers.
+72. Define a function rectangle_area_perimeter(length, breadth) that returns the area and the perimeter of a rectangle. Write a Python program to read length and breadth as floating-point values, call the function, and display both results.
+73. Write a function power(base, exp=2) that returns base raised to the power exp. Call the function once as power(5) and once as power(2, 3), and display both returned values. Also call power using keyword arguments base=4, exp=3 and display the result.
+74. Write a function print_details(**kwargs) that displays each keyword argument name and its value on a separate line. Write a function add_all(*args) that returns the sum of all positional numeric arguments. Call print_details with at least two keyword arguments, call add_all with at least three numeric arguments, and display the returned sum.
+75. Write a Python program that uses a global integer variable named counter, initially 0. Define a function increment() that increases counter by 1. Call increment() three times and display counter. Separately, define a function shadow() that creates a local variable also named counter and assigns it 100; call shadow() and then display the global counter to show it is unchanged.
+76. Write a recursive function factorial(n) that returns n!, where 0! = 1 and n! = n × (n − 1)! for n ≥ 1. Read a non-negative integer n, call factorial(n), and display the result.
+77. The Fibonacci sequence is defined by F(0) = 0, F(1) = 1 and F(k) = F(k − 1) + F(k − 2) for k ≥ 2. Write a recursive function that returns F(n). Read a positive integer term_count and display F(0), F(1), …, F(term_count − 1).
+78. Write a recursive function gcd(a, b) that returns the greatest common divisor of non-negative integers a and b, where gcd(a, 0) = a and, for b > 0, gcd(a, b) = gcd(b, a mod b). Read a and b, call gcd(a, b), and display the result.
+79. Given numbers = [1, 2, 3, 4, 5, 6], write a Python program that uses filter with a lambda expression to retain the even numbers, then uses map with a lambda expression to square each retained number. Display the resulting list of squares. (Do not use reduce.)
+
+UNIT IV: Dictionaries, Exception Handling and File Handling
+
+80. Given grocery = {"rice": 60, "oil": 140, "sugar": 45}, write a Python program to read an item name and a quantity as an integer. If the item exists, display the payable amount as price × quantity; otherwise display "Item not found".
+81. Given phonebook = {"Anu": "9876500001", "Bala": "9876500002"}, write a Python program that updates Anu's number to "9999900001", then displays all keys, all values, and all key–value pairs. Also display the number for "Bala" using get, and remove "Bala" using pop, then display the dictionary.
+82. Write a Python program to read a sentence and display the frequency of each word using a dictionary (treat uppercase and lowercase as the same).
+83. Given student = {"name": "Anu", "marks": {"math": 88, "science": 92}}, write a Python program that displays the student name and the science marks using nested dictionary access.
+84. Given marks = {"Anu": 88, "Bala": 72, "Chitra": 95}, write a Python program that displays each student name and marks on a separate line by iterating through the dictionary.
+85. Given numbers = [1, 2, 3, 4, 5, 6], write a Python program that uses list comprehension to build and display: (i) a list of squares of all numbers; (ii) a list of only the even numbers.
+86. Given words = ["hi", "python", "lab", "code"], write a Python program that uses dictionary comprehension to build and display a dictionary mapping each word to its length.
+87. Given d1 = {"a": 1, "b": 2} and d2 = {"b": 3, "c": 4}, write a Python program that merges them into a new dictionary (values from d2 overwrite d1 for shared keys) and displays the result.
+88. Write a Python program that stores at least three student records in a dictionary where each key is a roll number and each value is another dictionary with keys name, marks and grade. Display all records, then read a roll number and display that student's record if it exists; otherwise display "Not found".
+89. Given students = [{"name": "Anu", "marks": 88}, {"name": "Bala", "marks": 72}, {"name": "Chitra", "marks": 95}], write a Python program that displays the list of dictionaries sorted in ascending order of marks.
+90. Write a Python program that creates a text file named notes.txt containing exactly three lines of text chosen by you, then reads notes.txt and displays its full contents.
+91. Write a Python program that writes at least five student names to a file named students.txt, one name per line.
+92. Write a Python program that creates a text file named notes.txt containing at least three lines, then reads the file and display: (i) the full contents; (ii) the number of lines; (iii) the number of words (whitespace-separated).
+93. Write a Python program that creates sample.txt with at least three lines of text, copies its entire contents into copy.txt, and displays a confirmation that the copy is complete.
+94. Write a Python program that creates story.txt containing text that includes the word "Python" at least twice, produces story_updated.txt in which every whole-word occurrence of "Python" is replaced by "Java", then displays the contents of both files.
+95. Write a Python program to read two values intended to be numbers and display the result of dividing the first by the second. If the input cannot be interpreted as a number, display a clear error message.
+96. Write a Python program that, given data = [10, 20, 30], reads an index and displays data[index]. If the input is not a valid integer, display a message that the index is not an integer. If the index is out of range, display a message that the index is out of range. Use separate except blocks.
+97. Write a Python program to read two numbers and display their quotient. Use try, except, else and finally so that: a clear error is shown on invalid input or division by zero; a success message is printed in else when no error occurs; and the line "Program finished." is always printed in finally.
+98. Write a Python program to read two values intended to be numbers and display the result of dividing the first by the second. Handle invalid numeric input and division by zero with clear messages. In all cases, after the attempt completes or fails, display "Program finished.".
+99. Write a Python program to read an integer age. If age < 0, raise a ValueError with the message "Invalid age". Catch this exception and display the exception message.
+100. Define a custom exception class InvalidMarkError. Write a Python program to read a mark as an integer and raises InvalidMarkError if the mark is not between 0 and 100 inclusive. Catch the exception and display its message.
+101. Write a Python program to repeatedly read an integer until the user enters a valid integer. Invalid entries must be caught with exception handling; when valid, display the integer and stop.
+
+UNIT V: Object-Oriented Programming
+(All OOP tasks use the BankAccount theme for consistency.)
+
+102. Define a class BankAccount with instance attributes owner and balance, and an instance method display() that shows owner and balance. Create one BankAccount object, assign values to owner and balance, display both attributes, and invoke display().
+103. Define a class BankAccount whose constructor initialises owner and balance. Define a method display() that shows owner and balance. Create a BankAccount for owner "Sita" with balance 1000 and invoke display().
+104. Define a class BankAccount with an instance method deposit(amount) that adds amount to that account's balance, a class method bank_name() that returns the string "Campus Bank", and a static method info() that returns the string "BankAccount helper". Create one account, call deposit, call both bank_name and info, and display suitable results.
+105. Define a class BankAccount with a public attribute owner, a protected attribute _branch_code, and a private attribute __balance. In the constructor set all three. Display owner and _branch_code from outside the class, and display the private balance using the name-mangled attribute.
+106. Define a class BankAccount with a private attribute __balance. Provide a getter method and a setter method for balance (setter must reject negative values with a clear message). Create an account, set a valid balance via the setter, display it via the getter, and attempt an invalid negative set that is rejected.
+107. Define a class BankAccount with attribute owner and method show() that displays the owner. Define a subclass SavingsAccount that adds attribute interest_rate and method show_rate() that displays the interest rate. Create a SavingsAccount object and invoke both show() and show_rate().
+108. Define a class BankAccount with at least one method, and a class LoanService with at least one different method. Define a class PremiumAccount that inherits from both BankAccount and LoanService. Create a PremiumAccount object and invoke one method inherited from BankAccount and one from LoanService. Separately, illustrate multilevel inheritance with BankAccount → SavingsAccount → SeniorSavingsAccount and one method call on a SeniorSavingsAccount object.
+109. Define a class BankAccount with a method withdraw(amount) that displays "Withdraw from BankAccount". Define a subclass CurrentAccount that overrides withdraw(amount) with a different message. Create one BankAccount and one CurrentAccount and invoke withdraw on each.
+110. Define a class BankAccount with a method details() that returns "Generic account". Define subclass SavingsAccount with attribute interest_rate and details() returning a string that includes the interest rate. Define subclass CurrentAccount with attribute overdraft_limit and details() returning a string that includes the overdraft limit. Place one SavingsAccount and one CurrentAccount in a list and display each object's details by iterating over the list.
+111. Define a class BankAccount with attributes owner and balance. Overload addition so that BankAccount + BankAccount returns a new BankAccount whose balance is the sum of the two balances (owner may be "Combined"). Overload __str__ so that printing an account shows owner and balance. Create two accounts and display their sum.
+112. Using the abc module, define an abstract class BankAccount with an abstract method account_type(). Define a concrete subclass SavingsAccount that implements account_type() and returns "Savings". Create SavingsAccount(...), display the account type, and in one or two sentences explain why BankAccount cannot be instantiated directly.
+113. Create a user-defined module named bank_utils.py that defines a function create_account(owner, balance) returning a BankAccount-like summary string such as "owner:balance". Write a separate main program that imports create_account, calls create_account("Sita", 1000), and displays the returned value. State the names of all files that must be submitted.
+114. Create a package named bankpackage containing: module account with a simple BankAccount helper function open_account(owner, balance) that returns a greeting string including owner; module interest with function simple_interest(principal, rate, time) that returns (principal × rate × time) / 100. Include the package initialisation file required by Python. Write a main program that imports and calls open_account("Anu", 500) and simple_interest(1000, 5, 2), displays both results, and briefly describes the folder layout of the package.
+115. skipped

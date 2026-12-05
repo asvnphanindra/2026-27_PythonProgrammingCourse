@@ -1,0 +1,135 @@
+
+--- page 1 ---
+UNIT I: Computational Thinking and Python Fundamentals  
+1. Install and configure Python environment; verify installation 
+2. Install and configure IDE (VS Code/PyCharm/Jupyter/IDLE) 
+3. Program to display "Hello World" and basic Python syntax 
+4. Program to accept user input and display output (name, age) 
+5. Program to read two numbers and display their sum 
+6. Program to demonstrate type conversion (int, float, string) 
+7. Program to convert temperature from Celsius to Fahrenheit 
+8. Program to swap two numbers without using a third variable 
+9. Program to calculate area and perimeter of a rectangle 
+10. Program to perform arithmetic operations (+, -, *, /, //, %, **) on two numbers 
+11. Program to check whether a number is even or odd (using % operator, print boolean 
+result) 
+12. Program to demonstrate relational operators (print comparison results) 
+13. Program to demonstrate logical operators (and, or, not) 
+14. Program to demonstrate membership operators (in, not in) 
+15. Program to demonstrate identity operators (is, is not) 
+16. Program to evaluate expressions using multiple operators 
+17. Program to calculate simple interest 
+18. Program to calculate compound interest 
+19. Program to demonstrate operator precedence and associativity 
+20. Program to find the sum of first N natural numbers using a formula 
+21. Draw a flowchart and write an algorithm for a simple problem (e.g., sum of two 
+numbers) 
+UNIT II: Control Structures and Strings 
+A. Conditional Statement Programs 
+22. Program to check whether a number is positive, negative, or zero 
+23. Program to find the largest of three numbers using nested if 
+24. Program to find the smallest of three numbers using nested if 
+25. Program to check whether a given year is a leap year 
+26. Program to check eligibility for voting using if-else 
+27. Program to assign grade to a student using elif ladder 
+28. Program to check whether a number is prime 
+29. Program to check whether a triangle is valid given its three angles 
+B. Iterative Statement Programs 
+30. Program to print numbers from 1 to N using for loop 
+31. Program to find the sum of digits of a number 
+32. Program to reverse a given number 
+33. Program to print the multiplication table of a number 
+34. Program to find the factorial of a number 
+35. Program to print all prime numbers between 1 and N 
+36. Program to find the largest number in a series of N numbers entered by the user 
+37. Program to find the sum and average of N numbers 
+38. Program to print Fibonacci series up to N terms 
+39. Program to check whether a number is an Armstrong number 
+40. Program to check whether a number is a palindrome 
+--- page 2 ---
+41. Program to display the multiplication table using while loop 
+42. Program to count the number of digits in a number 
+43. Program to demonstrate use of break statement in a loop 
+44. Program to demonstrate use of continue statement in a loop 
+45. Program to demonstrate use of pass statement in a loop 
+C. Pattern Generation Programs 
+46. Program to print a right-angled triangle pattern of stars 
+47. Program to print an inverted right-angled triangle pattern 
+48. Program to print a pyramid pattern of numbers 
+49. Program to print a diamond pattern of stars 
+50. Program to print Pascal's triangle 
+51. Program to print a number pattern (e.g., Floyd's triangle) 
+D. String Manipulation Programs 
+52. Program to demonstrate string creation and basic operations (concatenation, repetition, 
+slicing) 
+53. Program to demonstrate string methods (upper, lower, strip, split, join, replace, find) 
+54. Program to check whether a string is a palindrome 
+55. Program to reverse a string 
+56. Program to count vowels, consonants, digits and spaces in a string 
+57. Program to demonstrate string formatting (format(), f-strings, % operator) 
+58. Program to count the frequency of each character in a string 
+59. Program to check whether two strings are anagrams 
+UNIT III: Lists, Tuples, Sets and Functions 
+60. Program to create, traverse and display elements of a list 
+61. Program to perform list operations (insert, append, remove, sort, reverse) 
+62. Program to find the largest and smallest element in a list 
+63. Program to remove duplicate elements from a list 
+64. Program to perform matrix operations using nested lists 
+65. Program to create and access elements of a tuple 
+66. Program to demonstrate tuple operations (concatenation, slicing, unpacking) 
+67. Program to swap two variables using tuple unpacking 
+68. Program to find the maximum and minimum in a tuple 
+69. Program to demonstrate set creation and basic set operations (union, intersection, 
+difference) 
+70. Program to demonstrate set membership testing and methods (add, remove, discard) 
+71. Program to remove duplicates from a list using sets 
+72. Program to define and call a function with parameters and return values 
+73. Program to demonstrate default and keyword arguments in functions 
+74. Program to demonstrate variable-length arguments (*args, **kwargs) 
+75. Program to demonstrate local and global scope of variables 
+76. Program to find the factorial of a number using recursion 
+77. Program to generate Fibonacci series using recursion 
+78. Program to find the GCD of two numbers using recursion 
+79. Program to demonstrate lambda functions with map(), filter() and reduce() 
+UNIT IV: Dictionaries and Exception Handling 
+--- page 3 ---
+80. Program to create, access and update a dictionary 
+81. Program to demonstrate dictionary methods (keys, values, items, get, update, pop) 
+82. Program to count the frequency of words in a sentence using a dictionary 
+83. Program to create and access a nested dictionary 
+84. Program to iterate through a dictionary using loops 
+85. Program to demonstrate list comprehension (squares, filtering even numbers) 
+86. Program to demonstrate dictionary comprehension 
+87. Program to merge two dictionaries 
+88. Program to manage student records (name, marks, grade) using a dictionary 
+89. Program to sort a list of dictionaries based on a key 
+90. Program to read data from a text file and display its content 
+91. Program to write data to a text file 
+92. Program to count words, lines and characters in a text file 
+93. Program to copy content from one file to another 
+94. Program to search and replace a word in a text file 
+95. Program to demonstrate try-except block for handling exceptions 
+96. Program to handle multiple exceptions using multiple except blocks 
+97. Program to demonstrate try-except-else-finally blocks 
+98. Program to handle ZeroDivisionError and ValueError 
+99. Program to demonstrate raising exceptions using raise 
+100. Program to create and raise a custom exception 
+101. Program to validate user input using exception handling (robust input 
+program) 
+UNIT V: Object-Oriented Programming 
+102. Program to create a class and object, and access attributes/methods 
+103. Program to demonstrate constructor (init method) in a class 
+104. Program to demonstrate instance methods, class methods and static methods 
+105. Program to demonstrate encapsulation using private and protected attributes 
+106. Program to demonstrate getter and setter methods 
+107. Program to demonstrate single inheritance 
+108. Program to demonstrate multiple and multilevel inheritance 
+109. Program to demonstrate method overriding using inheritance 
+110. Program to demonstrate polymorphism using method overriding 
+111. Program to demonstrate operator overloading 
+112. Program to demonstrate abstraction using abstract classes (ABC module) 
+113. Program to create and import a user-defined module 
+114. Program to create a custom package with multiple modules 
+115. Mini application using OOP concepts (e.g., Library Management System / 
+Bank Account Management System) 
+ 
