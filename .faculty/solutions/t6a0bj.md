@@ -5,37 +5,40 @@ Create a custom package with multiple modules.
 **Package layout:**
 
 ```text
-mypackage/
+shapes/
   __init__.py
-  greetings.py
-  calc.py
+  circle.py
+  rectangle.py
 ```
 
-**`mypackage/greetings.py`:**
+**`shapes/circle.py`:**
 
 ```python
-def hello(name):
-    return f"Hello, {name}"
+def area(radius):
+    return 3.14 * radius * radius
 ```
 
-**`mypackage/calc.py`:**
+**`shapes/rectangle.py`:**
 
 ```python
-def add(a, b):
-    return a + b
+def area(length, width):
+    return length * width
 ```
 
-**`mypackage/__init__.py`:** (can be empty)
+**`shapes/__init__.py`:** (can be empty)
 
 **Main file** `Unit-5C_Task-3_Custom_Package.py`:
 
 ```python
 # Example solution: custom package with multiple modules
-from mypackage.greetings import hello
-from mypackage.calc import add
+from shapes import circle as circle_area
+from shapes import rectangle as rectangle_area
 
-print(hello("Anu"))
-print("Sum:", add(2, 3))
+c_area = circle_area.area(5)
+r_area = rectangle_area.area(3, 5)
+
+print("Circle Area:", c_area)
+print("Rectangle Area:", r_area)
 ```
 
 [Back to hint](../../docs/hints/unit5-object-oriented-programming.md#unit-5c-task-3) · [Back to lab tasks](../../docs/lab-tasks/unit5-object-oriented-programming.md)

@@ -298,25 +298,28 @@ import math_utils
 print("Sum:", math_utils.add(10, 5))'''),
         md(
             "**Task 3**\n\nCreate a custom package with multiple modules.\n\n"
-            "**Files:** `mypackage/` (`__init__.py`, `greetings.py`, `calc.py`) and "
+            "**Files:** `shapes/` (`__init__.py`, `circle.py`, `rectangle.py`) and "
             "`Unit-5C_Task-3_Custom_Package.py`\n\n"
             "Create the package files shown below, then run the main program."
         ),
-        code('''# mypackage/greetings.py
-def hello(name):
-    return f"Hello, {name}"'''),
-        code('''# mypackage/calc.py
-def add(a, b):
-    return a + b'''),
-        code('''# mypackage/__init__.py
+        code('''# shapes/circle.py
+def area(radius):
+    return 3.14 * radius * radius'''),
+        code('''# shapes/rectangle.py
+def area(length, width):
+    return length * width'''),
+        code('''# shapes/__init__.py
 # (can be empty)'''),
         code('''# Example solution: custom package with multiple modules
 # Unit-5C_Task-3_Custom_Package.py
-from mypackage.greetings import hello
-from mypackage.calc import add
+from shapes import circle as circle_area
+from shapes import rectangle as rectangle_area
 
-print(hello("Anu"))
-print("Sum:", add(2, 3))'''),
+c_area = circle_area.area(5)
+r_area = rectangle_area.area(3, 5)
+
+print("Circle Area:", c_area)
+print("Rectangle Area:", r_area)'''),
     ],
 )
 
