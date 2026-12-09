@@ -3,37 +3,47 @@
 Mini application using OOP concepts (Bank Account Management).
 
 ```python
-# Example solution: simple bank account mini application
+# Example solution: Bank Account Management (Encapsulation + Inheritance)
+
+# Parent class: holds common banking features
 class BankAccount:
-    def __init__(self, owner, balance=0):
-        self.owner = owner
-        self.__balance = balance
+    def __init__(self, name, balance):
+        self.name = name
+        self.__balance = balance  # kept private
 
     def deposit(self, amount):
-        if amount > 0:
-            self.__balance += amount
-            print("Deposited:", amount)
-        else:
-            print("Invalid deposit amount")
+        self.__balance = self.__balance + amount
+        print(self.name, "deposited", amount)
 
     def withdraw(self, amount):
-        if amount <= 0:
-            print("Invalid withdraw amount")
-        elif amount > self.__balance:
-            print("Insufficient balance")
+        if amount <= self.__balance:
+            self.__balance = self.__balance - amount
+            print(self.name, "withdrew", amount)
         else:
-            self.__balance -= amount
-            print("Withdrawn:", amount)
+            print("Insufficient balance")
 
-    def display(self):
-        print(f"Owner: {self.owner}, Balance: {self.__balance}")
+    def check_balance(self):
+        print(self.name, "balance:", self.__balance)
+
+    # Getter method: lets child classes safely read the private balance
+    def get_balance(self):
+        return self.__balance
 
 
-acc = BankAccount("Krishna", 1000)
-acc.display()
-acc.deposit(500)
-acc.withdraw(200)
-acc.display()
+# Child class: inherits deposit, withdraw, and check_balance from BankAccount
+class SavingsAccount(BankAccount):
+    # New method only for savings accounts
+    def calculate_interest(self):
+        interest = self.get_balance() * 0.05  # use parent's getter method (5% interest)
+        print("Interest:", interest)
+        return interest
+
+
+# Create a savings account and use both inherited and new methods
+savi = SavingsAccount("Ravi", 6000)
+savi.deposit(1000)         # inherited from BankAccount
+savi.calculate_interest()  # defined in SavingsAccount
+savi.check_balance()       # inherited from BankAccount
 ```
 
 > Students may instead implement a Library Management System with classes such as `Book` and `Library` (add / issue / return / list).

@@ -344,20 +344,45 @@ cells_d += task_block(
     "- Use encapsulation and methods for operations (deposit/withdraw, issue/return, etc.)\n"
     "- Provide a simple menu loop or a short scripted demo\n"
     "- Pick **one** theme (Library **or** Bank). Show create + at least two operations + display status",
-    '''class BankAccount:
-    def __init__(self, owner, balance=0):
-        self.owner = owner
-        self.____ = balance  # prefer private/protected balance
+    '''# Parent class: holds common banking features
+class BankAccount:
+    def __init__(self, name, balance):
+        self.name = name
+        self.____ = balance  # private attribute (starts with __)
 
     def deposit(self, amount):
-        ____
-    def withdraw(self, amount):
-        ____
-    def display(self):
-        ____
+        self.__balance = self.__balance + ____  # add deposit amount
+        print(self.name, "deposited", amount)
 
-# create account, deposit, withdraw, display
-# Example: create → deposit 500 → withdraw 200 → show balance''',
+    def withdraw(self, amount):
+        if amount <= self.____:  # check if enough balance is available
+            self.__balance = self.__balance - amount
+            print(self.name, "withdrew", amount)
+        else:
+            print("Insufficient balance")
+
+    def check_balance(self):
+        print(self.name, "balance:", self.____)  # display private balance
+
+    # Getter method: lets child classes safely read the private balance
+    def get_balance(self):
+        return self.____  # return private balance
+
+
+# Child class: inherits deposit, withdraw, and check_balance from the parent
+class SavingsAccount(____):  # parent class name
+    # New method only for savings accounts
+    def calculate_interest(self):
+        interest = self.____() * 0.05  # call parent's getter method (5% interest)
+        print("Interest:", interest)
+        return interest
+
+
+# Create a savings account and use both inherited and new methods
+savi = SavingsAccount("Ravi", ____)  # starting balance, e.g. 6000
+savi.deposit(1000)                   # inherited from BankAccount
+savi.calculate_interest()            # defined in SavingsAccount
+savi.check_balance()                 # inherited from BankAccount''',
 )
 save("Unit-5D_Mini_Application_Tasks.ipynb", "Unit 5D — Mini Application (Tasks)", cells_d)
 
