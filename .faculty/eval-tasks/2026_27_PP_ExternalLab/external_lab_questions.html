@@ -94,7 +94,7 @@
 Name: &lt;name&gt;<br>
 Age: &lt;age&gt;<br>
 Age next year: &lt;age_next_year&gt;<br>
-Birth year: &lt;birth_year&gt;</div>
+Birth year: &lt;birth_year&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -108,7 +108,7 @@ Birth year: &lt;birth_year&gt;</div>
 Sum: &lt;sum&gt;<br>
 Difference: &lt;difference&gt;<br>
 Product: &lt;product&gt;<br>
-Average: &lt;average&gt;</div>
+Average: &lt;average&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -122,7 +122,7 @@ Average: &lt;average&gt;</div>
 Total: &lt;total&gt;<br>
 Type of quantity: &lt;type of quantity&gt;<br>
 Type of price: &lt;type of price&gt;<br>
-Type of total: &lt;type of total&gt;</div>
+Type of total: &lt;type of total&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -133,7 +133,7 @@ Type of total: &lt;type of total&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">celsius</code>, read as a floating-point value. Convert it using <code class="py">fahrenheit = (celsius * 9 / 5) + 32</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Fahrenheit: &lt;fahrenheit&gt;</div>
+Fahrenheit: &lt;fahrenheit&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -144,7 +144,7 @@ Fahrenheit: &lt;fahrenheit&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as integers. Swap them without using a third named variable; tuple assignment is allowed. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly one line: <code class="py">After swap:</code>&nbsp;followed by a space, the new value of <code class="py">a</code>, a space, and the new value of <code class="py">b</code>.<br>
-After swap: &lt;a&gt; &lt;b&gt;</div>
+After swap: &lt;a&gt; &lt;b&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -156,7 +156,7 @@ After swap: &lt;a&gt; &lt;b&gt;</div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">length</code>&nbsp;and the second line is <code class="py">breadth</code>, both read as floating-point values. Compute area as <code class="py">length * breadth</code>&nbsp;and perimeter as <code class="py">2 * (length + breadth)</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Area: &lt;area&gt;<br>
-Perimeter: &lt;perimeter&gt;</div>
+Perimeter: &lt;perimeter&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -173,7 +173,7 @@ Product: &lt;a * b&gt;<br>
 Division: &lt;a / b&gt;<br>
 Floor division: &lt;a // b&gt;<br>
 Remainder: &lt;a % b&gt;<br>
-Power: &lt;a ** b&gt;</div>
+Power: &lt;a ** b&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -183,7 +183,8 @@ Power: &lt;a ** b&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Using the <code class="py">%</code>&nbsp;operator, the result is <code class="py">True</code>&nbsp;if <code class="py">n</code>&nbsp;is even and <code class="py">False</code>&nbsp;if <code class="py">n</code>&nbsp;is odd. Print only that Boolean value, exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Using the <code class="py">%</code>&nbsp;operator, decide whether <code class="py">n</code>&nbsp;is even. Print exactly one line:<br>
+Even: &lt;True if n is even, otherwise False&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -193,7 +194,14 @@ Power: &lt;a ** b&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as integers. Print six Boolean results, one per line, in this order: <code class="py">a &gt; b</code>, <code class="py">a &lt; b</code>, <code class="py">a &gt;= b</code>, <code class="py">a &lt;= b</code>, <code class="py">a == b</code>, and <code class="py">a != b</code>. Each line must be exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as integers. Print six lines, in this order:<br>
+a &gt; b: &lt;result&gt;<br>
+a &lt; b: &lt;result&gt;<br>
+a &gt;= b: &lt;result&gt;<br>
+a &lt;= b: &lt;result&gt;<br>
+a == b: &lt;result&gt;<br>
+a != b: &lt;result&gt;<br>
+Each result must be <code class="py">True</code>&nbsp;or <code class="py">False</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -203,7 +211,7 @@ Power: &lt;a ** b&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">age</code>&nbsp;and the second line is <code class="py">experience</code>, both read as integers. Print exactly <code class="py">Eligible</code>&nbsp;if <code class="py">age &gt;= 18</code>&nbsp;and <code class="py">experience &gt;= 2</code>; otherwise print exactly <code class="py">Not eligible</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">age</code>&nbsp;and the second line is <code class="py">experience</code>, both read as integers. If <code class="py">age &gt;= 18</code>&nbsp;and <code class="py">experience &gt;= 2</code>, print exactly <code class="py">Eligibility: Eligible</code>; otherwise print exactly <code class="py">Eligibility: Not eligible</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -213,7 +221,10 @@ Power: &lt;a ** b&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">word</code>, read as a string. The second line is <code class="py">ch</code>, read as a single character. Print <code class="py">ch in word</code>&nbsp;on the first line and <code class="py">ch not in word</code>&nbsp;on the second line. Each line must be exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">word</code>, read as a string. The second line is <code class="py">ch</code>, read as a single character. Print exactly:<br>
+In word: &lt;ch in word&gt;<br>
+Not in word: &lt;ch not in word&gt;<br>
+Each result must be <code class="py">True</code>&nbsp;or <code class="py">False</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -223,11 +234,11 @@ Power: &lt;a ** b&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">This program takes no input. Create <code class="py">a = [1, 2, 3]</code>, set <code class="py">b = a</code>, and set <code class="py">c = [1, 2, 3]</code>. Print four Boolean results, one per line, in this order: <code class="py">a is b</code>, <code class="py">a is c</code>, <code class="py">a is not b</code>, and <code class="py">a is not c</code>. The expected output is:<br>
-True<br>
-False<br>
-False<br>
-True</div>
+  <div class="text">This program takes no input. Create <code class="py">a = [1, 2, 3]</code>, set <code class="py">b = a</code>, and set <code class="py">c = [1, 2, 3]</code>. Print exactly:<br>
+a is b: True<br>
+a is c: False<br>
+a is not b: False<br>
+a is not c: True Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -237,7 +248,7 @@ True</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">p</code>, the second line is <code class="py">q</code>, and the third line is <code class="py">r</code>, each read as an integer. Evaluate <code class="py">p - q + r * 2</code>&nbsp;and print the result on the first line using Python&#x27;s default <code class="py">print</code>&nbsp;form. On the second line, print exactly: Multiplication is performed before subtraction and addition.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">p</code>, the second line is <code class="py">q</code>, and the third line is <code class="py">r</code>, each read as an integer. Evaluate <code class="py">p - q + r * 2</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the result on the first line as <code class="py">Result: &lt;value&gt;</code>. On the second line, print exactly: Multiplication is performed before subtraction and addition. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -248,7 +259,7 @@ True</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">principal</code>, the second line is <code class="py">time_years</code>, and the third line is <code class="py">rate</code>, each read as a floating-point value. Compute <code class="py">SI = (principal * time_years * rate) / 100</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Simple interest: &lt;SI&gt;</div>
+Simple interest: &lt;SI&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -260,7 +271,7 @@ Simple interest: &lt;SI&gt;</div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">principal</code>, the second line is <code class="py">time_years</code>, and the third line is <code class="py">rate</code>, each read as a floating-point value. Compute <code class="py">Amount = principal * (1 + rate / 100) ** time_years</code>&nbsp;and <code class="py">CI = Amount - principal</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Amount: &lt;Amount&gt;<br>
-Compound interest: &lt;CI&gt;</div>
+Compound interest: &lt;CI&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -270,7 +281,10 @@ Compound interest: &lt;CI&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as an integer. Print <code class="py">a + b * c</code>&nbsp;on the first line and <code class="py">(a + b) * c</code>&nbsp;on the second line, using Python&#x27;s default <code class="py">print</code>&nbsp;form. On the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as an integer. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print:<br>
+Without parentheses: &lt;a + b * c&gt;<br>
+With parentheses: &lt;(a + b) * c&gt;<br>
+On the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -281,7 +295,7 @@ Compound interest: &lt;CI&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Compute the sum of the first <code class="py">n</code>&nbsp;natural numbers using <code class="py">n * (n + 1) / 2</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Sum: &lt;result&gt;</div>
+Sum: &lt;result&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -293,7 +307,7 @@ Sum: &lt;result&gt;</div>
   <p class="desc">Square and cube of a read integer.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Square: &lt;n * n&gt;<br>
-Cube: &lt;n * n * n&gt;</div>
+Cube: &lt;n * n * n&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -305,7 +319,7 @@ Cube: &lt;n * n * n&gt;</div>
   <p class="desc">Area and circumference of a circle using pi = 3.14.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">radius</code>, read as a floating-point value. Use <code class="py">pi = 3.14</code>. Compute <code class="py">area = pi * radius * radius</code>&nbsp;and <code class="py">circumference = 2 * pi * radius</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Area: &lt;area&gt;<br>
-Circumference: &lt;circumference&gt;</div>
+Circumference: &lt;circumference&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -316,7 +330,7 @@ Circumference: &lt;circumference&gt;</div>
   </header>
   <p class="desc">Average of three floating-point numbers.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as a floating-point value. Compute <code class="py">average = (a + b + c) / 3</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Average: &lt;average&gt;</div>
+Average: &lt;average&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -328,7 +342,7 @@ Average: &lt;average&gt;</div>
   <p class="desc">Convert total minutes into hours and leftover minutes.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">total_minutes</code>, read as a non-negative integer. Compute <code class="py">hours = total_minutes // 60</code>&nbsp;and <code class="py">minutes = total_minutes % 60</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Hours: &lt;hours&gt;<br>
-Minutes: &lt;minutes&gt;</div>
+Minutes: &lt;minutes&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -340,7 +354,7 @@ Minutes: &lt;minutes&gt;</div>
   <p class="desc">Area and perimeter of a square.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">side</code>, read as a floating-point value. Compute area as <code class="py">side * side</code>&nbsp;and perimeter as <code class="py">4 * side</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Area: &lt;area&gt;<br>
-Perimeter: &lt;perimeter&gt;</div>
+Perimeter: &lt;perimeter&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -351,7 +365,7 @@ Perimeter: &lt;perimeter&gt;</div>
   </header>
   <p class="desc">Convert kilometres to metres.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">km</code>, read as a floating-point value. Compute <code class="py">metres = km * 1000</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Metres: &lt;metres&gt;</div>
+Metres: &lt;metres&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -361,7 +375,7 @@ Metres: &lt;metres&gt;</div>
     <span class="meta">Python fundamentals</span>
   </header>
   <p class="desc">Logical AND, OR and NOT on two Boolean values.</p>
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">p</code>&nbsp;and the second line is <code class="py">q</code>. Each line is exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>. Convert each input with <code class="py">input() == &quot;True&quot;</code>. Print three Boolean results, one per line, in this order: <code class="py">p and q</code>, <code class="py">p or q</code>, and <code class="py">not p</code>. Each line must be exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">p</code>&nbsp;and the second line is <code class="py">q</code>. Each line is exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>. Convert each input with <code class="py">input() == &quot;True&quot;</code>. Print three Boolean results, one per line, in this order: <code class="py">p and q</code>, <code class="py">p or q</code>, and <code class="py">not p</code>. Each line must be exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -372,7 +386,7 @@ Metres: &lt;metres&gt;</div>
   </header>
   <p class="desc">Last decimal digit of a non-negative integer.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. The last digit is <code class="py">n % 10</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Last digit: &lt;digit&gt;</div>
+Last digit: &lt;digit&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -383,7 +397,7 @@ Last digit: &lt;digit&gt;</div>
   </header>
   <p class="desc">Convert Fahrenheit temperature to Celsius.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">fahrenheit</code>, read as a floating-point value. Convert it using <code class="py">celsius = (fahrenheit - 32) * 5 / 9</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Celsius: &lt;celsius&gt;</div>
+Celsius: &lt;celsius&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -394,7 +408,7 @@ Celsius: &lt;celsius&gt;</div>
   </header>
   <p class="desc">Volume of a cube from its side length.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">side</code>, read as a floating-point value. Compute volume as <code class="py">side * side * side</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Volume: &lt;volume&gt;</div>
+Volume: &lt;volume&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -405,7 +419,7 @@ Volume: &lt;volume&gt;</div>
   </header>
   <p class="desc">ASCII code of a single input character.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">ch</code>, read as a single character. Print exactly:<br>
-ASCII: &lt;ord(ch)&gt;</div>
+ASCII: &lt;ord(ch)&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -417,7 +431,7 @@ ASCII: &lt;ord(ch)&gt;</div>
   <p class="desc">Round a floating-point number to two decimal places.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">value</code>, read as a floating-point number. Print exactly:<br>
 Rounded: &lt;round(value, 2)&gt;<br>
-Use Python&#x27;s default <code class="py">print</code>&nbsp;form for the rounded value. Do not print any extra text.</div>
+Use Python&#x27;s default <code class="py">print</code>&nbsp;form for the rounded value. Do not print any extra text. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -428,7 +442,7 @@ Use Python&#x27;s default <code class="py">print</code>&nbsp;form for the rounde
   </header>
   <p class="desc">Absolute difference of two integers.</p>
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as integers. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Absolute difference: &lt;abs(a - b)&gt;</div>
+Absolute difference: &lt;abs(a - b)&gt; Print every output line using an f-string.</div>
 </article><h2 class="unit">Unit II</h2>
 <article class="q">
   <header>
@@ -438,7 +452,7 @@ Absolute difference: &lt;abs(a - b)&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Print exactly <code class="py">Positive</code>&nbsp;if <code class="py">n &gt; 0</code>, <code class="py">Negative</code>&nbsp;if <code class="py">n &lt; 0</code>, and <code class="py">Zero</code>&nbsp;if <code class="py">n == 0</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Print exactly <code class="py">Sign: Positive</code>&nbsp;if <code class="py">n &gt; 0</code>, <code class="py">Sign: Negative</code>&nbsp;if <code class="py">n &lt; 0</code>, and <code class="py">Sign: Zero</code>&nbsp;if <code class="py">n == 0</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -449,7 +463,7 @@ Absolute difference: &lt;abs(a - b)&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as a floating-point value. Using nested <code class="py">if</code>&nbsp;statements, find the largest value. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Largest: &lt;value&gt;</div>
+Largest: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -460,7 +474,7 @@ Largest: &lt;value&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as a floating-point value. Using nested <code class="py">if</code>&nbsp;statements, find the smallest value. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Smallest: &lt;value&gt;</div>
+Smallest: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -470,7 +484,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">year</code>, read as an integer. Print exactly <code class="py">Leap year</code>&nbsp;if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly <code class="py">Not a leap year</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">year</code>, read as an integer. Print exactly <code class="py">Result: Leap year</code>&nbsp;if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly <code class="py">Result: Not a leap year</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -480,7 +494,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">age</code>, read as an integer. Print exactly <code class="py">Eligible to vote</code>&nbsp;if <code class="py">age &gt;= 18</code>; otherwise print exactly <code class="py">Not eligible to vote</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">age</code>, read as an integer. Print exactly <code class="py">Result: Eligible to vote</code>&nbsp;if <code class="py">age &gt;= 18</code>; otherwise print exactly <code class="py">Result: Not eligible to vote</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -490,7 +504,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">mark</code>, read as an integer. Assume <code class="py">0 &lt;= mark &lt;= 100</code>. Print exactly one grade letter: <code class="py">A</code>&nbsp;if <code class="py">mark &gt;= 90</code>; <code class="py">B</code>&nbsp;if <code class="py">80 &lt;= mark &lt; 90</code>; <code class="py">C</code>&nbsp;if <code class="py">70 &lt;= mark &lt; 80</code>; otherwise <code class="py">D</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">mark</code>, read as an integer. Assume <code class="py">0 &lt;= mark &lt;= 100</code>. Print exactly one line <code class="py">Grade: &lt;letter&gt;</code>: <code class="py">A</code>&nbsp;if <code class="py">mark &gt;= 90</code>; <code class="py">B</code>&nbsp;if <code class="py">80 &lt;= mark &lt; 90</code>; <code class="py">C</code>&nbsp;if <code class="py">70 &lt;= mark &lt; 80</code>; otherwise <code class="py">D</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -500,7 +514,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Print exactly <code class="py">Prime</code>&nbsp;if <code class="py">n</code>&nbsp;is a prime number; otherwise print exactly <code class="py">Not prime</code>. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore <code class="py">1</code>&nbsp;is <code class="py">Not prime</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Print exactly <code class="py">Result: Prime</code>&nbsp;if <code class="py">n</code>&nbsp;is a prime number; otherwise print exactly <code class="py">Result: Not prime</code>. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore <code class="py">1</code>&nbsp;prints <code class="py">Result: Not prime</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -510,7 +524,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Conditional statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as a floating-point angle in degrees. Print exactly <code class="py">Valid</code>&nbsp;if all angles are greater than 0 and <code class="py">a + b + c == 180</code>; otherwise print exactly <code class="py">Invalid</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>, the second line is <code class="py">b</code>, and the third line is <code class="py">c</code>, each read as a floating-point angle in degrees. Print exactly <code class="py">Triangle: Valid</code>&nbsp;if all angles are greater than 0 and <code class="py">a + b + c == 180</code>; otherwise print exactly <code class="py">Triangle: Invalid</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -520,7 +534,7 @@ Smallest: &lt;value&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Using a <code class="py">for</code>&nbsp;loop, print all integers from 1 to <code class="py">N</code>&nbsp;inclusive, one per line, with no other text.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Using a <code class="py">for</code>&nbsp;loop, print all integers from 1 to <code class="py">N</code>&nbsp;inclusive, one per line, as <code class="py">Number: &lt;value&gt;</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -531,7 +545,7 @@ Smallest: &lt;value&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as an integer. Using the absolute value of <code class="py">n</code>, compute the sum of its decimal digits. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Digit sum: &lt;sum&gt;</div>
+Digit sum: &lt;sum&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -542,7 +556,7 @@ Digit sum: &lt;sum&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Form the integer obtained by reversing its decimal digits. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Reversed: &lt;value&gt;</div>
+Reversed: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -552,9 +566,9 @@ Reversed: &lt;value&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Print its multiplication table for multipliers 1 through 10, one line each. Each line must be <code class="py">&lt;n&gt; x &lt;i&gt; = &lt;product&gt;</code>, with one space on each side of <code class="py">x</code>&nbsp;and of <code class="py">=</code>. For <code class="py">n = 3</code>, the first two lines are:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Print its multiplication table for multipliers 1 through 10, one line each, as <code class="py">&lt;n&gt; x &lt;i&gt; = &lt;product&gt;</code>. For <code class="py">n = 3</code>, the first two lines are:<br>
 3 x 1 = 3<br>
-3 x 2 = 6</div>
+3 x 2 = 6 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -565,7 +579,7 @@ Reversed: &lt;value&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Compute the factorial, where <code class="py">0! = 1</code>&nbsp;and <code class="py">n! = 1 * 2 * ... * n</code>&nbsp;for <code class="py">n &gt;= 1</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Factorial: &lt;value&gt;</div>
+Factorial: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -575,7 +589,7 @@ Factorial: &lt;value&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Print all prime numbers between 1 and <code class="py">N</code>&nbsp;inclusive, one per line, in increasing order. Do not print <code class="py">1</code>. If there is no prime in that range, print nothing.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Print all prime numbers between 1 and <code class="py">N</code>&nbsp;inclusive, in increasing order, one per line, as <code class="py">Prime: &lt;value&gt;</code>. Do not print <code class="py">1</code>. If there is no prime in that range, print exactly <code class="py">Prime: none</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -586,7 +600,7 @@ Factorial: &lt;value&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is a positive integer <code class="py">N</code>. The next <code class="py">N</code>&nbsp;lines are integers. Find the largest among those <code class="py">N</code>&nbsp;integers. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Largest: &lt;value&gt;</div>
+Largest: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -598,7 +612,7 @@ Largest: &lt;value&gt;</div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is a positive integer <code class="py">N</code>. The next <code class="py">N</code>&nbsp;lines are floating-point numbers. Compute their sum and average. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Sum: &lt;sum&gt;<br>
-Average: &lt;average&gt;</div>
+Average: &lt;average&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -608,12 +622,12 @@ Average: &lt;average&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Print the first <code class="py">N</code>&nbsp;terms of the Fibonacci sequence, one per line, using <code class="py">F1 = 0</code>, <code class="py">F2 = 1</code>, and each later term equal to the sum of the two preceding terms. For <code class="py">N = 1</code>, print only <code class="py">0</code>. For <code class="py">N = 5</code>, the output is:<br>
-0<br>
-1<br>
-1<br>
-2<br>
-3</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">N</code>. Print the first <code class="py">N</code>&nbsp;terms of the Fibonacci sequence, using <code class="py">F1 = 0</code>, <code class="py">F2 = 1</code>, and each later term equal to the sum of the two preceding terms. Print one line per term as <code class="py">Term &lt;k&gt;: &lt;value&gt;</code>, where <code class="py">k</code>&nbsp;starts at 1. For <code class="py">N = 5</code>, the output is:<br>
+Term 1: 0<br>
+Term 2: 1<br>
+Term 3: 1<br>
+Term 4: 2<br>
+Term 5: 3 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -623,7 +637,7 @@ Average: &lt;average&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive 3-digit integer. Print exactly <code class="py">Armstrong</code>&nbsp;if the sum of the cubes of its digits equals <code class="py">n</code>; otherwise print exactly <code class="py">Not Armstrong</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive 3-digit integer. Print exactly <code class="py">Result: Armstrong</code>&nbsp;if the sum of the cubes of its digits equals <code class="py">n</code>; otherwise print exactly <code class="py">Result: Not Armstrong</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -633,7 +647,7 @@ Average: &lt;average&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Print exactly <code class="py">Palindrome</code>&nbsp;if the decimal digits read the same forwards and backwards; otherwise print exactly <code class="py">Not a palindrome</code>. A single-digit number is a palindrome. <code class="py">121</code>&nbsp;is a palindrome. <code class="py">120</code>&nbsp;is not.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Print exactly <code class="py">Result: Palindrome</code>&nbsp;if the decimal digits read the same forwards and backwards; otherwise print exactly <code class="py">Result: Not a palindrome</code>. A single-digit number is a palindrome. <code class="py">121</code>&nbsp;is a palindrome. <code class="py">120</code>&nbsp;is not. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -643,9 +657,9 @@ Average: &lt;average&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Using a <code class="py">while</code>&nbsp;loop, print its multiplication table for multipliers 1 through 10, one line each. Each line must be <code class="py">&lt;n&gt; x &lt;i&gt; = &lt;product&gt;</code>, with one space on each side of <code class="py">x</code>&nbsp;and of <code class="py">=</code>. For <code class="py">n = 3</code>, the first two lines are:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a positive integer. Using a <code class="py">while</code>&nbsp;loop, print its multiplication table for multipliers 1 through 10, one line each, as <code class="py">&lt;n&gt; x &lt;i&gt; = &lt;product&gt;</code>. For <code class="py">n = 3</code>, the first two lines are:<br>
 3 x 1 = 3<br>
-3 x 2 = 6</div>
+3 x 2 = 6 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -656,7 +670,7 @@ Average: &lt;average&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Count how many decimal digits it has. <code class="py">1205</code>&nbsp;has <code class="py">4</code>&nbsp;digits, and <code class="py">0</code>&nbsp;has <code class="py">1</code>&nbsp;digit. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Digits: &lt;count&gt;</div>
+Digits: &lt;count&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -666,14 +680,14 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">This program takes no input. Display the integers from 1 to 10, but stop before displaying 8, using a loop and <code class="py">break</code>. Print one number per line and no other text. Expected output:<br>
-1<br>
-2<br>
-3<br>
-4<br>
-5<br>
-6<br>
-7</div>
+  <div class="text">This program takes no input. Display the integers from 1 to 10, but stop before displaying 8, using a loop and <code class="py">break</code>. Print one line per displayed number as <code class="py">Number: &lt;value&gt;</code>. Expected output:<br>
+Number: 1<br>
+Number: 2<br>
+Number: 3<br>
+Number: 4<br>
+Number: 5<br>
+Number: 6<br>
+Number: 7 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -683,21 +697,21 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">This program takes no input. Display every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and <code class="py">continue</code>. Print one number per line and no other text. Expected output:<br>
-1<br>
-2<br>
-4<br>
-5<br>
-7<br>
-8<br>
-10<br>
-11<br>
-13<br>
-14<br>
-16<br>
-17<br>
-19<br>
-20</div>
+  <div class="text">This program takes no input. Display every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and <code class="py">continue</code>. Print one line per displayed number as <code class="py">Number: &lt;value&gt;</code>. Expected output:<br>
+Number: 1<br>
+Number: 2<br>
+Number: 4<br>
+Number: 5<br>
+Number: 7<br>
+Number: 8<br>
+Number: 10<br>
+Number: 11<br>
+Number: 13<br>
+Number: 14<br>
+Number: 16<br>
+Number: 17<br>
+Number: 19<br>
+Number: 20 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -707,13 +721,13 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Iterative statements</span>
   </header>
   
-  <div class="text">This program takes no input. Loop from 1 to 10. Skip <code class="py">5</code>&nbsp;using <code class="py">continue</code>. Stop before <code class="py">8</code>&nbsp;using <code class="py">break</code>, so do not print <code class="py">8</code>&nbsp;or any later number. Include exactly one <code class="py">pass</code>&nbsp;statement. Print one number per line and no other text. Expected output:<br>
-1<br>
-2<br>
-3<br>
-4<br>
-6<br>
-7</div>
+  <div class="text">This program takes no input. Loop from 1 to 10. Skip <code class="py">5</code>&nbsp;using <code class="py">continue</code>. Stop before <code class="py">8</code>&nbsp;using <code class="py">break</code>, so do not print <code class="py">8</code>&nbsp;or any later number. Include exactly one <code class="py">pass</code>&nbsp;statement. Print one line per displayed number as <code class="py">Number: &lt;value&gt;</code>. Expected output:<br>
+Number: 1<br>
+Number: 2<br>
+Number: 3<br>
+Number: 4<br>
+Number: 6<br>
+Number: 7 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -723,11 +737,11 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print a right-angled triangle of stars. Row <code class="py">i</code>&nbsp;contains <code class="py">i</code>&nbsp;stars separated by a single space, with no leading or trailing spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print a right-angled triangle of stars. Row <code class="py">i</code>&nbsp;contains <code class="py">i</code>&nbsp;stars separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For <code class="py">n = 4</code>, the expected output is:<br>
 *<br>
 * *<br>
 * * *<br>
-* * * *</div>
+* * * * Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -737,11 +751,11 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print an inverted right-angled triangle of stars. The first row contains <code class="py">n</code>&nbsp;stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print an inverted right-angled triangle of stars. The first row contains <code class="py">n</code>&nbsp;stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For <code class="py">n = 4</code>, the expected output is:<br>
 * * * *<br>
 * * *<br>
 * *<br>
-*</div>
+* Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -751,11 +765,11 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print a number pyramid of <code class="py">n</code>&nbsp;rows. Row <code class="py">i</code>&nbsp;contains the integers <code class="py">1</code>&nbsp;to <code class="py">i</code>, separated by single spaces, and is preceded by exactly <code class="py">n - i</code>&nbsp;leading spaces. There are no trailing spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print a number pyramid of <code class="py">n</code>&nbsp;rows. Row <code class="py">i</code>&nbsp;contains the integers <code class="py">1</code>&nbsp;to <code class="py">i</code>, separated by single spaces, and is preceded by exactly <code class="py">n - i</code>&nbsp;leading spaces. There are no trailing spaces. Print each row as a formatted string. For <code class="py">n = 4</code>, the expected output is:<br>
 &nbsp;&nbsp;&nbsp;1<br>
 &nbsp;&nbsp;1 2<br>
 &nbsp;1 2 3<br>
-1 2 3 4</div>
+1 2 3 4 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -765,12 +779,12 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive odd integer <code class="py">n</code>. Print a diamond whose row widths, in stars, are <code class="py">1, 2, ..., (n + 1) // 2, ..., 2, 1</code>. Stars on the same row are separated by a single space. Row <code class="py">k</code>&nbsp;is preceded by leading spaces so that the widest row has no leading spaces. There are no trailing spaces. For <code class="py">n = 5</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive odd integer <code class="py">n</code>. Print a diamond whose row widths, in stars, are <code class="py">1, 2, ..., (n + 1) // 2, ..., 2, 1</code>. Stars on the same row are separated by a single space. The widest row has no leading spaces; other rows are centred with leading spaces. There are no trailing spaces. Print each row as a formatted string. For <code class="py">n = 5</code>, the expected output is:<br>
 &nbsp;&nbsp;*<br>
 &nbsp;* *<br>
 * * *<br>
 &nbsp;* *<br>
-&nbsp;&nbsp;*</div>
+&nbsp;&nbsp;* Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -780,12 +794,12 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print the first <code class="py">n</code>&nbsp;rows of Pascal&#x27;s triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. For <code class="py">n = 5</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print the first <code class="py">n</code>&nbsp;rows of Pascal&#x27;s triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For <code class="py">n = 5</code>, the expected output is:<br>
 1<br>
 1 1<br>
 1 2 1<br>
 1 3 3 1<br>
-1 4 6 4 1</div>
+1 4 6 4 1 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -795,11 +809,11 @@ Digits: &lt;count&gt;</div>
     <span class="meta">Pattern generation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print Floyd&#x27;s triangle with <code class="py">n</code>&nbsp;rows. Consecutive positive integers start from 1. Row <code class="py">i</code>&nbsp;has <code class="py">i</code>&nbsp;numbers separated by single spaces, with no leading or trailing spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Print Floyd&#x27;s triangle with <code class="py">n</code>&nbsp;rows. Consecutive positive integers start from 1. Row <code class="py">i</code>&nbsp;has <code class="py">i</code>&nbsp;numbers separated by single spaces, with no leading or trailing spaces. Print each row as a formatted string. For <code class="py">n = 4</code>, the expected output is:<br>
 1<br>
 2 3<br>
 4 5 6<br>
-7 8 9 10</div>
+7 8 9 10 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -809,10 +823,10 @@ Digits: &lt;count&gt;</div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">first</code>&nbsp;and the second line is <code class="py">last</code>, both read as strings. Assume <code class="py">last</code>&nbsp;has at least 3 characters. Print three lines and do not print the labels <code class="py">(i)</code>, <code class="py">(ii)</code>&nbsp;or <code class="py">(iii)</code>:<br>
-line 1: <code class="py">first</code>, one space, and <code class="py">last</code><br>
-line 2: <code class="py">first</code>&nbsp;repeated 3 times, with no separator<br>
-line 3: the first three characters of <code class="py">last</code></div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">first</code>&nbsp;and the second line is <code class="py">last</code>, both read as strings. Assume <code class="py">last</code>&nbsp;has at least 3 characters. Print exactly:<br>
+Full name: &lt;first&gt; &lt;last&gt;<br>
+Repeated: &lt;first repeated 3 times with no separator&gt;<br>
+Prefix: &lt;first three characters of last&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -822,12 +836,12 @@ line 3: the first three characters of <code class="py">last</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print five lines:<br>
-line 1: the length of <code class="py">sentence</code><br>
-line 2: the uppercase form<br>
-line 3: the lowercase form<br>
-line 4: the sentence after <code class="py">strip()</code><br>
-line 5: the list of words from <code class="py">split()</code></div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Display lists using Python&#x27;s default <code class="py">print</code>&nbsp;form inside the formatted line. Print exactly:<br>
+Length: &lt;length of sentence&gt;<br>
+Upper: &lt;uppercase form&gt;<br>
+Lower: &lt;lowercase form&gt;<br>
+Stripped: &lt;sentence after strip()&gt;<br>
+Words: &lt;list of words from split()&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -837,7 +851,7 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Remove spaces and treat uppercase and lowercase as the same. Print exactly <code class="py">Palindrome</code>&nbsp;if the cleaned text reads the same forwards and backwards; otherwise print exactly <code class="py">Not a palindrome</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Remove spaces and treat uppercase and lowercase as the same. Print exactly <code class="py">Result: Palindrome</code>&nbsp;if the cleaned text reads the same forwards and backwards; otherwise print exactly <code class="py">Result: Not a palindrome</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -847,7 +861,8 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Print its reverse on one line, with no other text.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Print exactly:<br>
+Reverse: &lt;reversed text&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -857,7 +872,8 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Count vowels (<code class="py">a e i o u</code>, either case), consonants (other alphabetic characters), digit characters, and space characters. Print the four counts on one line, in that order, separated by single spaces, and no other text.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Count vowels (<code class="py">a e i o u</code>, either case), consonants (other alphabetic characters), digit characters, and space characters. Print exactly one line:<br>
+Vowels: &lt;v&gt;, Consonants: &lt;c&gt;, Digits: &lt;d&gt;, Spaces: &lt;s&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -867,8 +883,10 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Count how many times each character appears, ignoring the space character <code class="py">&#x27; &#x27;</code>. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the dictionary on one line. For input <code class="py">hello world</code>, the output is:<br>
-{&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 3, &#x27;o&#x27;: 2, &#x27;w&#x27;: 1, &#x27;r&#x27;: 1, &#x27;d&#x27;: 1}</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">text</code>, read as a string. Count how many times each character appears, ignoring the space character <code class="py">&#x27; &#x27;</code>. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the dictionary using Python&#x27;s default form inside the formatted line. Print exactly:<br>
+Frequency: &lt;dictionary&gt;<br>
+For input <code class="py">hello world</code>, the output is:<br>
+Frequency: {&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 3, &#x27;o&#x27;: 2, &#x27;w&#x27;: 1, &#x27;r&#x27;: 1, &#x27;d&#x27;: 1} Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -878,7 +896,7 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">String manipulation</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">s1</code>&nbsp;and the second line is <code class="py">s2</code>, both read as strings. Ignore letter case and spaces. Print exactly <code class="py">Anagram</code>&nbsp;if they contain exactly the same characters with the same frequencies; otherwise print exactly <code class="py">Not an anagram</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">s1</code>&nbsp;and the second line is <code class="py">s2</code>, both read as strings. Ignore letter case and spaces. Print exactly <code class="py">Result: Anagram</code>&nbsp;if they contain exactly the same characters with the same frequencies; otherwise print exactly <code class="py">Result: Not an anagram</code>. Print every output line using an f-string.</div>
 </article><h2 class="unit">Unit III</h2>
 <article class="q">
   <header>
@@ -888,7 +906,7 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Read five integers, one per line, into a list named <code class="py">numbers</code>. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the whole list on the first line, then print each element on its own line by traversing the list.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Read five integers, one per line, into a list named <code class="py">numbers</code>. Display the list using Python&#x27;s default form inside the formatted line. Print <code class="py">Numbers: &lt;numbers&gt;</code>&nbsp;on the first line, then print each element on its own line as <code class="py">Element: &lt;value&gt;</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -898,12 +916,12 @@ line 5: the list of words from <code class="py">split()</code></div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">This program takes no input. Start with <code class="py">numbers = [10, 20, 30]</code>. Perform these operations in order and print the list after each one: <code class="py">append(40)</code>, <code class="py">insert(1, 15)</code>, <code class="py">remove(20)</code>, <code class="py">sort()</code>, <code class="py">reverse()</code>. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Expected output:<br>
-[10, 20, 30, 40]<br>
-[10, 15, 20, 30, 40]<br>
-[10, 15, 30, 40]<br>
-[10, 15, 30, 40]<br>
-[40, 30, 15, 10]</div>
+  <div class="text">This program takes no input. Start with <code class="py">numbers = [10, 20, 30]</code>. Perform these operations in order and print the list after each one: <code class="py">append(40)</code>, <code class="py">insert(1, 15)</code>, <code class="py">remove(20)</code>, <code class="py">sort()</code>, <code class="py">reverse()</code>. Display each list using Python&#x27;s default form inside the formatted line. Expected output:<br>
+After append: [10, 20, 30, 40]<br>
+After insert: [10, 15, 20, 30, 40]<br>
+After remove: [10, 15, 30, 40]<br>
+After sort: [10, 15, 30, 40]<br>
+After reverse: [40, 30, 15, 10] Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -915,7 +933,7 @@ line 5: the list of words from <code class="py">split()</code></div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Read five integers, one per line, into a list named <code class="py">numbers</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Largest: &lt;max&gt;<br>
-Smallest: &lt;min&gt;</div>
+Smallest: &lt;min&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -925,7 +943,8 @@ Smallest: &lt;min&gt;</div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is a positive integer <code class="py">n</code>. The next <code class="py">n</code>&nbsp;lines are integers, stored in a list in input order. Build a new list with duplicates removed, keeping the first occurrence of each value. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the new list on one line.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is a positive integer <code class="py">n</code>. The next <code class="py">n</code>&nbsp;lines are integers, stored in a list in input order. Build a new list with duplicates removed, keeping the first occurrence of each value. Display the list using Python&#x27;s default form inside the formatted line. Print exactly:<br>
+Unique: &lt;new list&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -935,11 +954,11 @@ Smallest: &lt;min&gt;</div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">student = (&quot;Anu&quot;, 101, 8.5)</code>, where the fields are name, roll number and CGPA, Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the tuple on the first line, then print <code class="py">student[0]</code>, <code class="py">student[1]</code>&nbsp;and <code class="py">student[2]</code>&nbsp;on separate lines. Expected output:<br>
-(&#x27;Anu&#x27;, 101, 8.5)<br>
-Anu<br>
-101<br>
-8.5</div>
+  <div class="text">This program takes no input. Given <code class="py">student = (&quot;Anu&quot;, 101, 8.5)</code>, where the fields are name, roll number and CGPA, display the tuple using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Student: (&#x27;Anu&#x27;, 101, 8.5)<br>
+Name: Anu<br>
+Roll: 101<br>
+CGPA: 8.5 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -949,10 +968,10 @@ Anu<br>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">point1 = (2, 5)</code>&nbsp;and <code class="py">point2 = (7, 1)</code>, Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print three lines: <code class="py">point1 + point2</code>; the last two elements of that concatenation using a slice; and the unpacked values of <code class="py">point1</code>&nbsp;as <code class="py">x</code>&nbsp;and <code class="py">y</code>, separated by one space. Expected output:<br>
-(2, 5, 7, 1)<br>
-(7, 1)<br>
-2 5</div>
+  <div class="text">This program takes no input. Given <code class="py">point1 = (2, 5)</code>&nbsp;and <code class="py">point2 = (7, 1)</code>, display tuples using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Combined: (2, 5, 7, 1)<br>
+Last two: (7, 1)<br>
+Unpacked: 2 5 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -963,7 +982,7 @@ Anu<br>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as integers. Swap them using <code class="py">a, b = b, a</code>. Print exactly one line: <code class="py">After swap:</code>&nbsp;followed by a space, <code class="py">a</code>, a space, and <code class="py">b</code>.<br>
-After swap: &lt;a&gt; &lt;b&gt;</div>
+After swap: &lt;a&gt; &lt;b&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -978,7 +997,7 @@ Maximum: &lt;max&gt;<br>
 Minimum: &lt;min&gt;<br>
 Expected output:<br>
 Maximum: 25<br>
-Minimum: 15</div>
+Minimum: 15 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -988,7 +1007,7 @@ Minimum: 15</div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}</code>&nbsp;and <code class="py">set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}</code>, print the union, the intersection, and the difference <code class="py">set_a - set_b</code>, each on a separate line, using <code class="py">print</code>. The elements must be exactly: union <code class="py">PY101</code>, <code class="py">MA102</code>, <code class="py">CS103</code>, <code class="py">EN104</code>; intersection <code class="py">MA102</code>, <code class="py">CS103</code>; difference <code class="py">PY101</code>. Set element order in the printed form does not matter.</div>
+  <div class="text">This program takes no input. Given <code class="py">set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}</code>&nbsp;and <code class="py">set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}</code>, print the union, the intersection, and the difference <code class="py">set_a - set_b</code>, each on a separate line, as <code class="py">Union: &lt;set&gt;</code>, <code class="py">Intersection: &lt;set&gt;</code>, and <code class="py">Difference: &lt;set&gt;</code>. Display each set using Python&#x27;s default form inside the formatted line. The elements must be exactly: union <code class="py">PY101</code>, <code class="py">MA102</code>, <code class="py">CS103</code>, <code class="py">EN104</code>; intersection <code class="py">MA102</code>, <code class="py">CS103</code>; difference <code class="py">PY101</code>. Set element order in the printed form does not matter. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -998,7 +1017,7 @@ Minimum: 15</div>
     <span class="meta">Lists, tuples and sets</span>
   </header>
   
-  <div class="text">This program takes no input. Start with an empty set named <code class="py">values</code>. Add <code class="py">1</code>, <code class="py">2</code>&nbsp;and <code class="py">3</code>&nbsp;using <code class="py">add</code>. Remove <code class="py">2</code>&nbsp;using <code class="py">remove</code>. Discard <code class="py">9</code>&nbsp;using <code class="py">discard</code>; this must not raise an error. Print whether <code class="py">3</code>&nbsp;is in the set, exactly <code class="py">True</code>&nbsp;or <code class="py">False</code>, on the first line, and print the final set on the second line. The first line must be <code class="py">True</code>. The second line must contain exactly the elements <code class="py">1</code>&nbsp;and <code class="py">3</code>. Set element order does not matter.</div>
+  <div class="text">This program takes no input. Start with an empty set named <code class="py">values</code>. Add <code class="py">1</code>, <code class="py">2</code>&nbsp;and <code class="py">3</code>&nbsp;using <code class="py">add</code>. Remove <code class="py">2</code>&nbsp;using <code class="py">remove</code>. Discard <code class="py">9</code>&nbsp;using <code class="py">discard</code>; this must not raise an error. Print whether <code class="py">3</code>&nbsp;is in the set on the first line as <code class="py">Contains 3: &lt;True or False&gt;</code>, and print the final set on the second line as <code class="py">Values: &lt;set&gt;</code>. The first line must be <code class="py">Contains 3: True</code>. The second line must contain exactly the elements <code class="py">1</code>&nbsp;and <code class="py">3</code>. Set element order does not matter. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1011,7 +1030,7 @@ Minimum: 15</div>
   <div class="text">This program takes no input. Given <code class="py">rolls = [11, 12, 11, 13, 12]</code>, convert the list to a set and print the number of unique roll numbers as:<br>
 Unique rolls: &lt;count&gt;<br>
 Expected output:<br>
-Unique rolls: 3</div>
+Unique rolls: 3 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1023,7 +1042,7 @@ Unique rolls: 3</div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">length</code>&nbsp;and the second line is <code class="py">breadth</code>, both read as floating-point values. Define <code class="py">rectangle_area_perimeter(length, breadth)</code>&nbsp;that returns the area and the perimeter, where area is <code class="py">length * breadth</code>&nbsp;and perimeter is <code class="py">2 * (length + breadth)</code>. Call the function with the input values. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
 Area: &lt;area&gt;<br>
-Perimeter: &lt;perimeter&gt;</div>
+Perimeter: &lt;perimeter&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1033,10 +1052,10 @@ Perimeter: &lt;perimeter&gt;</div>
     <span class="meta">Functions and recursion</span>
   </header>
   
-  <div class="text">This program takes no input. Define <code class="py">power(base, exp=2)</code>&nbsp;returning <code class="py">base ** exp</code>. Call it three times and print each result on its own line: <code class="py">power(5)</code>, <code class="py">power(2, 3)</code>, and <code class="py">power(base=4, exp=3)</code>. Expected output:<br>
-25<br>
-8<br>
-64</div>
+  <div class="text">This program takes no input. Define <code class="py">power(base, exp=2)</code>&nbsp;returning <code class="py">base ** exp</code>. Call it three times and print each result on its own line. Expected output:<br>
+power(5): 25<br>
+power(2, 3): 8<br>
+power(base=4, exp=3): 64 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1046,10 +1065,10 @@ Perimeter: &lt;perimeter&gt;</div>
     <span class="meta">Functions and recursion</span>
   </header>
   
-  <div class="text">This program takes no input. Define <code class="py">print_details(**kwargs)</code>&nbsp;to print each keyword name and value as <code class="py">&lt;name&gt; = &lt;value&gt;</code>&nbsp;on a separate line, in the order the keywords are passed, and define <code class="py">add_all(*args)</code>&nbsp;to return the sum of its numeric arguments. Call <code class="py">print_details(name=&quot;Anu&quot;, age=20)</code>, then print the result of <code class="py">add_all(1, 2, 3, 4)</code>. Expected output:<br>
+  <div class="text">This program takes no input. Define <code class="py">print_details(**kwargs)</code>&nbsp;to print each keyword name and value as <code class="py">&lt;name&gt; = &lt;value&gt;</code>&nbsp;on a separate line, in the order the keywords are passed, and define <code class="py">add_all(*args)</code>&nbsp;to return the sum of its numeric arguments. Call <code class="py">print_details(name=&quot;Anu&quot;, age=20)</code>, then print the result of <code class="py">add_all(1, 2, 3, 4)</code>&nbsp;as <code class="py">Sum: &lt;value&gt;</code>. Expected output:<br>
 name = Anu<br>
 age = 20<br>
-10</div>
+Sum: 10 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1061,7 +1080,7 @@ age = 20<br>
   
   <div class="text">This program takes no input. Create a global variable <code class="py">x = 10</code>. Define a function that assigns <code class="py">x = 20</code>&nbsp;without using <code class="py">global</code>. Inside the function, print <code class="py">Inside:</code>&nbsp;followed by a space and the local value. After calling the function, print <code class="py">Outside:</code>&nbsp;followed by a space and the global value. Expected output:<br>
 Inside: 20<br>
-Outside: 10</div>
+Outside: 10 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1072,7 +1091,7 @@ Outside: 10</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">n</code>, read as a non-negative integer. Define recursive <code class="py">factorial(n)</code>&nbsp;that returns <code class="py">n!</code>, where <code class="py">0! = 1</code>&nbsp;and <code class="py">n! = n * factorial(n - 1)</code>&nbsp;for <code class="py">n &gt;= 1</code>. Call <code class="py">factorial(n)</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-Factorial: &lt;value&gt;</div>
+Factorial: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1082,12 +1101,12 @@ Factorial: &lt;value&gt;</div>
     <span class="meta">Functions and recursion</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Define a recursive function named <code class="py">fib(k)</code>&nbsp;that returns the Fibonacci number, with <code class="py">fib(0) = 0</code>&nbsp;and <code class="py">fib(1) = 1</code>. Print the first <code class="py">n</code>&nbsp;Fibonacci numbers, one per line, namely <code class="py">fib(0)</code>&nbsp;through <code class="py">fib(n - 1)</code>. For <code class="py">n = 5</code>, the output is:<br>
-0<br>
-1<br>
-1<br>
-2<br>
-3</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is a positive integer <code class="py">n</code>. Define a recursive function named <code class="py">fib(k)</code>&nbsp;that returns the Fibonacci number, with <code class="py">fib(0) = 0</code>&nbsp;and <code class="py">fib(1) = 1</code>. Print the first <code class="py">n</code>&nbsp;Fibonacci numbers, namely <code class="py">fib(0)</code>&nbsp;through <code class="py">fib(n - 1)</code>, one per line, as <code class="py">Term &lt;k&gt;: &lt;value&gt;</code>. For <code class="py">n = 5</code>, the output is:<br>
+Term 0: 0<br>
+Term 1: 1<br>
+Term 2: 1<br>
+Term 3: 2<br>
+Term 4: 3 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1098,7 +1117,7 @@ Factorial: &lt;value&gt;</div>
   </header>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as non-negative integers. Define recursive <code class="py">gcd(a, b)</code>, where <code class="py">gcd(a, 0) = a</code>&nbsp;and <code class="py">gcd(a, b) = gcd(b, a % b)</code>&nbsp;for <code class="py">b &gt; 0</code>. Call <code class="py">gcd(a, b)</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text. Print exactly:<br>
-GCD: &lt;value&gt;</div>
+GCD: &lt;value&gt; Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1108,8 +1127,8 @@ GCD: &lt;value&gt;</div>
     <span class="meta">Functions and recursion</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, use <code class="py">filter</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to keep the even numbers, then use <code class="py">map</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to square each kept number. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the resulting list of squares. Expected output:<br>
-[4, 16, 36]</div>
+  <div class="text">This program takes no input. Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, use <code class="py">filter</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to keep the even numbers, then use <code class="py">map</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to square each kept number. Display the resulting list using Python&#x27;s default form inside the formatted line. Print exactly:<br>
+Squares: [4, 16, 36] Print every output line using an f-string.</div>
 </article><h2 class="unit">Unit IV</h2>
 <article class="q">
   <header>
@@ -1121,7 +1140,7 @@ GCD: &lt;value&gt;</div>
   
   <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Given <code class="py">grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}</code>, the first input line is <code class="py">item</code>, read as a string, and the second input line is <code class="py">quantity</code>, read as an integer. If the item exists, print <code class="py">Payable:</code>&nbsp;followed by a space and price times quantity. Otherwise print exactly <code class="py">Item not found</code>. Display numeric results using Python&#x27;s default <code class="py">print</code>&nbsp;form. Do not print any extra text.<br>
 For item <code class="py">oil</code>&nbsp;and quantity <code class="py">2</code>, the output is:<br>
-Payable: 280</div>
+Payable: 280 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1131,12 +1150,12 @@ Payable: 280</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">phonebook = {&quot;Anu&quot;: &quot;9876500001&quot;, &quot;Bala&quot;: &quot;9876500002&quot;}</code>, update Anu&#x27;s number to <code class="py">&quot;9999900001&quot;</code>. Then print, each on a separate line: <code class="py">list(phonebook.keys())</code>, <code class="py">list(phonebook.values())</code>, and <code class="py">list(phonebook.items())</code>. Print the number for <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">get</code>. Remove <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">pop</code>, then print the dictionary. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Expected output:<br>
-[&#x27;Anu&#x27;, &#x27;Bala&#x27;]<br>
-[&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]<br>
-[(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]<br>
-9876500002<br>
-{&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</div>
+  <div class="text">This program takes no input. Given <code class="py">phonebook = {&quot;Anu&quot;: &quot;9876500001&quot;, &quot;Bala&quot;: &quot;9876500002&quot;}</code>, update Anu&#x27;s number to <code class="py">&quot;9999900001&quot;</code>. Then print keys, values and items as lists, using Python&#x27;s default form inside each formatted line. Print the number for <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">get</code>. Remove <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">pop</code>, then print the dictionary. Expected output:<br>
+Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]<br>
+Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]<br>
+Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]<br>
+Bala: 9876500002<br>
+Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;} Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1146,11 +1165,11 @@ Payable: 280</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Count the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase. Print each word and its count as <code class="py">&lt;word&gt;:&lt;count&gt;</code>, one per line, in first-occurrence order. For input <code class="py">To be or not to be</code>, the output is:<br>
-to:2<br>
-be:2<br>
-or:1<br>
-not:1</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">sentence</code>, read as a string. Count the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase. Print each word and its count as <code class="py">&lt;word&gt;: &lt;count&gt;</code>, one per line, in first-occurrence order. For input <code class="py">To be or not to be</code>, the output is:<br>
+to: 2<br>
+be: 2<br>
+or: 1<br>
+not: 1 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1160,9 +1179,9 @@ not:1</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">student = {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: {&quot;math&quot;: 88, &quot;science&quot;: 92}}</code>, print the student name on the first line and the science marks on the second line, using nested dictionary access. Expected output:<br>
-Anu<br>
-92</div>
+  <div class="text">This program takes no input. Given <code class="py">student = {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: {&quot;math&quot;: 88, &quot;science&quot;: 92}}</code>, print the student name and the science marks using nested dictionary access. Expected output:<br>
+Name: Anu<br>
+Science: 92 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1172,10 +1191,10 @@ Anu<br>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">marks = {&quot;Anu&quot;: 88, &quot;Bala&quot;: 72, &quot;Chitra&quot;: 95}</code>, print each student name and marks on a separate line as <code class="py">&lt;name&gt; &lt;marks&gt;</code>, by iterating through the dictionary in insertion order. Expected output:<br>
-Anu 88<br>
-Bala 72<br>
-Chitra 95</div>
+  <div class="text">This program takes no input. Given <code class="py">marks = {&quot;Anu&quot;: 88, &quot;Bala&quot;: 72, &quot;Chitra&quot;: 95}</code>, print each student on a separate line as <code class="py">Name: &lt;name&gt;, Marks: &lt;marks&gt;</code>, by iterating through the dictionary in insertion order. Expected output:<br>
+Name: Anu, Marks: 88<br>
+Name: Bala, Marks: 72<br>
+Name: Chitra, Marks: 95 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1185,9 +1204,9 @@ Chitra 95</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the squares on the first line and the even numbers on the second line. Expected output:<br>
-[1, 4, 9, 16, 25, 36]<br>
-[2, 4, 6]</div>
+  <div class="text">This program takes no input. Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display each list using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Squares: [1, 4, 9, 16, 25, 36]<br>
+Even: [2, 4, 6] Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1197,8 +1216,8 @@ Chitra 95</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">words = [&quot;hi&quot;, &quot;python&quot;, &quot;lab&quot;, &quot;code&quot;]</code>, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print that dictionary. Expected output:<br>
-{&#x27;hi&#x27;: 2, &#x27;python&#x27;: 6, &#x27;lab&#x27;: 3, &#x27;code&#x27;: 4}</div>
+  <div class="text">This program takes no input. Given <code class="py">words = [&quot;hi&quot;, &quot;python&quot;, &quot;lab&quot;, &quot;code&quot;]</code>, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display the dictionary using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Lengths: {&#x27;hi&#x27;: 2, &#x27;python&#x27;: 6, &#x27;lab&#x27;: 3, &#x27;code&#x27;: 4} Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1208,8 +1227,8 @@ Chitra 95</div>
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">d1 = {&quot;a&quot;: 1, &quot;b&quot;: 2}</code>&nbsp;and <code class="py">d2 = {&quot;b&quot;: 3, &quot;c&quot;: 4}</code>, merge them into a new dictionary. Start with the keys of <code class="py">d1</code>&nbsp;in insertion order, then add keys that appear only in <code class="py">d2</code>. If a key appears in both, keep the value from <code class="py">d2</code>. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the merged dictionary. Expected output:<br>
-{&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}</div>
+  <div class="text">This program takes no input. Given <code class="py">d1 = {&quot;a&quot;: 1, &quot;b&quot;: 2}</code>&nbsp;and <code class="py">d2 = {&quot;b&quot;: 3, &quot;c&quot;: 4}</code>, merge them into a new dictionary. Start with the keys of <code class="py">d1</code>&nbsp;in insertion order, then add keys that appear only in <code class="py">d2</code>. If a key appears in both, keep the value from <code class="py">d2</code>. Display the dictionary using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Merged: {&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4} Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1223,8 +1242,8 @@ Chitra 95</div>
 101: Anu, 88, A<br>
 102: Bala, 72, B<br>
 103: Chitra, 95, A<br>
-The only input line is a roll number, read as an integer. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. First print the whole records dictionary. Then, if the roll number exists, print that student&#x27;s nested dictionary; otherwise print exactly <code class="py">Not found</code>. The records dictionary must print as:<br>
-{101: {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88, &#x27;grade&#x27;: &#x27;A&#x27;}, 102: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}, 103: {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95, &#x27;grade&#x27;: &#x27;A&#x27;}}</div>
+The only input line is a roll number, read as an integer. Display dictionaries using Python&#x27;s default form inside the formatted line. First print <code class="py">Records: &lt;records dictionary&gt;</code>. Then, if the roll number exists, print <code class="py">Student: &lt;that student&#x27;s nested dictionary&gt;</code>; otherwise print exactly <code class="py">Student: Not found</code>. The records line must be:<br>
+Records: {101: {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88, &#x27;grade&#x27;: &#x27;A&#x27;}, 102: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}, 103: {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95, &#x27;grade&#x27;: &#x27;A&#x27;}} Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1234,8 +1253,8 @@ The only input line is a roll number, read as an integer. Display lists, tuples,
     <span class="meta">Dictionaries and comprehensions</span>
   </header>
   
-  <div class="text">This program takes no input. Given <code class="py">students = [{&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88}, {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72}, {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95}]</code>, sort the list in ascending order of <code class="py">marks</code>. Display lists, tuples, dictionaries and sets using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print the sorted list. Expected output:<br>
-[{&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72}, {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88}, {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95}]</div>
+  <div class="text">This program takes no input. Given <code class="py">students = [{&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88}, {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72}, {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95}]</code>, sort the list in ascending order of <code class="py">marks</code>. Display the list using Python&#x27;s default form inside the formatted line. Expected output:<br>
+Sorted: [{&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72}, {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88}, {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95}] Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1245,10 +1264,10 @@ The only input line is a roll number, read as an integer. Display lists, tuples,
     <span class="meta">File handling</span>
   </header>
   
-  <div class="text">This program takes no input. Create a text file named <code class="py">notes.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Python</code>, <code class="py">File handling</code>, and <code class="py">Lab task</code>. Then open <code class="py">notes.txt</code>, read all of its contents, and print them. The printed output is:<br>
-Python<br>
-File handling<br>
-Lab task</div>
+  <div class="text">This program takes no input. Create a text file named <code class="py">notes.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Python</code>, <code class="py">File handling</code>, and <code class="py">Lab task</code>. Then open <code class="py">notes.txt</code>, read all of its contents, and print each file line as <code class="py">Line: &lt;text&gt;</code>. Expected output:<br>
+Line: Python<br>
+Line: File handling<br>
+Line: Lab task Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1258,7 +1277,7 @@ Lab task</div>
     <span class="meta">File handling</span>
   </header>
   
-  <div class="text">This program takes no input. Create a text file named <code class="py">students.txt</code>&nbsp;containing exactly these five names, each followed by a newline: <code class="py">Anu</code>, <code class="py">Bala</code>, <code class="py">Chitra</code>, <code class="py">Deepak</code>, and <code class="py">Esha</code>. Close the file, then print exactly <code class="py">Written</code>.</div>
+  <div class="text">This program takes no input. Create a text file named <code class="py">students.txt</code>&nbsp;containing exactly these five names, each followed by a newline: <code class="py">Anu</code>, <code class="py">Bala</code>, <code class="py">Chitra</code>, <code class="py">Deepak</code>, and <code class="py">Esha</code>. Close the file, then print exactly <code class="py">Status: Written</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1268,13 +1287,13 @@ Lab task</div>
     <span class="meta">File handling</span>
   </header>
   
-  <div class="text">This program takes no input. Create <code class="py">notes.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Python is easy</code>, <code class="py">File handling lab</code>, and <code class="py">Count words lines</code>. Read the file and print: the full contents, which appear as the three lines; then the number of lines; then the number of words after splitting on whitespace; then the number of characters, using <code class="py">len</code>&nbsp;of the full contents, including newline characters. Expected output:<br>
-Python is easy<br>
-File handling lab<br>
-Count words lines<br>
-3<br>
-9<br>
-51</div>
+  <div class="text">This program takes no input. Create <code class="py">notes.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Python is easy</code>, <code class="py">File handling lab</code>, and <code class="py">Count words lines</code>. Read the file and print each content line as <code class="py">Line: &lt;text&gt;</code>, then print the number of lines, the number of words after splitting on whitespace, and the number of characters using <code class="py">len</code>&nbsp;of the full contents, including newline characters. Expected output:<br>
+Line: Python is easy<br>
+Line: File handling lab<br>
+Line: Count words lines<br>
+Lines: 3<br>
+Words: 9<br>
+Characters: 51 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1284,7 +1303,7 @@ Count words lines<br>
     <span class="meta">File handling</span>
   </header>
   
-  <div class="text">This program takes no input. Create <code class="py">sample.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Line one</code>, <code class="py">Line two</code>, and <code class="py">Line three</code>. Copy the entire contents into <code class="py">copy.txt</code>, then print exactly <code class="py">Copy complete</code>.</div>
+  <div class="text">This program takes no input. Create <code class="py">sample.txt</code>&nbsp;with exactly these three lines, each followed by a newline: <code class="py">Line one</code>, <code class="py">Line two</code>, and <code class="py">Line three</code>. Copy the entire contents into <code class="py">copy.txt</code>, then print exactly <code class="py">Status: Copy complete</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1294,9 +1313,9 @@ Count words lines<br>
     <span class="meta">File handling</span>
   </header>
   
-  <div class="text">This program takes no input. Create <code class="py">story.txt</code>&nbsp;with exactly the text <code class="py">I learn Python. Python is useful.</code>&nbsp;and no extra newline at the end. Replace every occurrence of <code class="py">Python</code>&nbsp;with <code class="py">Java</code>, write the result to <code class="py">story_updated.txt</code>, then print the contents of <code class="py">story.txt</code>, then print the contents of <code class="py">story_updated.txt</code>. Expected output:<br>
-I learn Python. Python is useful.<br>
-I learn Java. Java is useful.</div>
+  <div class="text">This program takes no input. Create <code class="py">story.txt</code>&nbsp;with exactly the text <code class="py">I learn Python. Python is useful.</code>&nbsp;and no extra newline at the end. Replace every occurrence of <code class="py">Python</code>&nbsp;with <code class="py">Java</code>, write the result to <code class="py">story_updated.txt</code>, then print the original contents and the updated contents. Expected output:<br>
+Original: I learn Python. Python is useful.<br>
+Updated: I learn Java. Java is useful. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1306,7 +1325,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as strings. Convert both to floating-point numbers and print <code class="py">a / b</code>. Use <code class="py">try</code>&nbsp;and <code class="py">except</code>. If either input cannot be converted to a number, print exactly <code class="py">Invalid number</code>. Assume that when both inputs convert successfully, <code class="py">b</code>&nbsp;is not zero. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line is <code class="py">a</code>&nbsp;and the second line is <code class="py">b</code>, both read as strings. Convert both to floating-point numbers and compute <code class="py">a / b</code>. Use <code class="py">try</code>&nbsp;and <code class="py">except</code>. If either input cannot be converted to a number, print exactly <code class="py">Error: Invalid number</code>. Otherwise print <code class="py">Quotient: &lt;a / b&gt;</code>. Assume that when both inputs convert successfully, <code class="py">b</code>&nbsp;is not zero. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1316,7 +1335,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Given <code class="py">data = [10, 20, 30]</code>, the only input line is an index, read as a string. Convert it with <code class="py">int</code>&nbsp;and print <code class="py">data[index]</code>&nbsp;using Python&#x27;s default <code class="py">print</code>&nbsp;form. Use separate <code class="py">except</code>&nbsp;blocks: if the input is not a valid integer, print exactly <code class="py">Index is not an integer</code>; if the index is out of range, print exactly <code class="py">Index is out of range</code>.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Given <code class="py">data = [10, 20, 30]</code>, the only input line is an index, read as a string. Convert it with <code class="py">int</code>&nbsp;and print <code class="py">Value: &lt;data[index]&gt;</code>&nbsp;using Python&#x27;s default <code class="py">print</code>&nbsp;form. Use separate <code class="py">except</code>&nbsp;blocks: if the input is not a valid integer, print exactly <code class="py">Error: Index is not an integer</code>; if the index is out of range, print exactly <code class="py">Error: Index is out of range</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1326,7 +1345,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with <code class="py">float</code>&nbsp;and compute the quotient. Use <code class="py">try</code>, <code class="py">except</code>, <code class="py">else</code>&nbsp;and <code class="py">finally</code>: print exactly <code class="py">Error in input or division</code>&nbsp;on invalid input or division by zero; in <code class="py">else</code>, print <code class="py">Success:</code>&nbsp;followed by a space and the quotient; in <code class="py">finally</code>, always print exactly <code class="py">Program finished.</code>. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with <code class="py">float</code>&nbsp;and compute the quotient. Use <code class="py">try</code>, <code class="py">except</code>, <code class="py">else</code>&nbsp;and <code class="py">finally</code>: print exactly <code class="py">Error: Error in input or division</code>&nbsp;on invalid input or division by zero; in <code class="py">else</code>, print <code class="py">Success: &lt;quotient&gt;</code>; in <code class="py">finally</code>, always print exactly <code class="py">Status: Program finished.</code>. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1336,7 +1355,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with <code class="py">float</code>&nbsp;and print their quotient. Handle <code class="py">ValueError</code>&nbsp;by printing exactly <code class="py">Invalid number</code>, and handle <code class="py">ZeroDivisionError</code>&nbsp;by printing exactly <code class="py">Cannot divide by zero</code>. After the attempt, always print exactly <code class="py">Program finished.</code>. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with <code class="py">float</code>&nbsp;and compute their quotient. On success, print <code class="py">Quotient: &lt;value&gt;</code>. Handle <code class="py">ValueError</code>&nbsp;by printing exactly <code class="py">Error: Invalid number</code>, and handle <code class="py">ZeroDivisionError</code>&nbsp;by printing exactly <code class="py">Error: Cannot divide by zero</code>. After the attempt, always print exactly <code class="py">Status: Program finished.</code>. Display a successful quotient using Python&#x27;s default <code class="py">print</code>&nbsp;form. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1346,7 +1365,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">age</code>, read as an integer. If <code class="py">age &lt; 0</code>, raise <code class="py">ValueError</code>&nbsp;with the message <code class="py">Invalid age</code>. Catch the exception and print the exception message exactly. If the age is valid, print the age using Python&#x27;s default <code class="py">print</code>&nbsp;form.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. The only input line is <code class="py">age</code>, read as an integer. If <code class="py">age &lt; 0</code>, raise <code class="py">ValueError</code>&nbsp;with the message <code class="py">Invalid age</code>. Catch the exception and print <code class="py">Error: &lt;exception message&gt;</code>. If the age is valid, print <code class="py">Age: &lt;age&gt;</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1356,7 +1375,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Define a custom exception class <code class="py">InvalidMarkError</code>. The only input line is a mark, read as an integer. Raise <code class="py">InvalidMarkError</code>&nbsp;with the message <code class="py">Mark must be between 0 and 100</code>&nbsp;if the mark is not between 0 and 100 inclusive. Catch the exception and print its message exactly. If the mark is valid, print the mark using Python&#x27;s default <code class="py">print</code>&nbsp;form.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Define a custom exception class <code class="py">InvalidMarkError</code>. The only input line is a mark, read as an integer. Raise <code class="py">InvalidMarkError</code>&nbsp;with the message <code class="py">Mark must be between 0 and 100</code>&nbsp;if the mark is not between 0 and 100 inclusive. Catch the exception and print <code class="py">Error: &lt;exception message&gt;</code>. If the mark is valid, print <code class="py">Mark: &lt;mark&gt;</code>. Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1366,7 +1385,7 @@ I learn Java. Java is useful.</div>
     <span class="meta">Exception handling</span>
   </header>
   
-  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Repeatedly read one value per line until a valid integer is entered. A valid integer is a line that <code class="py">int(...)</code>&nbsp;accepts, including negative integers. Catch invalid entries and print exactly <code class="py">Invalid input, try again</code>&nbsp;for each invalid line. When a valid integer is entered, print that integer using Python&#x27;s default <code class="py">print</code>&nbsp;form and stop.</div>
+  <div class="text">Read each input value on its own line using <code class="py">input()</code>, with no prompt text. Repeatedly read one value per line until a valid integer is entered. A valid integer is a line that <code class="py">int(...)</code>&nbsp;accepts, including negative integers. Catch invalid entries and print exactly <code class="py">Error: Invalid input, try again</code>&nbsp;for each invalid line. When a valid integer is entered, print <code class="py">Integer: &lt;value&gt;</code>&nbsp;and stop. Print every output line using an f-string.</div>
 </article><h2 class="unit">Unit V</h2>
 <article class="q">
   <header>
@@ -1376,10 +1395,10 @@ I learn Java. Java is useful.</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;with instance attributes <code class="py">name</code>&nbsp;and <code class="py">marks</code>, and an instance method <code class="py">display()</code>&nbsp;that prints <code class="py">name</code>&nbsp;and <code class="py">marks</code>&nbsp;separated by a single space. Create one <code class="py">Student</code>&nbsp;object, assign <code class="py">name = &quot;Anu&quot;</code>&nbsp;and <code class="py">marks = 90</code>, print <code class="py">name</code>&nbsp;on the first line, print <code class="py">marks</code>&nbsp;on the second line, then call <code class="py">display()</code>. Expected output:<br>
-Anu<br>
-90<br>
-Anu 90</div>
+  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;with instance attributes <code class="py">name</code>&nbsp;and <code class="py">marks</code>, and an instance method <code class="py">display()</code>&nbsp;that prints <code class="py">Name: &lt;name&gt;, Marks: &lt;marks&gt;</code>. Create one <code class="py">Student</code>&nbsp;object, assign <code class="py">name = &quot;Anu&quot;</code>&nbsp;and <code class="py">marks = 90</code>, print the attributes, then call <code class="py">display()</code>. Expected output:<br>
+Name: Anu<br>
+Marks: 90<br>
+Name: Anu, Marks: 90 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1389,8 +1408,8 @@ Anu 90</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;whose constructor (<code class="py">__init__</code>) initialises <code class="py">name</code>&nbsp;and <code class="py">marks</code>. Create <code class="py">Student(&quot;Anu&quot;, 90)</code>&nbsp;and print <code class="py">name</code>&nbsp;and <code class="py">marks</code>&nbsp;on one line, separated by a single space. Expected output:<br>
-Anu 90</div>
+  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;whose constructor (<code class="py">__init__</code>) initialises <code class="py">name</code>&nbsp;and <code class="py">marks</code>. Create <code class="py">Student(&quot;Anu&quot;, 90)</code>&nbsp;and print its fields. Expected output:<br>
+Name: Anu, Marks: 90 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1400,10 +1419,10 @@ Anu 90</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Define a class <code class="py">Demo</code>&nbsp;with an instance method <code class="py">instance_hi(self)</code>&nbsp;returning <code class="py">instance</code>, a class method <code class="py">class_hi(cls)</code>&nbsp;returning <code class="py">class</code>, and a static method <code class="py">static_hi()</code>&nbsp;returning <code class="py">static</code>. Create one <code class="py">Demo</code>&nbsp;object and print the three returned strings, one per line, in that order. Expected output:<br>
-instance<br>
-class<br>
-static</div>
+  <div class="text">This program takes no input. Define a class <code class="py">Demo</code>&nbsp;with an instance method <code class="py">instance_hi(self)</code>&nbsp;returning <code class="py">instance</code>, a class method <code class="py">class_hi(cls)</code>&nbsp;returning <code class="py">class</code>, and a static method <code class="py">static_hi()</code>&nbsp;returning <code class="py">static</code>. Create one <code class="py">Demo</code>&nbsp;object and print the three returned strings, in that order. Expected output:<br>
+Instance method: instance<br>
+Class method: class<br>
+Static method: static Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1413,8 +1432,8 @@ static</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Define a class <code class="py">Person</code>&nbsp;with public attribute <code class="py">name</code>, protected attribute <code class="py">_code</code>, and private attribute <code class="py">__salary</code>. The constructor sets <code class="py">name</code>, <code class="py">_code</code>&nbsp;and <code class="py">__salary</code>. Provide <code class="py">get_salary()</code>&nbsp;to return the private salary. Create <code class="py">Person(&quot;Anu&quot;, &quot;E01&quot;, 50000)</code>&nbsp;and print <code class="py">name</code>, <code class="py">_code</code>&nbsp;and <code class="py">get_salary()</code>&nbsp;on one line, separated by single spaces. Expected output:<br>
-Anu E01 50000</div>
+  <div class="text">This program takes no input. Define a class <code class="py">Person</code>&nbsp;with public attribute <code class="py">name</code>, protected attribute <code class="py">_code</code>, and private attribute <code class="py">__salary</code>. The constructor sets <code class="py">name</code>, <code class="py">_code</code>&nbsp;and <code class="py">__salary</code>. Provide <code class="py">get_salary()</code>&nbsp;to return the private salary. Create <code class="py">Person(&quot;Anu&quot;, &quot;E01&quot;, 50000)</code>&nbsp;and print the three values. Expected output:<br>
+Name: Anu, Code: E01, Salary: 50000 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1424,9 +1443,9 @@ Anu E01 50000</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;with a private attribute <code class="py">__marks</code>&nbsp;starting at <code class="py">0</code>. Provide <code class="py">get_marks()</code>&nbsp;and <code class="py">set_marks(value)</code>. The setter must reject a negative value by printing exactly <code class="py">Invalid marks</code>&nbsp;and leaving <code class="py">__marks</code>&nbsp;unchanged. Create one object, call <code class="py">set_marks(85)</code>, print the value from <code class="py">get_marks()</code>, then call <code class="py">set_marks(-1)</code>. Expected output:<br>
-85<br>
-Invalid marks</div>
+  <div class="text">This program takes no input. Define a class <code class="py">Student</code>&nbsp;with a private attribute <code class="py">__marks</code>&nbsp;starting at <code class="py">0</code>. Provide <code class="py">get_marks()</code>&nbsp;and <code class="py">set_marks(value)</code>. The setter must reject a negative value by printing exactly <code class="py">Error: Invalid marks</code>&nbsp;and leaving <code class="py">__marks</code>&nbsp;unchanged. Create one object, call <code class="py">set_marks(85)</code>, print the value from <code class="py">get_marks()</code>&nbsp;as <code class="py">Marks: &lt;value&gt;</code>, then call <code class="py">set_marks(-1)</code>. Expected output:<br>
+Marks: 85<br>
+Error: Invalid marks Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1436,8 +1455,8 @@ Invalid marks</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Demonstrate single inheritance. Define class <code class="py">Person</code>&nbsp;with attribute <code class="py">name</code>. Define subclass <code class="py">Student</code>&nbsp;that also stores <code class="py">roll</code>. Create <code class="py">Student(&quot;Anu&quot;, 101)</code>&nbsp;and print <code class="py">name</code>&nbsp;and <code class="py">roll</code>&nbsp;on one line, separated by a single space. Expected output:<br>
-Anu 101</div>
+  <div class="text">This program takes no input. Demonstrate single inheritance. Define class <code class="py">Person</code>&nbsp;with attribute <code class="py">name</code>. Define subclass <code class="py">Student</code>&nbsp;that also stores <code class="py">roll</code>. Create <code class="py">Student(&quot;Anu&quot;, 101)</code>&nbsp;and print both fields. Expected output:<br>
+Name: Anu, Roll: 101 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1447,10 +1466,10 @@ Anu 101</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Demonstrate multiple and multilevel inheritance. Define class <code class="py">A</code>&nbsp;with method <code class="py">show_a()</code>&nbsp;that prints exactly <code class="py">A</code>, and class <code class="py">B</code>&nbsp;with method <code class="py">show_b()</code>&nbsp;that prints exactly <code class="py">B</code>. Define class <code class="py">C</code>&nbsp;that inherits from both <code class="py">A</code>&nbsp;and <code class="py">B</code>; create a <code class="py">C</code>&nbsp;object and call <code class="py">show_a()</code>, then <code class="py">show_b()</code>. Separately, define class <code class="py">D</code>&nbsp;inheriting from <code class="py">A</code>&nbsp;and class <code class="py">E</code>&nbsp;inheriting from <code class="py">D</code>; create an <code class="py">E</code>&nbsp;object and call <code class="py">show_a()</code>. Expected output:<br>
-A<br>
-B<br>
-A</div>
+  <div class="text">This program takes no input. Demonstrate multiple and multilevel inheritance. Define class <code class="py">A</code>&nbsp;with method <code class="py">show_a()</code>&nbsp;that prints exactly <code class="py">From A: A</code>, and class <code class="py">B</code>&nbsp;with method <code class="py">show_b()</code>&nbsp;that prints exactly <code class="py">From B: B</code>. Define class <code class="py">C</code>&nbsp;that inherits from both <code class="py">A</code>&nbsp;and <code class="py">B</code>; create a <code class="py">C</code>&nbsp;object and call <code class="py">show_a()</code>, then <code class="py">show_b()</code>. Separately, define class <code class="py">D</code>&nbsp;inheriting from <code class="py">A</code>&nbsp;and class <code class="py">E</code>&nbsp;inheriting from <code class="py">D</code>; create an <code class="py">E</code>&nbsp;object and call <code class="py">show_a()</code>. Expected output:<br>
+From A: A<br>
+From B: B<br>
+From A: A Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1460,9 +1479,9 @@ A</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Demonstrate method overriding. Define class <code class="py">Parent</code>&nbsp;with method <code class="py">greet()</code>&nbsp;that prints exactly <code class="py">Hello from Parent</code>. Define subclass <code class="py">Child</code>&nbsp;that overrides <code class="py">greet()</code>&nbsp;to print exactly <code class="py">Hello from Child</code>. Create one <code class="py">Parent</code>&nbsp;and one <code class="py">Child</code>&nbsp;and call <code class="py">greet()</code>&nbsp;on the parent first, then on the child. Expected output:<br>
-Hello from Parent<br>
-Hello from Child</div>
+  <div class="text">This program takes no input. Demonstrate method overriding. Define class <code class="py">Parent</code>&nbsp;with method <code class="py">greet()</code>&nbsp;that prints exactly <code class="py">Parent: Hello from Parent</code>. Define subclass <code class="py">Child</code>&nbsp;that overrides <code class="py">greet()</code>&nbsp;to print exactly <code class="py">Child: Hello from Child</code>. Create one <code class="py">Parent</code>&nbsp;and one <code class="py">Child</code>&nbsp;and call <code class="py">greet()</code>&nbsp;on the parent first, then on the child. Expected output:<br>
+Parent: Hello from Parent<br>
+Child: Hello from Child Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1472,9 +1491,9 @@ Hello from Child</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no input. Demonstrate polymorphism using method overriding. Define class <code class="py">Shape</code>&nbsp;with method <code class="py">area()</code>&nbsp;returning <code class="py">0</code>. Define <code class="py">Square</code>&nbsp;with side <code class="py">4</code>&nbsp;and <code class="py">area()</code>&nbsp;returning side times side. Define <code class="py">Circle</code>&nbsp;with radius <code class="py">3</code>&nbsp;and <code class="py">area()</code>&nbsp;returning <code class="py">3.14 * radius * radius</code>. Place one <code class="py">Square</code>&nbsp;and one <code class="py">Circle</code>&nbsp;in a list, in that order, and print each object&#x27;s area by iterating over the list, one value per line. Expected output:<br>
-16<br>
-28.26</div>
+  <div class="text">This program takes no input. Demonstrate polymorphism using method overriding. Define class <code class="py">Shape</code>&nbsp;with method <code class="py">area()</code>&nbsp;returning <code class="py">0</code>. Define <code class="py">Square</code>&nbsp;with side <code class="py">4</code>&nbsp;and <code class="py">area()</code>&nbsp;returning side times side. Define <code class="py">Circle</code>&nbsp;with radius <code class="py">3</code>&nbsp;and <code class="py">area()</code>&nbsp;returning <code class="py">3.14 * radius * radius</code>. Place one <code class="py">Square</code>&nbsp;and one <code class="py">Circle</code>&nbsp;in a list, in that order, and print each object&#x27;s area by iterating over the list, one line per object, as <code class="py">Area: &lt;value&gt;</code>. Expected output:<br>
+Area: 16<br>
+Area: 28.26 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1485,7 +1504,7 @@ Hello from Child</div>
   </header>
   
   <div class="text">This program takes no input. Demonstrate operator overloading. Define class <code class="py">Point</code>&nbsp;with attributes <code class="py">x</code>&nbsp;and <code class="py">y</code>. Overload <code class="py">+</code>&nbsp;so that <code class="py">Point + Point</code>&nbsp;returns a new <code class="py">Point</code>&nbsp;whose coordinates are the sums of the matching coordinates. Overload <code class="py">__str__</code>&nbsp;so that printing a point shows <code class="py">(x, y)</code>, with a comma and one space between the coordinates. Create <code class="py">Point(1, 2)</code>&nbsp;and <code class="py">Point(3, 4)</code>&nbsp;and print their sum. Expected output:<br>
-(4, 6)</div>
+Sum: (4, 6) Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1496,7 +1515,7 @@ Hello from Child</div>
   </header>
   
   <div class="text">This program takes no input. Demonstrate abstraction using the <code class="py">abc</code>&nbsp;module. Define an abstract class <code class="py">Shape</code>&nbsp;with abstract method <code class="py">area()</code>. Define concrete subclass <code class="py">Square</code>&nbsp;with side <code class="py">5</code>&nbsp;that implements <code class="py">area()</code>&nbsp;as side times side. Create <code class="py">Square(5)</code>&nbsp;and print its area. Do not instantiate <code class="py">Shape</code>. Expected output:<br>
-25</div>
+Area: 25 Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1512,7 +1531,7 @@ def say_hello(name):<br>
 &nbsp;&nbsp;&nbsp;&nbsp;print(f&quot;Hello, {name}!&quot;)<br>
 <br>
 In a second file named <code class="py">main.py</code>, import the module as <code class="py">greetings</code>&nbsp;and call <code class="py">greetings.say_hello(&quot;Madhav&quot;)</code>. The program output must be:<br>
-Hello, Madhav!</div>
+Hello, Madhav! Print every output line using an f-string.</div>
 </article>
 <article class="q">
   <header>
@@ -1522,9 +1541,9 @@ Hello, Madhav!</div>
     <span class="meta">Object-oriented programming</span>
   </header>
   
-  <div class="text">This program takes no standard input. Create a custom package named <code class="py">mypackage</code>&nbsp;with <code class="py">__init__.py</code>; module <code class="py">math_utils.py</code>&nbsp;containing <code class="py">add(a, b)</code>&nbsp;that returns <code class="py">a + b</code>; and module <code class="py">string_utils.py</code>&nbsp;containing <code class="py">shout(text)</code>&nbsp;that returns <code class="py">text.upper()</code>. In a main program, import both functions, print <code class="py">add(2, 3)</code>, then print <code class="py">shout(&quot;hi&quot;)</code>. Expected output:<br>
-5<br>
-HI</div>
+  <div class="text">This program takes no standard input. Create a custom package named <code class="py">mypackage</code>&nbsp;with <code class="py">__init__.py</code>; module <code class="py">math_utils.py</code>&nbsp;containing <code class="py">add(a, b)</code>&nbsp;that returns <code class="py">a + b</code>; and module <code class="py">string_utils.py</code>&nbsp;containing <code class="py">shout(text)</code>&nbsp;that returns <code class="py">text.upper()</code>. In a main program, import both functions, print <code class="py">add(2, 3)</code>&nbsp;and <code class="py">shout(&quot;hi&quot;)</code>. Expected output:<br>
+Sum: 5<br>
+Shout: HI Print every output line using an f-string.</div>
 </article>
 </body>
 </html>
