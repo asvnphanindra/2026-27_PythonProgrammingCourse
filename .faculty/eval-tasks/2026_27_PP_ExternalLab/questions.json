@@ -1,133 +1,1104 @@
 [
-  {"id": "LAB-004", "lab": 4, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read a person's name as a string into `name` and age as an integer into `age`. Compute `age_next_year = age + 1` and `birth_year = 2026 - age`. Display:\nName: <name>\nAge: <age>\nAge next year: <age_next_year>\nBirth year: <birth_year>"},
-  {"id": "LAB-005", "lab": 5, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read two numbers as floating-point values into `a` and `b`. Compute `sum = a + b`, `difference = a - b`, `product = a * b`, and `average = (a + b) / 2`. Display:\nSum: <sum>\nDifference: <difference>\nProduct: <product>\nAverage: <average>"},
-  {"id": "LAB-006", "lab": 6, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read the number of pens as an integer into `quantity` and the price per pen as a floating-point value into `price`. Compute `total = quantity * price`. Display:\nTotal: <total>\nType of quantity: <type of quantity>\nType of price: <type of price>\nType of total: <type of total>"},
-  {"id": "LAB-007", "lab": 7, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read temperature in Celsius as a floating-point value into `celsius`. Convert it using `fahrenheit = (celsius * 9 / 5) + 32`. Display:\nFahrenheit: <fahrenheit>"},
-  {"id": "LAB-008", "lab": 8, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read two integers into `a` and `b`. Swap them without using a third variable (tuple assignment is allowed). Display:\nAfter swap: <a> <b>"},
-  {"id": "LAB-009", "lab": 9, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read the length and breadth of a rectangle as floating-point values into `length` and `breadth`. Display area (`length * breadth`) and perimeter (`2 * (length + breadth)`) as:\nArea: <area>\nPerimeter: <perimeter>"},
-  {"id": "LAB-010", "lab": 10, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read two integers `a` and `b`. Display, each on a separate line:\nSum: <a + b>\nDifference: <a - b>\nProduct: <a * b>\nDivision: <a / b>\nFloor division: <a // b>\nRemainder: <a % b>\nPower: <a ** b>"},
-  {"id": "LAB-011", "lab": 11, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read an integer into `n`. Display `True` if `n` is even and `False` if `n` is odd, using the `%` operator. Print only the Boolean value."},
-  {"id": "LAB-012", "lab": 12, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read two integers `a` and `b`. Display six Boolean results, one per line, for `a > b`, `a < b`, `a >= b`, `a <= b`, `a == b`, and `a != b`."},
-  {"id": "LAB-013", "lab": 13, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read a candidate's age and years of work experience as integers into `age` and `experience`. Display `Eligible` if `age >= 18` and `experience >= 2`; otherwise display `Not eligible`."},
-  {"id": "LAB-014", "lab": 14, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read a word into `word` and a single character into `ch`. Display `ch in word` on the first line and `ch not in word` on the second line."},
-  {"id": "LAB-015", "lab": 15, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to demonstrate `is` and `is not`. Create `a = [1, 2, 3]`, set `b = a`, and set `c = [1, 2, 3]`. Display four Boolean results, one per line: `a is b`, `a is c`, `a is not b`, and `a is not c`."},
-  {"id": "LAB-016", "lab": 16, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read three integers `p`, `q` and `r`. Evaluate `p - q + r * 2` and display the result on the first line. On the second line, write one sentence stating that multiplication is performed before subtraction and addition."},
-  {"id": "LAB-017", "lab": 17, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read principal, time in years and rate of interest as floating-point values into `principal`, `time_years` and `rate`. Compute simple interest as `SI = (principal * time_years * rate) / 100`. Display:\nSimple interest: <SI>"},
-  {"id": "LAB-018", "lab": 18, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read principal, time in years and rate of interest as floating-point values into `principal`, `time_years` and `rate`. Compute `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`. Display:\nAmount: <Amount>\nCompound interest: <CI>"},
-  {"id": "LAB-019", "lab": 19, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read three integers `a`, `b` and `c`. Display `a + b * c` on the first line and `(a + b) * c` on the second line. On the third line, write one sentence stating that parentheses change the order of evaluation, so the two results may differ."},
-  {"id": "LAB-020", "lab": 20, "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "text": "Write a Python program to read a positive integer `n`. Display the sum of the first `n` natural numbers using `n * (n + 1) / 2` as:\nSum: <result>"},
-  {"id": "EASY-021", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Square and cube of a read integer.", "text": "Write a Python program to read an integer into `n`. Display its square and cube as:\nSquare: <n * n>\nCube: <n * n * n>"},
-  {"id": "EASY-022", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Area and circumference of a circle using pi = 3.14.", "text": "Write a Python program to read the radius of a circle as a floating-point value into `radius`. Use `pi = 3.14`. Compute `area = pi * radius * radius` and `circumference = 2 * pi * radius`. Display:\nArea: <area>\nCircumference: <circumference>"},
-  {"id": "EASY-023", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Average of three floating-point numbers.", "text": "Write a Python program to read three numbers as floating-point values into `a`, `b` and `c`. Compute `average = (a + b + c) / 3`. Display:\nAverage: <average>"},
-  {"id": "EASY-024", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Convert total minutes into hours and leftover minutes.", "text": "Write a Python program to read a non-negative integer number of minutes into `total_minutes`. Compute `hours = total_minutes // 60` and `minutes = total_minutes % 60`. Display:\nHours: <hours>\nMinutes: <minutes>"},
-  {"id": "EASY-025", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Area and perimeter of a square.", "text": "Write a Python program to read the side of a square as a floating-point value into `side`. Display area (`side * side`) and perimeter (`4 * side`) as:\nArea: <area>\nPerimeter: <perimeter>"},
-  {"id": "EASY-026", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Convert kilometres to metres.", "text": "Write a Python program to read a distance in kilometres as a floating-point value into `km`. Convert it using `metres = km * 1000`. Display:\nMetres: <metres>"},
-  {"id": "EASY-027", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Logical AND, OR and NOT on two Boolean values.", "text": "Write a Python program to read two Boolean values into `p` and `q`. Enter each value as `True` or `False` and convert the input with a comparison such as `input() == \"True\"`. Display three results, one per line: `p and q`, `p or q`, and `not p`."},
-  {"id": "EASY-028", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Last decimal digit of a non-negative integer.", "text": "Write a Python program to read a non-negative integer into `n`. Display its last decimal digit using `n % 10` as:\nLast digit: <digit>"},
-  {"id": "EASY-029", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Convert Fahrenheit temperature to Celsius.", "text": "Write a Python program to read temperature in Fahrenheit as a floating-point value into `fahrenheit`. Convert it using `celsius = (fahrenheit - 32) * 5 / 9`. Display:\nCelsius: <celsius>"},
-  {"id": "EASY-030", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Volume of a cube from its side length.", "text": "Write a Python program to read the side of a cube as a floating-point value into `side`. Display the volume (`side * side * side`) as:\nVolume: <volume>"},
-  {"id": "EASY-031", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "ASCII code of a single input character.", "text": "Write a Python program to read a single character into `ch`. Display its ASCII code using `ord(ch)` as:\nASCII: <code>"},
-  {"id": "EASY-032", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Round a floating-point number to two decimal places.", "text": "Write a Python program to read a floating-point number into `value`. Display the value rounded to 2 decimal places using `round(value, 2)` as:\nRounded: <result>"},
-  {"id": "EASY-033", "unit": "I", "topic": "Python fundamentals", "level": "Easy", "marks": 25, "new": true, "description": "Absolute difference of two integers.", "text": "Write a Python program to read two integers into `a` and `b`. Display the absolute difference using `abs(a - b)` as:\nAbsolute difference: <value>"},
-
-  {"id": "LAB-022", "lab": 22, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read an integer into `n`. Display `Positive` if `n > 0`, `Negative` if `n < 0`, and `Zero` if `n == 0`."},
-  {"id": "LAB-023", "lab": 23, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read three floating-point numbers into `a`, `b` and `c`. Using nested `if` statements, display the largest value as:\nLargest: <value>"},
-  {"id": "LAB-024", "lab": 24, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read three floating-point numbers into `a`, `b` and `c`. Using nested `if` statements, display the smallest value as:\nSmallest: <value>"},
-  {"id": "LAB-025", "lab": 25, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a year as an integer into `year`. Display `Leap year` if the year is divisible by 400, or divisible by 4 but not by 100; otherwise display `Not a leap year`."},
-  {"id": "LAB-026", "lab": 26, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a person's age as an integer into `age`. Display `Eligible to vote` if `age >= 18`; otherwise display `Not eligible to vote`."},
-  {"id": "LAB-027", "lab": 27, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read an integer mark into `mark` (assume `0 <= mark <= 100`). Display the grade: `A` if `mark >= 90`; `B` if `80 <= mark < 90`; `C` if `70 <= mark < 80`; otherwise `D`."},
-  {"id": "LAB-028", "lab": 28, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer into `n`. Display `Prime` if `n` is a prime number; otherwise display `Not prime`. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself."},
-  {"id": "LAB-029", "lab": 29, "unit": "II", "topic": "Conditional statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read three angles of a triangle as floating-point values in degrees into `a`, `b` and `c`. Display `Valid` if all angles are greater than 0 and `a + b + c == 180`; otherwise display `Invalid`."},
-
-  {"id": "LAB-030", "lab": 30, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `N`. Using a `for` loop, display all integers from 1 to `N` inclusive, one per line."},
-  {"id": "LAB-031", "lab": 31, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read an integer into `n`. Using the absolute value of `n`, display the sum of its decimal digits as:\nDigit sum: <sum>"},
-  {"id": "LAB-032", "lab": 32, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a non-negative integer into `n`. Display the integer formed by reversing its decimal digits. Leading zeros in the reverse need not be kept (for example, 120 reversed is 21). Display:\nReversed: <value>"},
-  {"id": "LAB-033", "lab": 33, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer into `n`. Display its multiplication table for multipliers 1 through 10, one line each, in the form:\n<n> x <i> = <n * i>"},
-  {"id": "LAB-034", "lab": 34, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a non-negative integer into `n`. Display its factorial, where `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`, as:\nFactorial: <value>"},
-  {"id": "LAB-035", "lab": 35, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `N`. Display all prime numbers between 1 and `N` inclusive, one per line."},
-  {"id": "LAB-036", "lab": 36, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `N`, then read `N` integers. Display the largest among them as:\nLargest: <value>"},
-  {"id": "LAB-037", "lab": 37, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `N`, then read `N` numbers as floating-point values. Display their sum and average as:\nSum: <sum>\nAverage: <average>"},
-  {"id": "LAB-038", "lab": 38, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `N`. Display the first `N` terms of the Fibonacci sequence, one per line, using `F1 = 0`, `F2 = 1`, and each later term equal to the sum of the two preceding terms."},
-  {"id": "LAB-039", "lab": 39, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive 3-digit integer into `n`. Display `Armstrong` if the sum of the cubes of its digits equals `n`; otherwise display `Not Armstrong`."},
-  {"id": "LAB-040", "lab": 40, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a non-negative integer into `n`. Display `Palindrome` if the number reads the same forwards and backwards (for example, 121); otherwise display `Not a palindrome`."},
-  {"id": "LAB-041", "lab": 41, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer into `n`. Using a `while` loop, display its multiplication table for multipliers 1 through 10, one line each, in the form:\n<n> x <i> = <n * i>"},
-  {"id": "LAB-042", "lab": 42, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program to read a non-negative integer into `n` and display how many digits it has. Example: `1205` has `4` digits, and `0` has `1` digit. Display:\nDigits: <count>"},
-  {"id": "LAB-043", "lab": 43, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program that displays the integers from 1 to 10, but stops before displaying 8, using a loop and `break`. Expected output (one number per line):\n1\n2\n3\n4\n5\n6\n7"},
-  {"id": "LAB-044", "lab": 44, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program that displays every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and `continue`. Display one number per line."},
-  {"id": "LAB-045", "lab": 45, "unit": "II", "topic": "Iterative statements", "level": "Medium", "marks": 35, "text": "Write a Python program that loops from 1 to 10. Skip `5` using `continue`. Stop before `8` using `break` (do not print `8` or any later number). Include exactly one `pass` statement. Expected output (one number per line):\n1\n2\n3\n4\n6\n7"},
-
-  {"id": "LAB-046", "lab": 46, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive integer `n` and print a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space. For `n = 4`, the expected output is:\n*\n* *\n* * *\n* * * *"},
-  {"id": "LAB-047", "lab": 47, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive integer `n` and print an inverted right-angled triangle of stars. The first row contains `n` stars and each next row has one fewer. Stars on a row are separated by a single space. For `n = 4`, the expected output is:\n* * * *\n* * *\n* *\n*"},
-  {"id": "LAB-048", "lab": 48, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive integer `n` and print a number pyramid. Row `i` contains the integers `1` to `i`, separated by spaces, and is centred with leading spaces. For `n = 4`, the expected output is:\n   1\n  1 2\n 1 2 3\n1 2 3 4"},
-  {"id": "LAB-049", "lab": 49, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive odd integer `n` and print a diamond of stars. Stars on the same row are separated by a single space. For `n = 5`, the expected output is:\n  *\n * *\n* * *\n * *\n  *"},
-  {"id": "LAB-050", "lab": 50, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive integer `n` and print the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space. For `n = 5`, the expected output is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"},
-  {"id": "LAB-051", "lab": 51, "unit": "II", "topic": "Pattern generation", "level": "Difficult", "marks": 40, "text": "Write a Python program to read a positive integer `n` and print Floyd's triangle with `n` rows. Consecutive positive integers start from 1; row `i` has `i` numbers separated by spaces. For `n = 4`, the expected output is:\n1\n2 3\n4 5 6\n7 8 9 10"},
-
-  {"id": "LAB-052", "lab": 52, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a first name into `first` and a last name into `last`. Display:\n(i) `first`, a space, and `last` on one line\n(ii) `first` repeated 3 times\n(iii) the first three characters of `last`"},
-  {"id": "LAB-053", "lab": 53, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a sentence into `sentence`. Display, each on a separate line: (i) its length; (ii) the uppercase form; (iii) the lowercase form; (iv) the sentence after `strip()`; (v) the list of words from `split()`."},
-  {"id": "LAB-054", "lab": 54, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a string into `text`. Ignore spaces and treat uppercase and lowercase as the same. Display `Palindrome` if the cleaned text reads the same forwards and backwards; otherwise display `Not a palindrome`."},
-  {"id": "LAB-055", "lab": 55, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a string into `text` and display its reverse on one line."},
-  {"id": "LAB-056", "lab": 56, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a sentence into `sentence`. Count vowels (`a e i o u`, either case), consonants (other alphabetic characters), digit characters, and space characters. Display four integers on one line in that order, separated by spaces."},
-  {"id": "LAB-058", "lab": 58, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read a string into `text`. Count how many times each character appears, ignoring spaces. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the result as a dictionary. For input `hello world`, the output is:\n{'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1}"},
-  {"id": "LAB-059", "lab": 59, "unit": "II", "topic": "String manipulation", "level": "Medium", "marks": 35, "text": "Write a Python program to read two strings into `s1` and `s2`. Ignore letter case and spaces. Display `Anagram` if they contain exactly the same characters with the same frequencies; otherwise display `Not an anagram`."},
-
-  {"id": "LAB-060", "lab": 60, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program to read five integers into a list named `numbers`. Display the whole list on the first line, then display each element on its own line by traversing the list."},
-  {"id": "LAB-061", "lab": 61, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program that starts with `numbers = [10, 20, 30]`. Perform these operations in order and display the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`. Display five lists, one per line."},
-  {"id": "LAB-062", "lab": 62, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program to read five integers into a list named `numbers`. Display the largest and the smallest element as:\nLargest: <max>\nSmallest: <min>"},
-  {"id": "LAB-063", "lab": 63, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program to read a positive integer `n`, then read `n` integers into a list. Display a new list with duplicates removed, keeping the first occurrence of each value."},
-  {"id": "LAB-065", "lab": 65, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Given `student = (\"Anu\", 101, 8.5)`, where the fields are name, roll number and CGPA, write a Python program to display the tuple on the first line, then display each field on its own line using indexing (`student[0]`, `student[1]`, `student[2]`)."},
-  {"id": "LAB-066", "lab": 66, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Given `point1 = (2, 5)` and `point2 = (7, 1)`, write a Python program that displays: (i) `point1 + point2`; (ii) the last two elements of that concatenation using a slice; (iii) the unpacked values of `point1` as `x` and `y` printed on one line. Display (i), (ii) and (iii) on separate lines."},
-  {"id": "LAB-067", "lab": 67, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program to read two integers into `a` and `b`. Swap them using tuple unpacking (`a, b = b, a`) and display:\nAfter swap: <a> <b>"},
-  {"id": "LAB-068", "lab": 68, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Given `scores = (18, 22, 15, 25)`, write a Python program that displays:\nMaximum: <max>\nMinimum: <min>"},
-  {"id": "LAB-069", "lab": 69, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Given `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, write a Python program that displays the union, the intersection, and the difference `set_a - set_b`, each on a separate line."},
-  {"id": "LAB-070", "lab": 70, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Write a Python program that starts with an empty set named `values`. Add `1`, `2` and `3` using `add`. Remove `2` using `remove`. Discard `9` using `discard` (this must not raise an error). Display whether `3` is in the set (`True` or `False`) on the first line, and display the final set on the second line."},
-  {"id": "LAB-071", "lab": 71, "unit": "III", "topic": "Lists, tuples and sets", "level": "Medium", "marks": 35, "text": "Given `rolls = [11, 12, 11, 13, 12]`, write a Python program that converts the list to a set and displays the number of unique roll numbers as:\nUnique rolls: <count>"},
-
-  {"id": "LAB-072", "lab": 72, "unit": "III", "topic": "Functions and recursion", "level": "Medium", "marks": 35, "text": "Define a function `rectangle_area_perimeter(length, breadth)` that returns the area and the perimeter of a rectangle. Write a Python program to read `length` and `breadth` as floating-point values, call the function, and display:\nArea: <area>\nPerimeter: <perimeter>"},
-  {"id": "LAB-073", "lab": 73, "unit": "III", "topic": "Functions and recursion", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines `power(base, exp=2)` returning `base ** exp`. Call it three times and display each result on its own line: `power(5)` (uses the default `exp`), `power(2, 3)`, and `power(base=4, exp=3)`."},
-  {"id": "LAB-074", "lab": 74, "unit": "III", "topic": "Functions and recursion", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines `print_details(**kwargs)` to display each keyword name and value as `name = value` on a separate line, and `add_all(*args)` to return the sum of numeric arguments. Call `print_details(name=\"Anu\", age=20)`, then display the result of `add_all(1, 2, 3, 4)`."},
-  {"id": "LAB-075", "lab": 75, "unit": "III", "topic": "Functions and recursion", "level": "Difficult", "marks": 40, "text": "Write a Python program to demonstrate local and global scope. Create a global variable `x = 10`. Define a function that assigns `x = 20` without using `global`. Display `x` inside the function as `Inside: 20`, call the function, then display the global `x` as `Outside: 10`."},
-  {"id": "LAB-076", "lab": 76, "unit": "III", "topic": "Functions and recursion", "level": "Medium", "marks": 35, "text": "Write a recursive function `factorial(n)` that returns `n!`, where `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`. Read a non-negative integer `n`, call `factorial(n)`, and display:\nFactorial: <value>"},
-  {"id": "LAB-077", "lab": 77, "unit": "III", "topic": "Functions and recursion", "level": "Medium", "marks": 35, "text": "Write a recursive function that returns the nth Fibonacci number, with `F(0) = 0` and `F(1) = 1`. Read a positive integer `n` and display the first `n` Fibonacci numbers, one per line (`F(0)` through `F(n - 1)`)."},
-  {"id": "LAB-078", "lab": 78, "unit": "III", "topic": "Functions and recursion", "level": "Medium", "marks": 35, "text": "Write a recursive function `gcd(a, b)` for non-negative integers, where `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`. Read `a` and `b`, call `gcd(a, b)`, and display:\nGCD: <value>"},
-  {"id": "LAB-079", "lab": 79, "unit": "III", "topic": "Functions and recursion", "level": "Difficult", "marks": 40, "text": "Given `numbers = [1, 2, 3, 4, 5, 6]`, write a Python program that uses `filter` with a `lambda` to keep the even numbers, then uses `map` with a `lambda` to square each kept number. Display the resulting list of squares."},
-
-  {"id": "LAB-080", "lab": 80, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Medium", "marks": 35, "text": "Given `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, write a Python program to read an item name into `item` and a quantity as an integer into `quantity`. If the item exists, display the payable amount as price × quantity:\nPayable: <amount>\nOtherwise display:\nItem not found"},
-  {"id": "LAB-081", "lab": 81, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Medium", "marks": 35, "text": "Given `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, write a Python program that updates Anu's number to `\"9999900001\"`. Then display all keys, all values, and all key–value pairs, each on a separate line. Display the number for `\"Bala\"` using `get`. Remove `\"Bala\"` using `pop`, then display the dictionary."},
-  {"id": "LAB-082", "lab": 82, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Medium", "marks": 35, "text": "Write a Python program to read a sentence into `sentence`. Count the frequency of each word, treating uppercase and lowercase as the same. Display each word and its count as `word:count`, one per line, in first-occurrence order."},
-  {"id": "LAB-083", "lab": 83, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Medium", "marks": 35, "text": "Given `student = {\"name\": \"Anu\", \"marks\": {\"math\": 88, \"science\": 92}}`, write a Python program that displays the student name on the first line and the science marks on the second line, using nested dictionary access."},
-  {"id": "LAB-084", "lab": 84, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Medium", "marks": 35, "text": "Given `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, write a Python program that displays each student name and marks on a separate line as `<name> <marks>`, by iterating through the dictionary."},
-  {"id": "LAB-085", "lab": 85, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Difficult", "marks": 40, "text": "Given `numbers = [1, 2, 3, 4, 5, 6]`, write a Python program that uses list comprehension to build and display, on separate lines: (i) the list of squares of all numbers; (ii) the list of only the even numbers."},
-  {"id": "LAB-086", "lab": 86, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Difficult", "marks": 40, "text": "Given `words = [\"hi\", \"python\", \"lab\", \"code\"]`, write a Python program that uses dictionary comprehension to build a dictionary mapping each word to its length, then display that dictionary."},
-  {"id": "LAB-087", "lab": 87, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Difficult", "marks": 40, "text": "Given `d1 = {\"a\": 1, \"b\": 2}` and `d2 = {\"b\": 3, \"c\": 4}`, write a Python program that merges them into a new dictionary. If a key appears in both, keep the value from `d2`. Display the merged dictionary."},
-  {"id": "LAB-088", "lab": 88, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Difficult", "marks": 40, "text": "Write a Python program that stores these student records in a dictionary, using roll number as the key and a nested dictionary with keys `name`, `marks` and `grade`:\n101: Anu, 88, A\n102: Bala, 72, B\n103: Chitra, 95, A\nDisplay all records. Then read a roll number. If it exists, display that student's nested dictionary; otherwise display `Not found`."},
-  {"id": "LAB-089", "lab": 89, "unit": "IV", "topic": "Dictionaries and comprehensions", "level": "Difficult", "marks": 40, "text": "Given `students = [{\"name\": \"Anu\", \"marks\": 88}, {\"name\": \"Bala\", \"marks\": 72}, {\"name\": \"Chitra\", \"marks\": 95}]`, write a Python program that displays the list sorted in ascending order of `marks`."},
-
-  {"id": "LAB-090", "lab": 90, "unit": "IV", "topic": "File handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that creates a text file named `notes.txt` with exactly these three lines: `Python`, `File handling`, and `Lab task`. Then open `notes.txt`, read all of its contents, and display them."},
-  {"id": "LAB-091", "lab": 91, "unit": "IV", "topic": "File handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that creates a text file named `students.txt` containing exactly these five names, one per line: `Anu`, `Bala`, `Chitra`, `Deepak`, and `Esha`. Then display `Written` after the file is closed."},
-  {"id": "LAB-092", "lab": 92, "unit": "IV", "topic": "File handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that creates `notes.txt` with exactly these three lines: `Python is easy`, `File handling lab`, and `Count words lines`. Read the file and display: (i) the full contents; (ii) the number of lines; (iii) the number of words (split on whitespace); (iv) the number of characters."},
-  {"id": "LAB-093", "lab": 93, "unit": "IV", "topic": "File handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that creates `sample.txt` with exactly these three lines: `Line one`, `Line two`, and `Line three`. Copy the entire contents into `copy.txt`, then display `Copy complete`."},
-  {"id": "LAB-094", "lab": 94, "unit": "IV", "topic": "File handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that creates `story.txt` with the text `I learn Python. Python is useful.`. Replace every occurrence of `Python` with `Java`, write the result to `story_updated.txt`, then display the contents of `story.txt` followed by the contents of `story_updated.txt`."},
-
-  {"id": "LAB-095", "lab": 95, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Write a Python program to read two values intended to be numbers into `a` and `b`, then display `a / b`. Use `try` and `except`. If either input cannot be converted to a number, display `Invalid number`."},
-  {"id": "LAB-096", "lab": 96, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Given `data = [10, 20, 30]`, write a Python program that reads an index and displays `data[index]`. Use separate `except` blocks: if the input is not a valid integer, display `Index is not an integer`; if the index is out of range, display `Index is out of range`."},
-  {"id": "LAB-097", "lab": 97, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Write a Python program to read two numbers and display their quotient. Use `try`, `except`, `else` and `finally`: display `Error in input or division` on invalid input or division by zero; in `else`, display `Success: <quotient>`; in `finally`, always display `Program finished.`."},
-  {"id": "LAB-098", "lab": 98, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Write a Python program to read two values intended to be numbers and display their quotient. Handle `ValueError` with `Invalid number` and `ZeroDivisionError` with `Cannot divide by zero`. After the attempt, always display `Program finished.`."},
-  {"id": "LAB-099", "lab": 99, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Write a Python program to read an integer `age`. If `age < 0`, raise `ValueError` with the message `Invalid age`. Catch the exception and display the exception message. If the age is valid, display the age."},
-  {"id": "LAB-100", "lab": 100, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Define a custom exception class `InvalidMarkError`. Write a Python program to read a mark as an integer. Raise `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive. Catch the exception and display its message. If the mark is valid, display the mark."},
-  {"id": "LAB-101", "lab": 101, "unit": "IV", "topic": "Exception handling", "level": "Difficult", "marks": 40, "text": "Write a Python program that repeatedly reads a value until the user enters a valid integer. Catch invalid entries with exception handling and display `Invalid input, try again`. When a valid integer is entered, display that integer and stop."},
-
-  {"id": "LAB-102", "lab": 102, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `name` and `marks` separated by a space. Create one `Student` object, assign `name = \"Anu\"` and `marks = 90`, display both attributes, then call `display()`."},
-  {"id": "LAB-103", "lab": 103, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines a class `Student` whose constructor (`__init__`) initialises `name` and `marks`. Create `Student(\"Anu\", 90)` and display `name` and `marks` on one line separated by a space."},
-  {"id": "LAB-104", "lab": 104, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines a class `Demo` with: an instance method `instance_hi(self)` returning `instance`; a class method `class_hi(cls)` returning `class`; and a static method `static_hi()` returning `static`. Create one `Demo` object and display the three returned strings, one per line."},
-  {"id": "LAB-105", "lab": 105, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets `name`, `_code` and `__salary`. Provide `get_salary()` to return the private salary. Create `Person(\"Anu\", \"E01\", 50000)` and display `name`, `_code` and `get_salary()` on one line, separated by spaces."},
-  {"id": "LAB-106", "lab": 106, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that defines a class `Student` with a private attribute `__marks` starting at `0`. Provide `get_marks()` and `set_marks(value)`. The setter must reject a negative value by displaying `Invalid marks` and leaving `__marks` unchanged. Create one object, call `set_marks(85)`, display the value from `get_marks()`, then call `set_marks(-1)`."},
-  {"id": "LAB-107", "lab": 107, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Create `Student(\"Anu\", 101)` and display `name` and `roll` on one line, separated by a space."},
-  {"id": "LAB-108", "lab": 108, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates multiple and multilevel inheritance. Define class `A` with method `show_a()` that prints `A`, and class `B` with method `show_b()` that prints `B`. Define class `C` that inherits from both `A` and `B`; create a `C` object and call both methods. Separately, define class `D` inheriting from `A` and class `E` inheriting from `D`; create an `E` object and call `show_a()`."},
-  {"id": "LAB-109", "lab": 109, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates method overriding. Define class `Parent` with method `greet()` that prints `Hello from Parent`. Define subclass `Child` that overrides `greet()` to print `Hello from Child`. Create one `Parent` and one `Child` and call `greet()` on each."},
-  {"id": "LAB-110", "lab": 110, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates polymorphism using method overriding. Define class `Shape` with method `area()` returning `0`. Define `Square` with side `4` and `area()` returning side × side. Define `Circle` with radius `3` and `area()` returning `3.14 * radius * radius`. Place one `Square` and one `Circle` in a list and display each object's area by iterating over the list, one value per line."},
-  {"id": "LAB-111", "lab": 111, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` whose coordinates are the sums of the matching coordinates. Overload `__str__` so that printing a point shows `(x, y)`. Create `Point(1, 2)` and `Point(3, 4)` and display their sum."},
-  {"id": "LAB-112", "lab": 112, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program that demonstrates abstraction using the `abc` module. Define an abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` with side `5` that implements `area()` as side × side. Create `Square(5)` and display its area. Do not instantiate `Shape`."},
-  {"id": "LAB-113", "lab": 113, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program to create and import a user-defined module. Save this function in a file named `mymodule.py`:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`. The program output must be:\nHello, Madhav!"},
-  {"id": "LAB-114", "lab": 114, "unit": "V", "topic": "Object-oriented programming", "level": "Difficult", "marks": 40, "text": "Write a Python program to create a custom package named `mypackage` with: `__init__.py`; module `math_utils.py` containing `add(a, b)` that returns `a + b`; and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, display `add(2, 3)`, then display `shout(\"hi\")`. Expected output:\n5\nHI"}
+  {
+    "id": "LAB-004",
+    "lab": 4,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is the name, read as a string into `name`. The second line is the age, read as an integer into `age`. Compute `age_next_year = age + 1` and `birth_year = 2026 - age`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nName: <name>\nAge: <age>\nAge next year: <age_next_year>\nBirth year: <birth_year>"
+  },
+  {
+    "id": "LAB-005",
+    "lab": 5,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as floating-point values. Compute `sum = a + b`, `difference = a - b`, `product = a * b`, and `average = (a + b) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nSum: <sum>\nDifference: <difference>\nProduct: <product>\nAverage: <average>"
+  },
+  {
+    "id": "LAB-006",
+    "lab": 6,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `quantity`, read as an integer. The second line is `price`, read as a floating-point value. Compute `total = quantity * price`. Display each type using `type(...)`, which prints values such as `<class 'int'>` and `<class 'float'>`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nTotal: <total>\nType of quantity: <type of quantity>\nType of price: <type of price>\nType of total: <type of total>"
+  },
+  {
+    "id": "LAB-007",
+    "lab": 7,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `celsius`, read as a floating-point value. Convert it using `fahrenheit = (celsius * 9 / 5) + 32`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFahrenheit: <fahrenheit>"
+  },
+  {
+    "id": "LAB-008",
+    "lab": 8,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Swap them without using a third named variable; tuple assignment is allowed. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly one line: `After swap:` followed by a space, the new value of `a`, a space, and the new value of `b`.\nAfter swap: <a> <b>"
+  },
+  {
+    "id": "LAB-009",
+    "lab": 9,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values. Compute area as `length * breadth` and perimeter as `2 * (length + breadth)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter>"
+  },
+  {
+    "id": "LAB-010",
+    "lab": 10,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Assume `b` is not `0`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these seven lines:\nSum: <a + b>\nDifference: <a - b>\nProduct: <a * b>\nDivision: <a / b>\nFloor division: <a // b>\nRemainder: <a % b>\nPower: <a ** b>"
+  },
+  {
+    "id": "LAB-011",
+    "lab": 11,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Using the `%` operator, the result is `True` if `n` is even and `False` if `n` is odd. Print only that Boolean value, exactly `True` or `False`."
+  },
+  {
+    "id": "LAB-012",
+    "lab": 12,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Print six Boolean results, one per line, in this order: `a > b`, `a < b`, `a >= b`, `a <= b`, `a == b`, and `a != b`. Each line must be exactly `True` or `False`."
+  },
+  {
+    "id": "LAB-013",
+    "lab": 13,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `age` and the second line is `experience`, both read as integers. Print exactly `Eligible` if `age >= 18` and `experience >= 2`; otherwise print exactly `Not eligible`."
+  },
+  {
+    "id": "LAB-014",
+    "lab": 14,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `word`, read as a string. The second line is `ch`, read as a single character. Print `ch in word` on the first line and `ch not in word` on the second line. Each line must be exactly `True` or `False`."
+  },
+  {
+    "id": "LAB-015",
+    "lab": 15,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "This program takes no input. Create `a = [1, 2, 3]`, set `b = a`, and set `c = [1, 2, 3]`. Print four Boolean results, one per line, in this order: `a is b`, `a is c`, `a is not b`, and `a is not c`. The expected output is:\nTrue\nFalse\nFalse\nTrue"
+  },
+  {
+    "id": "LAB-016",
+    "lab": 16,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p`, the second line is `q`, and the third line is `r`, each read as an integer. Evaluate `p - q + r * 2` and print the result on the first line using Python's default `print` form. On the second line, print exactly: Multiplication is performed before subtraction and addition."
+  },
+  {
+    "id": "LAB-017",
+    "lab": 17,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value. Compute `SI = (principal * time_years * rate) / 100`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSimple interest: <SI>"
+  },
+  {
+    "id": "LAB-018",
+    "lab": 18,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value. Compute `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAmount: <Amount>\nCompound interest: <CI>"
+  },
+  {
+    "id": "LAB-019",
+    "lab": 19,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as an integer. Print `a + b * c` on the first line and `(a + b) * c` on the second line, using Python's default `print` form. On the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ."
+  },
+  {
+    "id": "LAB-020",
+    "lab": 20,
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Compute the sum of the first `n` natural numbers using `n * (n + 1) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSum: <result>"
+  },
+  {
+    "id": "EASY-021",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Square and cube of a read integer.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSquare: <n * n>\nCube: <n * n * n>"
+  },
+  {
+    "id": "EASY-022",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Area and circumference of a circle using pi = 3.14.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `radius`, read as a floating-point value. Use `pi = 3.14`. Compute `area = pi * radius * radius` and `circumference = 2 * pi * radius`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nCircumference: <circumference>"
+  },
+  {
+    "id": "EASY-023",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Average of three floating-point numbers.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Compute `average = (a + b + c) / 3`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAverage: <average>"
+  },
+  {
+    "id": "EASY-024",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Convert total minutes into hours and leftover minutes.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `total_minutes`, read as a non-negative integer. Compute `hours = total_minutes // 60` and `minutes = total_minutes % 60`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nHours: <hours>\nMinutes: <minutes>"
+  },
+  {
+    "id": "EASY-025",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Area and perimeter of a square.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value. Compute area as `side * side` and perimeter as `4 * side`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter>"
+  },
+  {
+    "id": "EASY-026",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Convert kilometres to metres.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `km`, read as a floating-point value. Compute `metres = km * 1000`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nMetres: <metres>"
+  },
+  {
+    "id": "EASY-027",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Logical AND, OR and NOT on two Boolean values.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p` and the second line is `q`. Each line is exactly `True` or `False`. Convert each input with `input() == \"True\"`. Print three Boolean results, one per line, in this order: `p and q`, `p or q`, and `not p`. Each line must be exactly `True` or `False`."
+  },
+  {
+    "id": "EASY-028",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Last decimal digit of a non-negative integer.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. The last digit is `n % 10`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLast digit: <digit>"
+  },
+  {
+    "id": "EASY-029",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Convert Fahrenheit temperature to Celsius.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `fahrenheit`, read as a floating-point value. Convert it using `celsius = (fahrenheit - 32) * 5 / 9`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nCelsius: <celsius>"
+  },
+  {
+    "id": "EASY-030",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Volume of a cube from its side length.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value. Compute volume as `side * side * side`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nVolume: <volume>"
+  },
+  {
+    "id": "EASY-031",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "ASCII code of a single input character.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `ch`, read as a single character. Print exactly:\nASCII: <ord(ch)>"
+  },
+  {
+    "id": "EASY-032",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Round a floating-point number to two decimal places.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `value`, read as a floating-point number. Print exactly:\nRounded: <round(value, 2)>\nUse Python's default `print` form for the rounded value. Do not print any extra text."
+  },
+  {
+    "id": "EASY-033",
+    "unit": "I",
+    "topic": "Python fundamentals",
+    "level": "Easy",
+    "marks": 25,
+    "new": true,
+    "description": "Absolute difference of two integers.",
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAbsolute difference: <abs(a - b)>"
+  },
+  {
+    "id": "LAB-022",
+    "lab": 22,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Print exactly `Positive` if `n > 0`, `Negative` if `n < 0`, and `Zero` if `n == 0`."
+  },
+  {
+    "id": "LAB-023",
+    "lab": 23,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Using nested `if` statements, find the largest value. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <value>"
+  },
+  {
+    "id": "LAB-024",
+    "lab": 24,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Using nested `if` statements, find the smallest value. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSmallest: <value>"
+  },
+  {
+    "id": "LAB-025",
+    "lab": 25,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `year`, read as an integer. Print exactly `Leap year` if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly `Not a leap year`."
+  },
+  {
+    "id": "LAB-026",
+    "lab": 26,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer. Print exactly `Eligible to vote` if `age >= 18`; otherwise print exactly `Not eligible to vote`."
+  },
+  {
+    "id": "LAB-027",
+    "lab": 27,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `mark`, read as an integer. Assume `0 <= mark <= 100`. Print exactly one grade letter: `A` if `mark >= 90`; `B` if `80 <= mark < 90`; `C` if `70 <= mark < 80`; otherwise `D`."
+  },
+  {
+    "id": "LAB-028",
+    "lab": 28,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Print exactly `Prime` if `n` is a prime number; otherwise print exactly `Not prime`. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore `1` is `Not prime`."
+  },
+  {
+    "id": "LAB-029",
+    "lab": 29,
+    "unit": "II",
+    "topic": "Conditional statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point angle in degrees. Print exactly `Valid` if all angles are greater than 0 and `a + b + c == 180`; otherwise print exactly `Invalid`."
+  },
+  {
+    "id": "LAB-030",
+    "lab": 30,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Using a `for` loop, print all integers from 1 to `N` inclusive, one per line, with no other text."
+  },
+  {
+    "id": "LAB-031",
+    "lab": 31,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Using the absolute value of `n`, compute the sum of its decimal digits. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nDigit sum: <sum>"
+  },
+  {
+    "id": "LAB-032",
+    "lab": 32,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Form the integer obtained by reversing its decimal digits. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nReversed: <value>"
+  },
+  {
+    "id": "LAB-033",
+    "lab": 33,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Print its multiplication table for multipliers 1 through 10, one line each. Each line must be `<n> x <i> = <product>`, with one space on each side of `x` and of `=`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6"
+  },
+  {
+    "id": "LAB-034",
+    "lab": 34,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Compute the factorial, where `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFactorial: <value>"
+  },
+  {
+    "id": "LAB-035",
+    "lab": 35,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Print all prime numbers between 1 and `N` inclusive, one per line, in increasing order. Do not print `1`. If there is no prime in that range, print nothing."
+  },
+  {
+    "id": "LAB-036",
+    "lab": 36,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are integers. Find the largest among those `N` integers. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <value>"
+  },
+  {
+    "id": "LAB-037",
+    "lab": 37,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are floating-point numbers. Compute their sum and average. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSum: <sum>\nAverage: <average>"
+  },
+  {
+    "id": "LAB-038",
+    "lab": 38,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Print the first `N` terms of the Fibonacci sequence, one per line, using `F1 = 0`, `F2 = 1`, and each later term equal to the sum of the two preceding terms. For `N = 1`, print only `0`. For `N = 5`, the output is:\n0\n1\n1\n2\n3"
+  },
+  {
+    "id": "LAB-039",
+    "lab": 39,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive 3-digit integer. Print exactly `Armstrong` if the sum of the cubes of its digits equals `n`; otherwise print exactly `Not Armstrong`."
+  },
+  {
+    "id": "LAB-040",
+    "lab": 40,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Print exactly `Palindrome` if the decimal digits read the same forwards and backwards; otherwise print exactly `Not a palindrome`. A single-digit number is a palindrome. `121` is a palindrome. `120` is not."
+  },
+  {
+    "id": "LAB-041",
+    "lab": 41,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Using a `while` loop, print its multiplication table for multipliers 1 through 10, one line each. Each line must be `<n> x <i> = <product>`, with one space on each side of `x` and of `=`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6"
+  },
+  {
+    "id": "LAB-042",
+    "lab": 42,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Count how many decimal digits it has. `1205` has `4` digits, and `0` has `1` digit. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nDigits: <count>"
+  },
+  {
+    "id": "LAB-043",
+    "lab": 43,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Display the integers from 1 to 10, but stop before displaying 8, using a loop and `break`. Print one number per line and no other text. Expected output:\n1\n2\n3\n4\n5\n6\n7"
+  },
+  {
+    "id": "LAB-044",
+    "lab": 44,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Display every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and `continue`. Print one number per line and no other text. Expected output:\n1\n2\n4\n5\n7\n8\n10\n11\n13\n14\n16\n17\n19\n20"
+  },
+  {
+    "id": "LAB-045",
+    "lab": 45,
+    "unit": "II",
+    "topic": "Iterative statements",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Loop from 1 to 10. Skip `5` using `continue`. Stop before `8` using `break`, so do not print `8` or any later number. Include exactly one `pass` statement. Print one number per line and no other text. Expected output:\n1\n2\n3\n4\n6\n7"
+  },
+  {
+    "id": "LAB-046",
+    "lab": 46,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space, with no leading or trailing spaces. For `n = 4`, the expected output is:\n*\n* *\n* * *\n* * * *"
+  },
+  {
+    "id": "LAB-047",
+    "lab": 47,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print an inverted right-angled triangle of stars. The first row contains `n` stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. For `n = 4`, the expected output is:\n* * * *\n* * *\n* *\n*"
+  },
+  {
+    "id": "LAB-048",
+    "lab": 48,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print a number pyramid of `n` rows. Row `i` contains the integers `1` to `i`, separated by single spaces, and is preceded by exactly `n - i` leading spaces. There are no trailing spaces. For `n = 4`, the expected output is:\n   1\n  1 2\n 1 2 3\n1 2 3 4"
+  },
+  {
+    "id": "LAB-049",
+    "lab": 49,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive odd integer `n`. Print a diamond whose row widths, in stars, are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. Row `k` is preceded by leading spaces so that the widest row has no leading spaces. There are no trailing spaces. For `n = 5`, the expected output is:\n  *\n * *\n* * *\n * *\n  *"
+  },
+  {
+    "id": "LAB-050",
+    "lab": 50,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. For `n = 5`, the expected output is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"
+  },
+  {
+    "id": "LAB-051",
+    "lab": 51,
+    "unit": "II",
+    "topic": "Pattern generation",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print Floyd's triangle with `n` rows. Consecutive positive integers start from 1. Row `i` has `i` numbers separated by single spaces, with no leading or trailing spaces. For `n = 4`, the expected output is:\n1\n2 3\n4 5 6\n7 8 9 10"
+  },
+  {
+    "id": "LAB-052",
+    "lab": 52,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `first` and the second line is `last`, both read as strings. Assume `last` has at least 3 characters. Print three lines and do not print the labels `(i)`, `(ii)` or `(iii)`:\nline 1: `first`, one space, and `last`\nline 2: `first` repeated 3 times, with no separator\nline 3: the first three characters of `last`"
+  },
+  {
+    "id": "LAB-053",
+    "lab": 53,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print five lines:\nline 1: the length of `sentence`\nline 2: the uppercase form\nline 3: the lowercase form\nline 4: the sentence after `strip()`\nline 5: the list of words from `split()`"
+  },
+  {
+    "id": "LAB-054",
+    "lab": 54,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Remove spaces and treat uppercase and lowercase as the same. Print exactly `Palindrome` if the cleaned text reads the same forwards and backwards; otherwise print exactly `Not a palindrome`."
+  },
+  {
+    "id": "LAB-055",
+    "lab": 55,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Print its reverse on one line, with no other text."
+  },
+  {
+    "id": "LAB-056",
+    "lab": 56,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Count vowels (`a e i o u`, either case), consonants (other alphabetic characters), digit characters, and space characters. Print the four counts on one line, in that order, separated by single spaces, and no other text."
+  },
+  {
+    "id": "LAB-058",
+    "lab": 58,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Count how many times each character appears, ignoring the space character `' '`. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the dictionary on one line. For input `hello world`, the output is:\n{'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1}"
+  },
+  {
+    "id": "LAB-059",
+    "lab": 59,
+    "unit": "II",
+    "topic": "String manipulation",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `s1` and the second line is `s2`, both read as strings. Ignore letter case and spaces. Print exactly `Anagram` if they contain exactly the same characters with the same frequencies; otherwise print exactly `Not an anagram`."
+  },
+  {
+    "id": "LAB-060",
+    "lab": 60,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the whole list on the first line, then print each element on its own line by traversing the list."
+  },
+  {
+    "id": "LAB-061",
+    "lab": 61,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Start with `numbers = [10, 20, 30]`. Perform these operations in order and print the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`. Display lists, tuples, dictionaries and sets using Python's default `print` form. Expected output:\n[10, 20, 30, 40]\n[10, 15, 20, 30, 40]\n[10, 15, 30, 40]\n[10, 15, 30, 40]\n[40, 30, 15, 10]"
+  },
+  {
+    "id": "LAB-062",
+    "lab": 62,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <max>\nSmallest: <min>"
+  },
+  {
+    "id": "LAB-063",
+    "lab": 63,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `n`. The next `n` lines are integers, stored in a list in input order. Build a new list with duplicates removed, keeping the first occurrence of each value. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the new list on one line."
+  },
+  {
+    "id": "LAB-065",
+    "lab": 65,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `student = (\"Anu\", 101, 8.5)`, where the fields are name, roll number and CGPA, Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the tuple on the first line, then print `student[0]`, `student[1]` and `student[2]` on separate lines. Expected output:\n('Anu', 101, 8.5)\nAnu\n101\n8.5"
+  },
+  {
+    "id": "LAB-066",
+    "lab": 66,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `point1 = (2, 5)` and `point2 = (7, 1)`, Display lists, tuples, dictionaries and sets using Python's default `print` form. Print three lines: `point1 + point2`; the last two elements of that concatenation using a slice; and the unpacked values of `point1` as `x` and `y`, separated by one space. Expected output:\n(2, 5, 7, 1)\n(7, 1)\n2 5"
+  },
+  {
+    "id": "LAB-067",
+    "lab": 67,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Swap them using `a, b = b, a`. Print exactly one line: `After swap:` followed by a space, `a`, a space, and `b`.\nAfter swap: <a> <b>"
+  },
+  {
+    "id": "LAB-068",
+    "lab": 68,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `scores = (18, 22, 15, 25)`, Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nMaximum: <max>\nMinimum: <min>\nExpected output:\nMaximum: 25\nMinimum: 15"
+  },
+  {
+    "id": "LAB-069",
+    "lab": 69,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, print the union, the intersection, and the difference `set_a - set_b`, each on a separate line, using `print`. The elements must be exactly: union `PY101`, `MA102`, `CS103`, `EN104`; intersection `MA102`, `CS103`; difference `PY101`. Set element order in the printed form does not matter."
+  },
+  {
+    "id": "LAB-070",
+    "lab": 70,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Start with an empty set named `values`. Add `1`, `2` and `3` using `add`. Remove `2` using `remove`. Discard `9` using `discard`; this must not raise an error. Print whether `3` is in the set, exactly `True` or `False`, on the first line, and print the final set on the second line. The first line must be `True`. The second line must contain exactly the elements `1` and `3`. Set element order does not matter."
+  },
+  {
+    "id": "LAB-071",
+    "lab": 71,
+    "unit": "III",
+    "topic": "Lists, tuples and sets",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `rolls = [11, 12, 11, 13, 12]`, convert the list to a set and print the number of unique roll numbers as:\nUnique rolls: <count>\nExpected output:\nUnique rolls: 3"
+  },
+  {
+    "id": "LAB-072",
+    "lab": 72,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values. Define `rectangle_area_perimeter(length, breadth)` that returns the area and the perimeter, where area is `length * breadth` and perimeter is `2 * (length + breadth)`. Call the function with the input values. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter>"
+  },
+  {
+    "id": "LAB-073",
+    "lab": 73,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define `power(base, exp=2)` returning `base ** exp`. Call it three times and print each result on its own line: `power(5)`, `power(2, 3)`, and `power(base=4, exp=3)`. Expected output:\n25\n8\n64"
+  },
+  {
+    "id": "LAB-074",
+    "lab": 74,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define `print_details(**kwargs)` to print each keyword name and value as `<name> = <value>` on a separate line, in the order the keywords are passed, and define `add_all(*args)` to return the sum of its numeric arguments. Call `print_details(name=\"Anu\", age=20)`, then print the result of `add_all(1, 2, 3, 4)`. Expected output:\nname = Anu\nage = 20\n10"
+  },
+  {
+    "id": "LAB-075",
+    "lab": 75,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create a global variable `x = 10`. Define a function that assigns `x = 20` without using `global`. Inside the function, print `Inside:` followed by a space and the local value. After calling the function, print `Outside:` followed by a space and the global value. Expected output:\nInside: 20\nOutside: 10"
+  },
+  {
+    "id": "LAB-076",
+    "lab": 76,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Define recursive `factorial(n)` that returns `n!`, where `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`. Call `factorial(n)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFactorial: <value>"
+  },
+  {
+    "id": "LAB-077",
+    "lab": 77,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Define a recursive function named `fib(k)` that returns the Fibonacci number, with `fib(0) = 0` and `fib(1) = 1`. Print the first `n` Fibonacci numbers, one per line, namely `fib(0)` through `fib(n - 1)`. For `n = 5`, the output is:\n0\n1\n1\n2\n3"
+  },
+  {
+    "id": "LAB-078",
+    "lab": 78,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as non-negative integers. Define recursive `gcd(a, b)`, where `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`. Call `gcd(a, b)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nGCD: <value>"
+  },
+  {
+    "id": "LAB-079",
+    "lab": 79,
+    "unit": "III",
+    "topic": "Functions and recursion",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Given `numbers = [1, 2, 3, 4, 5, 6]`, use `filter` with a `lambda` to keep the even numbers, then use `map` with a `lambda` to square each kept number. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the resulting list of squares. Expected output:\n[4, 16, 36]"
+  },
+  {
+    "id": "LAB-080",
+    "lab": 80,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Given `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, the first input line is `item`, read as a string, and the second input line is `quantity`, read as an integer. If the item exists, print `Payable:` followed by a space and price times quantity. Otherwise print exactly `Item not found`. Display numeric results using Python's default `print` form. Do not print any extra text.\nFor item `oil` and quantity `2`, the output is:\nPayable: 280"
+  },
+  {
+    "id": "LAB-081",
+    "lab": 81,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, update Anu's number to `\"9999900001\"`. Then print, each on a separate line: `list(phonebook.keys())`, `list(phonebook.values())`, and `list(phonebook.items())`. Print the number for `\"Bala\"` using `get`. Remove `\"Bala\"` using `pop`, then print the dictionary. Display lists, tuples, dictionaries and sets using Python's default `print` form. Expected output:\n['Anu', 'Bala']\n['9999900001', '9876500002']\n[('Anu', '9999900001'), ('Bala', '9876500002')]\n9876500002\n{'Anu': '9999900001'}"
+  },
+  {
+    "id": "LAB-082",
+    "lab": 82,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Medium",
+    "marks": 35,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Count the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase. Print each word and its count as `<word>:<count>`, one per line, in first-occurrence order. For input `To be or not to be`, the output is:\nto:2\nbe:2\nor:1\nnot:1"
+  },
+  {
+    "id": "LAB-083",
+    "lab": 83,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `student = {\"name\": \"Anu\", \"marks\": {\"math\": 88, \"science\": 92}}`, print the student name on the first line and the science marks on the second line, using nested dictionary access. Expected output:\nAnu\n92"
+  },
+  {
+    "id": "LAB-084",
+    "lab": 84,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Medium",
+    "marks": 35,
+    "text": "This program takes no input. Given `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, print each student name and marks on a separate line as `<name> <marks>`, by iterating through the dictionary in insertion order. Expected output:\nAnu 88\nBala 72\nChitra 95"
+  },
+  {
+    "id": "LAB-085",
+    "lab": 85,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Given `numbers = [1, 2, 3, 4, 5, 6]`, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the squares on the first line and the even numbers on the second line. Expected output:\n[1, 4, 9, 16, 25, 36]\n[2, 4, 6]"
+  },
+  {
+    "id": "LAB-086",
+    "lab": 86,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Given `words = [\"hi\", \"python\", \"lab\", \"code\"]`, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print that dictionary. Expected output:\n{'hi': 2, 'python': 6, 'lab': 3, 'code': 4}"
+  },
+  {
+    "id": "LAB-087",
+    "lab": 87,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Given `d1 = {\"a\": 1, \"b\": 2}` and `d2 = {\"b\": 3, \"c\": 4}`, merge them into a new dictionary. Start with the keys of `d1` in insertion order, then add keys that appear only in `d2`. If a key appears in both, keep the value from `d2`. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the merged dictionary. Expected output:\n{'a': 1, 'b': 3, 'c': 4}"
+  },
+  {
+    "id": "LAB-088",
+    "lab": 88,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Store these student records in a dictionary, using the integer roll number as the key and a nested dictionary with keys `name`, `marks` and `grade`:\n101: Anu, 88, A\n102: Bala, 72, B\n103: Chitra, 95, A\nThe only input line is a roll number, read as an integer. Display lists, tuples, dictionaries and sets using Python's default `print` form. First print the whole records dictionary. Then, if the roll number exists, print that student's nested dictionary; otherwise print exactly `Not found`. The records dictionary must print as:\n{101: {'name': 'Anu', 'marks': 88, 'grade': 'A'}, 102: {'name': 'Bala', 'marks': 72, 'grade': 'B'}, 103: {'name': 'Chitra', 'marks': 95, 'grade': 'A'}}"
+  },
+  {
+    "id": "LAB-089",
+    "lab": 89,
+    "unit": "IV",
+    "topic": "Dictionaries and comprehensions",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Given `students = [{\"name\": \"Anu\", \"marks\": 88}, {\"name\": \"Bala\", \"marks\": 72}, {\"name\": \"Chitra\", \"marks\": 95}]`, sort the list in ascending order of `marks`. Display lists, tuples, dictionaries and sets using Python's default `print` form. Print the sorted list. Expected output:\n[{'name': 'Bala', 'marks': 72}, {'name': 'Anu', 'marks': 88}, {'name': 'Chitra', 'marks': 95}]"
+  },
+  {
+    "id": "LAB-090",
+    "lab": 90,
+    "unit": "IV",
+    "topic": "File handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create a text file named `notes.txt` with exactly these three lines, each followed by a newline: `Python`, `File handling`, and `Lab task`. Then open `notes.txt`, read all of its contents, and print them. The printed output is:\nPython\nFile handling\nLab task"
+  },
+  {
+    "id": "LAB-091",
+    "lab": 91,
+    "unit": "IV",
+    "topic": "File handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create a text file named `students.txt` containing exactly these five names, each followed by a newline: `Anu`, `Bala`, `Chitra`, `Deepak`, and `Esha`. Close the file, then print exactly `Written`."
+  },
+  {
+    "id": "LAB-092",
+    "lab": 92,
+    "unit": "IV",
+    "topic": "File handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create `notes.txt` with exactly these three lines, each followed by a newline: `Python is easy`, `File handling lab`, and `Count words lines`. Read the file and print: the full contents, which appear as the three lines; then the number of lines; then the number of words after splitting on whitespace; then the number of characters, using `len` of the full contents, including newline characters. Expected output:\nPython is easy\nFile handling lab\nCount words lines\n3\n9\n51"
+  },
+  {
+    "id": "LAB-093",
+    "lab": 93,
+    "unit": "IV",
+    "topic": "File handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create `sample.txt` with exactly these three lines, each followed by a newline: `Line one`, `Line two`, and `Line three`. Copy the entire contents into `copy.txt`, then print exactly `Copy complete`."
+  },
+  {
+    "id": "LAB-094",
+    "lab": 94,
+    "unit": "IV",
+    "topic": "File handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Create `story.txt` with exactly the text `I learn Python. Python is useful.` and no extra newline at the end. Replace every occurrence of `Python` with `Java`, write the result to `story_updated.txt`, then print the contents of `story.txt`, then print the contents of `story_updated.txt`. Expected output:\nI learn Python. Python is useful.\nI learn Java. Java is useful."
+  },
+  {
+    "id": "LAB-095",
+    "lab": 95,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as strings. Convert both to floating-point numbers and print `a / b`. Use `try` and `except`. If either input cannot be converted to a number, print exactly `Invalid number`. Assume that when both inputs convert successfully, `b` is not zero. Display a successful quotient using Python's default `print` form."
+  },
+  {
+    "id": "LAB-096",
+    "lab": 96,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Given `data = [10, 20, 30]`, the only input line is an index, read as a string. Convert it with `int` and print `data[index]` using Python's default `print` form. Use separate `except` blocks: if the input is not a valid integer, print exactly `Index is not an integer`; if the index is out of range, print exactly `Index is out of range`."
+  },
+  {
+    "id": "LAB-097",
+    "lab": 97,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with `float` and compute the quotient. Use `try`, `except`, `else` and `finally`: print exactly `Error in input or division` on invalid input or division by zero; in `else`, print `Success:` followed by a space and the quotient; in `finally`, always print exactly `Program finished.`. Display a successful quotient using Python's default `print` form."
+  },
+  {
+    "id": "LAB-098",
+    "lab": 98,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with `float` and print their quotient. Handle `ValueError` by printing exactly `Invalid number`, and handle `ZeroDivisionError` by printing exactly `Cannot divide by zero`. After the attempt, always print exactly `Program finished.`. Display a successful quotient using Python's default `print` form."
+  },
+  {
+    "id": "LAB-099",
+    "lab": 99,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer. If `age < 0`, raise `ValueError` with the message `Invalid age`. Catch the exception and print the exception message exactly. If the age is valid, print the age using Python's default `print` form."
+  },
+  {
+    "id": "LAB-100",
+    "lab": 100,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Define a custom exception class `InvalidMarkError`. The only input line is a mark, read as an integer. Raise `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive. Catch the exception and print its message exactly. If the mark is valid, print the mark using Python's default `print` form."
+  },
+  {
+    "id": "LAB-101",
+    "lab": 101,
+    "unit": "IV",
+    "topic": "Exception handling",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "Read each input value on its own line using `input()`, with no prompt text. Repeatedly read one value per line until a valid integer is entered. A valid integer is a line that `int(...)` accepts, including negative integers. Catch invalid entries and print exactly `Invalid input, try again` for each invalid line. When a valid integer is entered, print that integer using Python's default `print` form and stop."
+  },
+  {
+    "id": "LAB-102",
+    "lab": 102,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `name` and `marks` separated by a single space. Create one `Student` object, assign `name = \"Anu\"` and `marks = 90`, print `name` on the first line, print `marks` on the second line, then call `display()`. Expected output:\nAnu\n90\nAnu 90"
+  },
+  {
+    "id": "LAB-103",
+    "lab": 103,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define a class `Student` whose constructor (`__init__`) initialises `name` and `marks`. Create `Student(\"Anu\", 90)` and print `name` and `marks` on one line, separated by a single space. Expected output:\nAnu 90"
+  },
+  {
+    "id": "LAB-104",
+    "lab": 104,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Create one `Demo` object and print the three returned strings, one per line, in that order. Expected output:\ninstance\nclass\nstatic"
+  },
+  {
+    "id": "LAB-105",
+    "lab": 105,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets `name`, `_code` and `__salary`. Provide `get_salary()` to return the private salary. Create `Person(\"Anu\", \"E01\", 50000)` and print `name`, `_code` and `get_salary()` on one line, separated by single spaces. Expected output:\nAnu E01 50000"
+  },
+  {
+    "id": "LAB-106",
+    "lab": 106,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Define a class `Student` with a private attribute `__marks` starting at `0`. Provide `get_marks()` and `set_marks(value)`. The setter must reject a negative value by printing exactly `Invalid marks` and leaving `__marks` unchanged. Create one object, call `set_marks(85)`, print the value from `get_marks()`, then call `set_marks(-1)`. Expected output:\n85\nInvalid marks"
+  },
+  {
+    "id": "LAB-107",
+    "lab": 107,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Create `Student(\"Anu\", 101)` and print `name` and `roll` on one line, separated by a single space. Expected output:\nAnu 101"
+  },
+  {
+    "id": "LAB-108",
+    "lab": 108,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate multiple and multilevel inheritance. Define class `A` with method `show_a()` that prints exactly `A`, and class `B` with method `show_b()` that prints exactly `B`. Define class `C` that inherits from both `A` and `B`; create a `C` object and call `show_a()`, then `show_b()`. Separately, define class `D` inheriting from `A` and class `E` inheriting from `D`; create an `E` object and call `show_a()`. Expected output:\nA\nB\nA"
+  },
+  {
+    "id": "LAB-109",
+    "lab": 109,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate method overriding. Define class `Parent` with method `greet()` that prints exactly `Hello from Parent`. Define subclass `Child` that overrides `greet()` to print exactly `Hello from Child`. Create one `Parent` and one `Child` and call `greet()` on the parent first, then on the child. Expected output:\nHello from Parent\nHello from Child"
+  },
+  {
+    "id": "LAB-110",
+    "lab": 110,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate polymorphism using method overriding. Define class `Shape` with method `area()` returning `0`. Define `Square` with side `4` and `area()` returning side times side. Define `Circle` with radius `3` and `area()` returning `3.14 * radius * radius`. Place one `Square` and one `Circle` in a list, in that order, and print each object's area by iterating over the list, one value per line. Expected output:\n16\n28.26"
+  },
+  {
+    "id": "LAB-111",
+    "lab": 111,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` whose coordinates are the sums of the matching coordinates. Overload `__str__` so that printing a point shows `(x, y)`, with a comma and one space between the coordinates. Create `Point(1, 2)` and `Point(3, 4)` and print their sum. Expected output:\n(4, 6)"
+  },
+  {
+    "id": "LAB-112",
+    "lab": 112,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no input. Demonstrate abstraction using the `abc` module. Define an abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` with side `5` that implements `area()` as side times side. Create `Square(5)` and print its area. Do not instantiate `Shape`. Expected output:\n25"
+  },
+  {
+    "id": "LAB-113",
+    "lab": 113,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no standard input. Create a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`. The program output must be:\nHello, Madhav!"
+  },
+  {
+    "id": "LAB-114",
+    "lab": 114,
+    "unit": "V",
+    "topic": "Object-oriented programming",
+    "level": "Difficult",
+    "marks": 40,
+    "text": "This program takes no standard input. Create a custom package named `mypackage` with `__init__.py`; module `math_utils.py` containing `add(a, b)` that returns `a + b`; and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, print `add(2, 3)`, then print `shout(\"hi\")`. Expected output:\n5\nHI"
+  }
 ]
