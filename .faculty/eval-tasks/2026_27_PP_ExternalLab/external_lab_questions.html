@@ -4829,7 +4829,15 @@ Merged: {&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}</textarea>
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that stores these student records in a dictionary keyed by integer roll number, with nested keys <code>name</code>, <code>marks</code> and <code>grade</code>: 101 Anu 88 A; 102 Bala 72 B; 103 Chitra 95 A. Then read one roll number and print the full records dictionary, followed by that student&#x27;s nested dictionary if the roll exists, or <code>Student: Not found</code> otherwise.</div>
+    <div class="prose">Write a Python program that creates this nested dictionary named <code>records</code>:
+
+records = {
+  101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},
+  102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},
+  103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;}
+}
+
+Read one integer roll number. First print <code>Records: &lt;records&gt;</code>. Then, if that roll number is a key in <code>records</code>, print <code>Student: &lt;inner dictionary&gt;</code>; otherwise print exactly <code>Student: Not found</code>.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
@@ -4841,7 +4849,15 @@ Merged: {&#x27;a&#x27;: 1, &#x27;b&#x27;: 3, &#x27;c&#x27;: 4}</textarea>
 Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</div>
   </section></div>
   <textarea id="LAB-088-all" class="copy-source" readonly hidden>Task:
-Write a Python program that stores these student records in a dictionary keyed by integer roll number, with nested keys `name`, `marks` and `grade`: 101 Anu 88 A; 102 Bala 72 B; 103 Chitra 95 A. Then read one roll number and print the full records dictionary, followed by that student&#x27;s nested dictionary if the roll exists, or `Student: Not found` otherwise.
+Write a Python program that creates this nested dictionary named `records`:
+
+records = {
+  101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},
+  102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},
+  103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;}
+}
+
+Read one integer roll number. First print `Records: &lt;records&gt;`. Then, if that roll number is a key in `records`, print `Student: &lt;inner dictionary&gt;`; otherwise print exactly `Student: Not found`.
 
 Input:
 102
