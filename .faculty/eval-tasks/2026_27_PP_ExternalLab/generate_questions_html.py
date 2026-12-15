@@ -11,22 +11,16 @@ SRC = HERE / "questions.json"
 OUT = HERE / "external_lab_questions.html"
 
 
-def preserve_leading_spaces(line: str) -> str:
-    stripped = line.lstrip(" ")
-    return ("&nbsp;" * (len(line) - len(stripped))) + stripped
-
-
-def format_text(text: str) -> str:
-    parts = text.split("`")
-    chunks: list[str] = []
-    for i, part in enumerate(parts):
-        escaped = html.escape(part)
-        if i % 2 == 1:
-            chunks.append(f'<code class="py">{escaped}</code>')
-        else:
-            lines = [preserve_leading_spaces(line) for line in escaped.split("\n")]
-            chunks.append("<br>\n".join(lines))
-    return "".join(chunks)
+def field_block(qid: str, label: str, value: str, css: str) -> str:
+    safe_id = html.escape(f"{qid}-{label.lower()}")
+    return f"""
+  <div class="field {css}">
+    <div class="field-bar">
+      <strong>{html.escape(label)}</strong>
+      <button type="button" class="copy" data-target="{safe_id}">Copy</button>
+    </div>
+    <textarea id="{safe_id}" class="portal" readonly rows="{max(3, min(18, value.count(chr(10)) + 2))}">{html.escape(value)}</textarea>
+  </div>"""
 
 
 def main() -> None:
@@ -45,12 +39,13 @@ def main() -> None:
         if q.get("new") and q.get("description"):
             desc = f'<p class="desc">{html.escape(q["description"])}</p>'
         if q.get("task") and q.get("input") and q.get("output"):
-            body = f"""
-  <div class="task"><strong>Task</strong><div class="text">{format_text(q["task"])}</div></div>
-  <div class="io input"><strong>Input</strong><div class="text">{format_text(q["input"])}</div></div>
-  <div class="io output"><strong>Output</strong><div class="text">{format_text(q["output"])}</div></div>"""
+            body = (
+                field_block(q["id"], "Task", q["task"], "task")
+                + field_block(q["id"], "Input", q["input"], "input")
+                + field_block(q["id"], "Output", q["output"], "output")
+            )
         else:
-            body = f'<div class="text">{format_text(q["text"])}</div>'
+            body = field_block(q["id"], "Question", q["text"], "task")
         rows.append(
             f"""
 <article class="q">
@@ -100,8 +95,8 @@ def main() -> None:
       border-bottom: 1px solid #999;
     }}
     .q {{
-      margin: 0 0 10pt;
-      padding: 7pt 8pt;
+      margin: 0 0 12pt;
+      padding: 8pt 9pt;
       border: 1px solid #ccc;
       break-inside: avoid;
       page-break-inside: avoid;
@@ -110,7 +105,7 @@ def main() -> None:
       display: flex;
       flex-wrap: wrap;
       gap: 6pt 12pt;
-      margin-bottom: 5pt;
+      margin-bottom: 6pt;
       font-size: 9.5pt;
       color: #333;
     }}
@@ -131,42 +126,88 @@ def main() -> None:
       font-style: italic;
       color: #333;
     }}
-    .task, .io {{
-      margin-top: 6pt;
-      padding: 5pt 7pt;
-      border: 1px solid #ddd;
+    .field {{
+      margin-top: 7pt;
+      border: 1px solid #ccc;
+      background: #fff;
     }}
-    .io.input {{
-      background: #f7f9fc;
+    .field.task {{ background: #fafafa; }}
+    .field.input {{ background: #f5f8fc; }}
+    .field.output {{ background: #f8f7f2; }}
+    .field-bar {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8pt;
+      padding: 4pt 7pt;
+      border-bottom: 1px solid #ddd;
+      background: rgba(255,255,255,0.65);
     }}
-    .io.output {{
-      background: #f8f8f4;
-    }}
-    .task strong, .io strong {{
-      display: block;
-      margin-bottom: 3pt;
+    .field-bar strong {{
       font-size: 10pt;
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }}
-    .text {{
-      text-align: left;
-      white-space: pre-wrap;
+    .copy {{
+      font: 9.5pt Consolas, "Courier New", monospace;
+      padding: 2pt 8pt;
+      border: 1px solid #888;
+      background: #fff;
+      cursor: pointer;
     }}
-    code.py {{
+    .copy.copied {{
+      border-color: #1b5e20;
+      color: #1b5e20;
+    }}
+    textarea.portal {{
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 7pt 8pt;
+      border: 0;
+      resize: vertical;
+      background: transparent;
       font-family: Consolas, "Courier New", monospace;
-      font-weight: 700;
-      font-size: 0.95em;
+      font-size: 10.5pt;
+      line-height: 1.4;
+      color: #111;
     }}
     @media print {{
       body {{ padding: 0; font-size: 11pt; }}
+      .copy {{ display: none; }}
+      textarea.portal {{
+        border: 0;
+        overflow: hidden;
+      }}
     }}
   </style>
 </head>
 <body>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · {len(questions)} questions · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · solutions not included</p>
+  <p class="sub">2026-27 · {len(questions)} questions · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · solutions not included · use Copy to paste into portal fields</p>
   {"".join(rows)}
+  <script>
+    document.addEventListener("click", async (event) => {{
+      const button = event.target.closest("button.copy");
+      if (!button) return;
+      const target = document.getElementById(button.dataset.target);
+      if (!target) return;
+      try {{
+        await navigator.clipboard.writeText(target.value);
+      }} catch (error) {{
+        target.focus();
+        target.select();
+        document.execCommand("copy");
+      }}
+      button.textContent = "Copied";
+      button.classList.add("copied");
+      setTimeout(() => {{
+        button.textContent = "Copy";
+        button.classList.remove("copied");
+      }}, 1200);
+    }});
+  </script>
 </body>
 </html>
 """
