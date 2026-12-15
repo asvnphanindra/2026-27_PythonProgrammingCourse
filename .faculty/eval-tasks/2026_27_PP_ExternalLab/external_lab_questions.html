@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>2026-27 PP External Lab — Question Bank</title>
+  <style>
+    @page { size: A4 portrait; margin: 16mm 14mm; }
+    body {
+      font-family: "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
+      color: #111;
+      margin: 0;
+      padding: 12mm 10mm;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    h1 {
+      font-size: 14pt;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 0 0 6pt;
+    }
+    .sub {
+      text-align: center;
+      margin: 0 0 14pt;
+      color: #333;
+      font-size: 10.5pt;
+    }
+    h2.unit {
+      font-size: 12.5pt;
+      margin: 16pt 0 8pt;
+      padding-bottom: 3pt;
+      border-bottom: 1px solid #999;
+    }
+    .q {
+      margin: 0 0 10pt;
+      padding: 7pt 8pt;
+      border: 1px solid #ccc;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .q header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6pt 12pt;
+      margin-bottom: 5pt;
+      font-size: 9.5pt;
+      color: #333;
+    }
+    .qid {
+      font-family: Consolas, "Courier New", monospace;
+      font-weight: 700;
+      color: #111;
+    }
+    .level {
+      font-weight: 700;
+    }
+    .level.easy { color: #1b5e20; }
+    .level.medium { color: #0d47a1; }
+    .level.difficult { color: #b71c1c; }
+    .desc {
+      margin: 0 0 5pt;
+      font-size: 10pt;
+      font-style: italic;
+      color: #333;
+    }
+    .text {
+      text-align: left;
+      white-space: pre-wrap;
+    }
+    code.py {
+      font-family: Consolas, "Courier New", monospace;
+      font-weight: 700;
+      font-size: 0.95em;
+    }
+    @media print {
+      body { padding: 0; font-size: 11pt; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Python Programming — External Lab Question Bank</h1>
+  <p class="sub">2026-27 · 121 questions · Easy 30 · Medium 51 · Difficult 40 · solutions not included</p>
+  <h2 class="unit">Unit I</h2>
+<article class="q">
+  <header>
+    <span class="qid">LAB-004</span>
+    <span class="meta">Lab 4</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a person&#x27;s name as a string into <code class="py">name</code>&nbsp;and age as an integer into <code class="py">age</code>. Display the two values on separate lines in this form:<br>
+Name: &lt;name&gt;<br>
+Age: &lt;age&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-005</span>
+    <span class="meta">Lab 5</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two numbers as floating-point values into <code class="py">a</code>&nbsp;and <code class="py">b</code>. Display their sum on one line as:<br>
+Sum: &lt;a + b&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-006</span>
+    <span class="meta">Lab 6</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read the number of pens as an integer into <code class="py">quantity</code>&nbsp;and the price per pen as a floating-point value into <code class="py">price</code>. Compute <code class="py">total = quantity * price</code>. Display:<br>
+Total: &lt;total&gt;<br>
+Type of quantity: &lt;type of quantity&gt;<br>
+Type of price: &lt;type of price&gt;<br>
+Type of total: &lt;type of total&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-007</span>
+    <span class="meta">Lab 7</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read temperature in Celsius as a floating-point value into <code class="py">celsius</code>. Convert it using <code class="py">fahrenheit = (celsius * 9 / 5) + 32</code>. Display:<br>
+Fahrenheit: &lt;fahrenheit&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-008</span>
+    <span class="meta">Lab 8</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two integers into <code class="py">a</code>&nbsp;and <code class="py">b</code>. Swap them without using a third variable (tuple assignment is allowed). Display:<br>
+After swap: &lt;a&gt; &lt;b&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-009</span>
+    <span class="meta">Lab 9</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read the length and breadth of a rectangle as floating-point values into <code class="py">length</code>&nbsp;and <code class="py">breadth</code>. Display area (<code class="py">length * breadth</code>) and perimeter (<code class="py">2 * (length + breadth)</code>) as:<br>
+Area: &lt;area&gt;<br>
+Perimeter: &lt;perimeter&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-010</span>
+    <span class="meta">Lab 10</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two integers <code class="py">a</code>&nbsp;and <code class="py">b</code>. Display, each on a separate line:<br>
+Sum: &lt;a + b&gt;<br>
+Difference: &lt;a - b&gt;<br>
+Product: &lt;a * b&gt;<br>
+Division: &lt;a / b&gt;<br>
+Floor division: &lt;a // b&gt;<br>
+Remainder: &lt;a % b&gt;<br>
+Power: &lt;a ** b&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-011</span>
+    <span class="meta">Lab 11</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read an integer into <code class="py">n</code>. Display <code class="py">True</code>&nbsp;if <code class="py">n</code>&nbsp;is even and <code class="py">False</code>&nbsp;if <code class="py">n</code>&nbsp;is odd, using the <code class="py">%</code>&nbsp;operator. Print only the Boolean value.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-012</span>
+    <span class="meta">Lab 12</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two integers <code class="py">a</code>&nbsp;and <code class="py">b</code>. Display six Boolean results, one per line, for <code class="py">a &gt; b</code>, <code class="py">a &lt; b</code>, <code class="py">a &gt;= b</code>, <code class="py">a &lt;= b</code>, <code class="py">a == b</code>, and <code class="py">a != b</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-013</span>
+    <span class="meta">Lab 13</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a candidate&#x27;s age and years of work experience as integers into <code class="py">age</code>&nbsp;and <code class="py">experience</code>. Display <code class="py">Eligible</code>&nbsp;if <code class="py">age &gt;= 18</code>&nbsp;and <code class="py">experience &gt;= 2</code>; otherwise display <code class="py">Not eligible</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-014</span>
+    <span class="meta">Lab 14</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a word into <code class="py">word</code>&nbsp;and a single character into <code class="py">ch</code>. Display <code class="py">ch in word</code>&nbsp;on the first line and <code class="py">ch not in word</code>&nbsp;on the second line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-015</span>
+    <span class="meta">Lab 15</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to demonstrate <code class="py">is</code>&nbsp;and <code class="py">is not</code>. Create <code class="py">a = [1, 2, 3]</code>, set <code class="py">b = a</code>, and set <code class="py">c = [1, 2, 3]</code>. Display four Boolean results, one per line: <code class="py">a is b</code>, <code class="py">a is c</code>, <code class="py">a is not b</code>, and <code class="py">a is not c</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-016</span>
+    <span class="meta">Lab 16</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read three integers <code class="py">p</code>, <code class="py">q</code>&nbsp;and <code class="py">r</code>. Evaluate <code class="py">p - q + r * 2</code>&nbsp;and display the result on the first line. On the second line, write one sentence stating that multiplication is performed before subtraction and addition.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-017</span>
+    <span class="meta">Lab 17</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read principal, time in years and rate of interest as floating-point values into <code class="py">principal</code>, <code class="py">time_years</code>&nbsp;and <code class="py">rate</code>. Compute simple interest as <code class="py">SI = (principal * time_years * rate) / 100</code>. Display:<br>
+Simple interest: &lt;SI&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-018</span>
+    <span class="meta">Lab 18</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read principal, time in years and rate of interest as floating-point values into <code class="py">principal</code>, <code class="py">time_years</code>&nbsp;and <code class="py">rate</code>. Compute <code class="py">Amount = principal * (1 + rate / 100) ** time_years</code>&nbsp;and <code class="py">CI = Amount - principal</code>. Display:<br>
+Amount: &lt;Amount&gt;<br>
+Compound interest: &lt;CI&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-019</span>
+    <span class="meta">Lab 19</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read three integers <code class="py">a</code>, <code class="py">b</code>&nbsp;and <code class="py">c</code>. Display <code class="py">a + b * c</code>&nbsp;on the first line and <code class="py">(a + b) * c</code>&nbsp;on the second line. On the third line, write one sentence stating that parentheses change the order of evaluation, so the two results may differ.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-020</span>
+    <span class="meta">Lab 20</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>. Display the sum of the first <code class="py">n</code>&nbsp;natural numbers using <code class="py">n * (n + 1) / 2</code>&nbsp;as:<br>
+Sum: &lt;result&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-021</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Square and cube of a read integer.</p>
+  <div class="text">Write a Python program to read an integer into <code class="py">n</code>. Display its square and cube as:<br>
+Square: &lt;n * n&gt;<br>
+Cube: &lt;n * n * n&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-022</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Area and circumference of a circle using pi = 3.14.</p>
+  <div class="text">Write a Python program to read the radius of a circle as a floating-point value into <code class="py">radius</code>. Use <code class="py">pi = 3.14</code>. Compute <code class="py">area = pi * radius * radius</code>&nbsp;and <code class="py">circumference = 2 * pi * radius</code>. Display:<br>
+Area: &lt;area&gt;<br>
+Circumference: &lt;circumference&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-023</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Average of three floating-point numbers.</p>
+  <div class="text">Write a Python program to read three numbers as floating-point values into <code class="py">a</code>, <code class="py">b</code>&nbsp;and <code class="py">c</code>. Compute <code class="py">average = (a + b + c) / 3</code>. Display:<br>
+Average: &lt;average&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-024</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Convert total minutes into hours and leftover minutes.</p>
+  <div class="text">Write a Python program to read a non-negative integer number of minutes into <code class="py">total_minutes</code>. Compute <code class="py">hours = total_minutes // 60</code>&nbsp;and <code class="py">minutes = total_minutes % 60</code>. Display:<br>
+Hours: &lt;hours&gt;<br>
+Minutes: &lt;minutes&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-025</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Area and perimeter of a square.</p>
+  <div class="text">Write a Python program to read the side of a square as a floating-point value into <code class="py">side</code>. Display area (<code class="py">side * side</code>) and perimeter (<code class="py">4 * side</code>) as:<br>
+Area: &lt;area&gt;<br>
+Perimeter: &lt;perimeter&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-026</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Convert kilometres to metres.</p>
+  <div class="text">Write a Python program to read a distance in kilometres as a floating-point value into <code class="py">km</code>. Convert it using <code class="py">metres = km * 1000</code>. Display:<br>
+Metres: &lt;metres&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-027</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Logical AND, OR and NOT on two Boolean values.</p>
+  <div class="text">Write a Python program to read two Boolean values into <code class="py">p</code>&nbsp;and <code class="py">q</code>. Enter each value as <code class="py">True</code>&nbsp;or <code class="py">False</code>&nbsp;and convert the input with a comparison such as <code class="py">input() == &quot;True&quot;</code>. Display three results, one per line: <code class="py">p and q</code>, <code class="py">p or q</code>, and <code class="py">not p</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-028</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Last decimal digit of a non-negative integer.</p>
+  <div class="text">Write a Python program to read a non-negative integer into <code class="py">n</code>. Display its last decimal digit using <code class="py">n % 10</code>&nbsp;as:<br>
+Last digit: &lt;digit&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-029</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Convert Fahrenheit temperature to Celsius.</p>
+  <div class="text">Write a Python program to read temperature in Fahrenheit as a floating-point value into <code class="py">fahrenheit</code>. Convert it using <code class="py">celsius = (fahrenheit - 32) * 5 / 9</code>. Display:<br>
+Celsius: &lt;celsius&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-030</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Volume of a cube from its side length.</p>
+  <div class="text">Write a Python program to read the side of a cube as a floating-point value into <code class="py">side</code>. Display the volume (<code class="py">side * side * side</code>) as:<br>
+Volume: &lt;volume&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-031</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">ASCII code of a single input character.</p>
+  <div class="text">Write a Python program to read a single character into <code class="py">ch</code>. Display its ASCII code using <code class="py">ord(ch)</code>&nbsp;as:<br>
+ASCII: &lt;code&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-032</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Round a floating-point number to two decimal places.</p>
+  <div class="text">Write a Python program to read a floating-point number into <code class="py">value</code>. Display the value rounded to 2 decimal places using <code class="py">round(value, 2)</code>&nbsp;as:<br>
+Rounded: &lt;result&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">EASY-033</span>
+    <span class="meta">New</span>
+    <span class="level easy">Easy</span>
+    <span class="meta">Python fundamentals</span>
+  </header>
+  <p class="desc">Absolute difference of two integers.</p>
+  <div class="text">Write a Python program to read two integers into <code class="py">a</code>&nbsp;and <code class="py">b</code>. Display the absolute difference using <code class="py">abs(a - b)</code>&nbsp;as:<br>
+Absolute difference: &lt;value&gt;</div>
+</article><h2 class="unit">Unit II</h2>
+<article class="q">
+  <header>
+    <span class="qid">LAB-022</span>
+    <span class="meta">Lab 22</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read an integer into <code class="py">n</code>. Display <code class="py">Positive</code>&nbsp;if <code class="py">n &gt; 0</code>, <code class="py">Negative</code>&nbsp;if <code class="py">n &lt; 0</code>, and <code class="py">Zero</code>&nbsp;if <code class="py">n == 0</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-023</span>
+    <span class="meta">Lab 23</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read three floating-point numbers into <code class="py">a</code>, <code class="py">b</code>&nbsp;and <code class="py">c</code>. Using nested <code class="py">if</code>&nbsp;statements, display the largest value as:<br>
+Largest: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-024</span>
+    <span class="meta">Lab 24</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read three floating-point numbers into <code class="py">a</code>, <code class="py">b</code>&nbsp;and <code class="py">c</code>. Using nested <code class="py">if</code>&nbsp;statements, display the smallest value as:<br>
+Smallest: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-025</span>
+    <span class="meta">Lab 25</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a year as an integer into <code class="py">year</code>. Display <code class="py">Leap year</code>&nbsp;if the year is divisible by 400, or divisible by 4 but not by 100; otherwise display <code class="py">Not a leap year</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-026</span>
+    <span class="meta">Lab 26</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a person&#x27;s age as an integer into <code class="py">age</code>. Display <code class="py">Eligible to vote</code>&nbsp;if <code class="py">age &gt;= 18</code>; otherwise display <code class="py">Not eligible to vote</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-027</span>
+    <span class="meta">Lab 27</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read an integer mark into <code class="py">mark</code>&nbsp;(assume <code class="py">0 &lt;= mark &lt;= 100</code>). Display the grade: <code class="py">A</code>&nbsp;if <code class="py">mark &gt;= 90</code>; <code class="py">B</code>&nbsp;if <code class="py">80 &lt;= mark &lt; 90</code>; <code class="py">C</code>&nbsp;if <code class="py">70 &lt;= mark &lt; 80</code>; otherwise <code class="py">D</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-028</span>
+    <span class="meta">Lab 28</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer into <code class="py">n</code>. Display <code class="py">Prime</code>&nbsp;if <code class="py">n</code>&nbsp;is a prime number; otherwise display <code class="py">Not prime</code>. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-029</span>
+    <span class="meta">Lab 29</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Conditional statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read three angles of a triangle as floating-point values in degrees into <code class="py">a</code>, <code class="py">b</code>&nbsp;and <code class="py">c</code>. Display <code class="py">Valid</code>&nbsp;if all angles are greater than 0 and <code class="py">a + b + c == 180</code>; otherwise display <code class="py">Invalid</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-030</span>
+    <span class="meta">Lab 30</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">N</code>. Using a <code class="py">for</code>&nbsp;loop, display all integers from 1 to <code class="py">N</code>&nbsp;inclusive, one per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-031</span>
+    <span class="meta">Lab 31</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read an integer into <code class="py">n</code>. Using the absolute value of <code class="py">n</code>, display the sum of its decimal digits as:<br>
+Digit sum: &lt;sum&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-032</span>
+    <span class="meta">Lab 32</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a non-negative integer into <code class="py">n</code>. Display the integer formed by reversing its decimal digits. Leading zeros in the reverse need not be kept (for example, 120 reversed is 21). Display:<br>
+Reversed: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-033</span>
+    <span class="meta">Lab 33</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer into <code class="py">n</code>. Display its multiplication table for multipliers 1 through 10, one line each, in the form:<br>
+&lt;n&gt; x &lt;i&gt; = &lt;n * i&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-034</span>
+    <span class="meta">Lab 34</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a non-negative integer into <code class="py">n</code>. Display its factorial, where <code class="py">0! = 1</code>&nbsp;and <code class="py">n! = 1 * 2 * ... * n</code>&nbsp;for <code class="py">n &gt;= 1</code>, as:<br>
+Factorial: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-035</span>
+    <span class="meta">Lab 35</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">N</code>. Display all prime numbers between 1 and <code class="py">N</code>&nbsp;inclusive, one per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-036</span>
+    <span class="meta">Lab 36</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">N</code>, then read <code class="py">N</code>&nbsp;integers. Display the largest among them as:<br>
+Largest: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-037</span>
+    <span class="meta">Lab 37</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">N</code>, then read <code class="py">N</code>&nbsp;numbers as floating-point values. Display their sum and average as:<br>
+Sum: &lt;sum&gt;<br>
+Average: &lt;average&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-038</span>
+    <span class="meta">Lab 38</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">N</code>. Display the first <code class="py">N</code>&nbsp;terms of the Fibonacci sequence, one per line, using <code class="py">F1 = 0</code>, <code class="py">F2 = 1</code>, and each later term equal to the sum of the two preceding terms.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-039</span>
+    <span class="meta">Lab 39</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive 3-digit integer into <code class="py">n</code>. Display <code class="py">Armstrong</code>&nbsp;if the sum of the cubes of its digits equals <code class="py">n</code>; otherwise display <code class="py">Not Armstrong</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-040</span>
+    <span class="meta">Lab 40</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a non-negative integer into <code class="py">n</code>. Display <code class="py">Palindrome</code>&nbsp;if the number reads the same forwards and backwards (for example, 121); otherwise display <code class="py">Not a palindrome</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-041</span>
+    <span class="meta">Lab 41</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer into <code class="py">n</code>. Using a <code class="py">while</code>&nbsp;loop, display its multiplication table for multipliers 1 through 10, one line each, in the form:<br>
+&lt;n&gt; x &lt;i&gt; = &lt;n * i&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-042</span>
+    <span class="meta">Lab 42</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a non-negative integer into <code class="py">n</code>&nbsp;and display how many digits it has. Example: <code class="py">1205</code>&nbsp;has <code class="py">4</code>&nbsp;digits, and <code class="py">0</code>&nbsp;has <code class="py">1</code>&nbsp;digit. Display:<br>
+Digits: &lt;count&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-043</span>
+    <span class="meta">Lab 43</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program that displays the integers from 1 to 10, but stops before displaying 8, using a loop and <code class="py">break</code>. Expected output (one number per line):<br>
+1<br>
+2<br>
+3<br>
+4<br>
+5<br>
+6<br>
+7</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-044</span>
+    <span class="meta">Lab 44</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program that displays every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and <code class="py">continue</code>. Display one number per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-045</span>
+    <span class="meta">Lab 45</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Iterative statements</span>
+  </header>
+  
+  <div class="text">Write a Python program that loops from 1 to 10. Skip <code class="py">5</code>&nbsp;using <code class="py">continue</code>. Stop before <code class="py">8</code>&nbsp;using <code class="py">break</code>&nbsp;(do not print <code class="py">8</code>&nbsp;or any later number). Include exactly one <code class="py">pass</code>&nbsp;statement. Expected output (one number per line):<br>
+1<br>
+2<br>
+3<br>
+4<br>
+6<br>
+7</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-046</span>
+    <span class="meta">Lab 46</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>&nbsp;and print a right-angled triangle of stars. Row <code class="py">i</code>&nbsp;contains <code class="py">i</code>&nbsp;stars separated by a single space. For <code class="py">n = 4</code>, the expected output is:<br>
+*<br>
+* *<br>
+* * *<br>
+* * * *</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-047</span>
+    <span class="meta">Lab 47</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>&nbsp;and print an inverted right-angled triangle of stars. The first row contains <code class="py">n</code>&nbsp;stars and each next row has one fewer. Stars on a row are separated by a single space. For <code class="py">n = 4</code>, the expected output is:<br>
+* * * *<br>
+* * *<br>
+* *<br>
+*</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-048</span>
+    <span class="meta">Lab 48</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>&nbsp;and print a number pyramid. Row <code class="py">i</code>&nbsp;contains the integers <code class="py">1</code>&nbsp;to <code class="py">i</code>, separated by spaces, and is centred with leading spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+&nbsp;&nbsp;&nbsp;1<br>
+&nbsp;&nbsp;1 2<br>
+&nbsp;1 2 3<br>
+1 2 3 4</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-049</span>
+    <span class="meta">Lab 49</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive odd integer <code class="py">n</code>&nbsp;and print a diamond of stars. Stars on the same row are separated by a single space. For <code class="py">n = 5</code>, the expected output is:<br>
+&nbsp;&nbsp;*<br>
+&nbsp;* *<br>
+* * *<br>
+&nbsp;* *<br>
+&nbsp;&nbsp;*</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-050</span>
+    <span class="meta">Lab 50</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>&nbsp;and print the first <code class="py">n</code>&nbsp;rows of Pascal&#x27;s triangle. Entries on the same row are separated by a single space. For <code class="py">n = 5</code>, the expected output is:<br>
+1<br>
+1 1<br>
+1 2 1<br>
+1 3 3 1<br>
+1 4 6 4 1</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-051</span>
+    <span class="meta">Lab 51</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Pattern generation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>&nbsp;and print Floyd&#x27;s triangle with <code class="py">n</code>&nbsp;rows. Consecutive positive integers start from 1; row <code class="py">i</code>&nbsp;has <code class="py">i</code>&nbsp;numbers separated by spaces. For <code class="py">n = 4</code>, the expected output is:<br>
+1<br>
+2 3<br>
+4 5 6<br>
+7 8 9 10</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-052</span>
+    <span class="meta">Lab 52</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a first name into <code class="py">first</code>&nbsp;and a last name into <code class="py">last</code>. Display:<br>
+(i) <code class="py">first</code>, a space, and <code class="py">last</code>&nbsp;on one line<br>
+(ii) <code class="py">first</code>&nbsp;repeated 3 times<br>
+(iii) the first three characters of <code class="py">last</code></div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-053</span>
+    <span class="meta">Lab 53</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a sentence into <code class="py">sentence</code>. Display, each on a separate line: (i) its length; (ii) the uppercase form; (iii) the lowercase form; (iv) the sentence after <code class="py">strip()</code>; (v) the list of words from <code class="py">split()</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-054</span>
+    <span class="meta">Lab 54</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a string into <code class="py">text</code>. Ignore spaces and treat uppercase and lowercase as the same. Display <code class="py">Palindrome</code>&nbsp;if the cleaned text reads the same forwards and backwards; otherwise display <code class="py">Not a palindrome</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-055</span>
+    <span class="meta">Lab 55</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a string into <code class="py">text</code>&nbsp;and display its reverse on one line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-056</span>
+    <span class="meta">Lab 56</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a sentence into <code class="py">sentence</code>. Count vowels (<code class="py">a e i o u</code>, either case), consonants (other alphabetic characters), digit characters, and space characters. Display four integers on one line in that order, separated by spaces.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-058</span>
+    <span class="meta">Lab 58</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a string into <code class="py">text</code>. Count how many times each character appears, ignoring spaces. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the result as a dictionary. For input <code class="py">hello world</code>, the output is:<br>
+{&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 3, &#x27;o&#x27;: 2, &#x27;w&#x27;: 1, &#x27;r&#x27;: 1, &#x27;d&#x27;: 1}</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-059</span>
+    <span class="meta">Lab 59</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">String manipulation</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two strings into <code class="py">s1</code>&nbsp;and <code class="py">s2</code>. Ignore letter case and spaces. Display <code class="py">Anagram</code>&nbsp;if they contain exactly the same characters with the same frequencies; otherwise display <code class="py">Not an anagram</code>.</div>
+</article><h2 class="unit">Unit III</h2>
+<article class="q">
+  <header>
+    <span class="qid">LAB-060</span>
+    <span class="meta">Lab 60</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program to read five integers into a list named <code class="py">numbers</code>. Display the whole list on the first line, then display each element on its own line by traversing the list.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-061</span>
+    <span class="meta">Lab 61</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program that starts with <code class="py">numbers = [10, 20, 30]</code>. Perform these operations in order and display the list after each one: <code class="py">append(40)</code>, <code class="py">insert(1, 15)</code>, <code class="py">remove(20)</code>, <code class="py">sort()</code>, <code class="py">reverse()</code>. Display five lists, one per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-062</span>
+    <span class="meta">Lab 62</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program to read five integers into a list named <code class="py">numbers</code>. Display the largest and the smallest element as:<br>
+Largest: &lt;max&gt;<br>
+Smallest: &lt;min&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-063</span>
+    <span class="meta">Lab 63</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a positive integer <code class="py">n</code>, then read <code class="py">n</code>&nbsp;integers into a list. Display a new list with duplicates removed, keeping the first occurrence of each value.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-065</span>
+    <span class="meta">Lab 65</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Given <code class="py">student = (&quot;Anu&quot;, 101, 8.5)</code>, where the fields are name, roll number and CGPA, write a Python program to display the tuple on the first line, then display each field on its own line using indexing (<code class="py">student[0]</code>, <code class="py">student[1]</code>, <code class="py">student[2]</code>).</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-066</span>
+    <span class="meta">Lab 66</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Given <code class="py">point1 = (2, 5)</code>&nbsp;and <code class="py">point2 = (7, 1)</code>, write a Python program that displays: (i) <code class="py">point1 + point2</code>; (ii) the last two elements of that concatenation using a slice; (iii) the unpacked values of <code class="py">point1</code>&nbsp;as <code class="py">x</code>&nbsp;and <code class="py">y</code>&nbsp;printed on one line. Display (i), (ii) and (iii) on separate lines.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-067</span>
+    <span class="meta">Lab 67</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two integers into <code class="py">a</code>&nbsp;and <code class="py">b</code>. Swap them using tuple unpacking (<code class="py">a, b = b, a</code>) and display:<br>
+After swap: &lt;a&gt; &lt;b&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-068</span>
+    <span class="meta">Lab 68</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Given <code class="py">scores = (18, 22, 15, 25)</code>, write a Python program that displays:<br>
+Maximum: &lt;max&gt;<br>
+Minimum: &lt;min&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-069</span>
+    <span class="meta">Lab 69</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Given <code class="py">set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}</code>&nbsp;and <code class="py">set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}</code>, write a Python program that displays the union, the intersection, and the difference <code class="py">set_a - set_b</code>, each on a separate line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-070</span>
+    <span class="meta">Lab 70</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Write a Python program that starts with an empty set named <code class="py">values</code>. Add <code class="py">1</code>, <code class="py">2</code>&nbsp;and <code class="py">3</code>&nbsp;using <code class="py">add</code>. Remove <code class="py">2</code>&nbsp;using <code class="py">remove</code>. Discard <code class="py">9</code>&nbsp;using <code class="py">discard</code>&nbsp;(this must not raise an error). Display whether <code class="py">3</code>&nbsp;is in the set (<code class="py">True</code>&nbsp;or <code class="py">False</code>) on the first line, and display the final set on the second line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-071</span>
+    <span class="meta">Lab 71</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Lists, tuples and sets</span>
+  </header>
+  
+  <div class="text">Given <code class="py">rolls = [11, 12, 11, 13, 12]</code>, write a Python program that converts the list to a set and displays the number of unique roll numbers as:<br>
+Unique rolls: &lt;count&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-072</span>
+    <span class="meta">Lab 72</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Define a function <code class="py">rectangle_area_perimeter(length, breadth)</code>&nbsp;that returns the area and the perimeter of a rectangle. Write a Python program to read <code class="py">length</code>&nbsp;and <code class="py">breadth</code>&nbsp;as floating-point values, call the function, and display:<br>
+Area: &lt;area&gt;<br>
+Perimeter: &lt;perimeter&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-073</span>
+    <span class="meta">Lab 73</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines <code class="py">power(base, exp=2)</code>&nbsp;returning <code class="py">base ** exp</code>. Call it three times and display each result on its own line: <code class="py">power(5)</code>&nbsp;(uses the default <code class="py">exp</code>), <code class="py">power(2, 3)</code>, and <code class="py">power(base=4, exp=3)</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-074</span>
+    <span class="meta">Lab 74</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines <code class="py">print_details(**kwargs)</code>&nbsp;to display each keyword name and value as <code class="py">name = value</code>&nbsp;on a separate line, and <code class="py">add_all(*args)</code>&nbsp;to return the sum of numeric arguments. Call <code class="py">print_details(name=&quot;Anu&quot;, age=20)</code>, then display the result of <code class="py">add_all(1, 2, 3, 4)</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-075</span>
+    <span class="meta">Lab 75</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a Python program to demonstrate local and global scope. Create a global variable <code class="py">x = 10</code>. Define a function that assigns <code class="py">x = 20</code>&nbsp;without using <code class="py">global</code>. Display <code class="py">x</code>&nbsp;inside the function as <code class="py">Inside: 20</code>, call the function, then display the global <code class="py">x</code>&nbsp;as <code class="py">Outside: 10</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-076</span>
+    <span class="meta">Lab 76</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a recursive function <code class="py">factorial(n)</code>&nbsp;that returns <code class="py">n!</code>, where <code class="py">0! = 1</code>&nbsp;and <code class="py">n! = n * factorial(n - 1)</code>&nbsp;for <code class="py">n &gt;= 1</code>. Read a non-negative integer <code class="py">n</code>, call <code class="py">factorial(n)</code>, and display:<br>
+Factorial: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-077</span>
+    <span class="meta">Lab 77</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a recursive function that returns the nth Fibonacci number, with <code class="py">F(0) = 0</code>&nbsp;and <code class="py">F(1) = 1</code>. Read a positive integer <code class="py">n</code>&nbsp;and display the first <code class="py">n</code>&nbsp;Fibonacci numbers, one per line (<code class="py">F(0)</code>&nbsp;through <code class="py">F(n - 1)</code>).</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-078</span>
+    <span class="meta">Lab 78</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Write a recursive function <code class="py">gcd(a, b)</code>&nbsp;for non-negative integers, where <code class="py">gcd(a, 0) = a</code>&nbsp;and <code class="py">gcd(a, b) = gcd(b, a % b)</code>&nbsp;for <code class="py">b &gt; 0</code>. Read <code class="py">a</code>&nbsp;and <code class="py">b</code>, call <code class="py">gcd(a, b)</code>, and display:<br>
+GCD: &lt;value&gt;</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-079</span>
+    <span class="meta">Lab 79</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Functions and recursion</span>
+  </header>
+  
+  <div class="text">Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, write a Python program that uses <code class="py">filter</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to keep the even numbers, then uses <code class="py">map</code>&nbsp;with a <code class="py">lambda</code>&nbsp;to square each kept number. Display the resulting list of squares.</div>
+</article><h2 class="unit">Unit IV</h2>
+<article class="q">
+  <header>
+    <span class="qid">LAB-080</span>
+    <span class="meta">Lab 80</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}</code>, write a Python program to read an item name into <code class="py">item</code>&nbsp;and a quantity as an integer into <code class="py">quantity</code>. If the item exists, display the payable amount as price × quantity:<br>
+Payable: &lt;amount&gt;<br>
+Otherwise display:<br>
+Item not found</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-081</span>
+    <span class="meta">Lab 81</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">phonebook = {&quot;Anu&quot;: &quot;9876500001&quot;, &quot;Bala&quot;: &quot;9876500002&quot;}</code>, write a Python program that updates Anu&#x27;s number to <code class="py">&quot;9999900001&quot;</code>. Then display all keys, all values, and all key–value pairs, each on a separate line. Display the number for <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">get</code>. Remove <code class="py">&quot;Bala&quot;</code>&nbsp;using <code class="py">pop</code>, then display the dictionary.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-082</span>
+    <span class="meta">Lab 82</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Write a Python program to read a sentence into <code class="py">sentence</code>. Count the frequency of each word, treating uppercase and lowercase as the same. Display each word and its count as <code class="py">word:count</code>, one per line, in first-occurrence order.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-083</span>
+    <span class="meta">Lab 83</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">student = {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: {&quot;math&quot;: 88, &quot;science&quot;: 92}}</code>, write a Python program that displays the student name on the first line and the science marks on the second line, using nested dictionary access.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-084</span>
+    <span class="meta">Lab 84</span>
+    <span class="level medium">Medium</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">marks = {&quot;Anu&quot;: 88, &quot;Bala&quot;: 72, &quot;Chitra&quot;: 95}</code>, write a Python program that displays each student name and marks on a separate line as <code class="py">&lt;name&gt; &lt;marks&gt;</code>, by iterating through the dictionary.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-085</span>
+    <span class="meta">Lab 85</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">numbers = [1, 2, 3, 4, 5, 6]</code>, write a Python program that uses list comprehension to build and display, on separate lines: (i) the list of squares of all numbers; (ii) the list of only the even numbers.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-086</span>
+    <span class="meta">Lab 86</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">words = [&quot;hi&quot;, &quot;python&quot;, &quot;lab&quot;, &quot;code&quot;]</code>, write a Python program that uses dictionary comprehension to build a dictionary mapping each word to its length, then display that dictionary.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-087</span>
+    <span class="meta">Lab 87</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">d1 = {&quot;a&quot;: 1, &quot;b&quot;: 2}</code>&nbsp;and <code class="py">d2 = {&quot;b&quot;: 3, &quot;c&quot;: 4}</code>, write a Python program that merges them into a new dictionary. If a key appears in both, keep the value from <code class="py">d2</code>. Display the merged dictionary.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-088</span>
+    <span class="meta">Lab 88</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Write a Python program that stores these student records in a dictionary, using roll number as the key and a nested dictionary with keys <code class="py">name</code>, <code class="py">marks</code>&nbsp;and <code class="py">grade</code>:<br>
+101: Anu, 88, A<br>
+102: Bala, 72, B<br>
+103: Chitra, 95, A<br>
+Display all records. Then read a roll number. If it exists, display that student&#x27;s nested dictionary; otherwise display <code class="py">Not found</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-089</span>
+    <span class="meta">Lab 89</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Dictionaries and comprehensions</span>
+  </header>
+  
+  <div class="text">Given <code class="py">students = [{&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88}, {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72}, {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95}]</code>, write a Python program that displays the list sorted in ascending order of <code class="py">marks</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-090</span>
+    <span class="meta">Lab 90</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">File handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that creates a text file named <code class="py">notes.txt</code>&nbsp;with exactly these three lines: <code class="py">Python</code>, <code class="py">File handling</code>, and <code class="py">Lab task</code>. Then open <code class="py">notes.txt</code>, read all of its contents, and display them.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-091</span>
+    <span class="meta">Lab 91</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">File handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that creates a text file named <code class="py">students.txt</code>&nbsp;containing exactly these five names, one per line: <code class="py">Anu</code>, <code class="py">Bala</code>, <code class="py">Chitra</code>, <code class="py">Deepak</code>, and <code class="py">Esha</code>. Then display <code class="py">Written</code>&nbsp;after the file is closed.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-092</span>
+    <span class="meta">Lab 92</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">File handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that creates <code class="py">notes.txt</code>&nbsp;with exactly these three lines: <code class="py">Python is easy</code>, <code class="py">File handling lab</code>, and <code class="py">Count words lines</code>. Read the file and display: (i) the full contents; (ii) the number of lines; (iii) the number of words (split on whitespace); (iv) the number of characters.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-093</span>
+    <span class="meta">Lab 93</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">File handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that creates <code class="py">sample.txt</code>&nbsp;with exactly these three lines: <code class="py">Line one</code>, <code class="py">Line two</code>, and <code class="py">Line three</code>. Copy the entire contents into <code class="py">copy.txt</code>, then display <code class="py">Copy complete</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-094</span>
+    <span class="meta">Lab 94</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">File handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that creates <code class="py">story.txt</code>&nbsp;with the text <code class="py">I learn Python. Python is useful.</code>. Replace every occurrence of <code class="py">Python</code>&nbsp;with <code class="py">Java</code>, write the result to <code class="py">story_updated.txt</code>, then display the contents of <code class="py">story.txt</code>&nbsp;followed by the contents of <code class="py">story_updated.txt</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-095</span>
+    <span class="meta">Lab 95</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two values intended to be numbers into <code class="py">a</code>&nbsp;and <code class="py">b</code>, then display <code class="py">a / b</code>. Use <code class="py">try</code>&nbsp;and <code class="py">except</code>. If either input cannot be converted to a number, display <code class="py">Invalid number</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-096</span>
+    <span class="meta">Lab 96</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Given <code class="py">data = [10, 20, 30]</code>, write a Python program that reads an index and displays <code class="py">data[index]</code>. Use separate <code class="py">except</code>&nbsp;blocks: if the input is not a valid integer, display <code class="py">Index is not an integer</code>; if the index is out of range, display <code class="py">Index is out of range</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-097</span>
+    <span class="meta">Lab 97</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two numbers and display their quotient. Use <code class="py">try</code>, <code class="py">except</code>, <code class="py">else</code>&nbsp;and <code class="py">finally</code>: display <code class="py">Error in input or division</code>&nbsp;on invalid input or division by zero; in <code class="py">else</code>, display <code class="py">Success: &lt;quotient&gt;</code>; in <code class="py">finally</code>, always display <code class="py">Program finished.</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-098</span>
+    <span class="meta">Lab 98</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Write a Python program to read two values intended to be numbers and display their quotient. Handle <code class="py">ValueError</code>&nbsp;with <code class="py">Invalid number</code>&nbsp;and <code class="py">ZeroDivisionError</code>&nbsp;with <code class="py">Cannot divide by zero</code>. After the attempt, always display <code class="py">Program finished.</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-099</span>
+    <span class="meta">Lab 99</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Write a Python program to read an integer <code class="py">age</code>. If <code class="py">age &lt; 0</code>, raise <code class="py">ValueError</code>&nbsp;with the message <code class="py">Invalid age</code>. Catch the exception and display the exception message. If the age is valid, display the age.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-100</span>
+    <span class="meta">Lab 100</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Define a custom exception class <code class="py">InvalidMarkError</code>. Write a Python program to read a mark as an integer. Raise <code class="py">InvalidMarkError</code>&nbsp;with the message <code class="py">Mark must be between 0 and 100</code>&nbsp;if the mark is not between 0 and 100 inclusive. Catch the exception and display its message. If the mark is valid, display the mark.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-101</span>
+    <span class="meta">Lab 101</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Exception handling</span>
+  </header>
+  
+  <div class="text">Write a Python program that repeatedly reads a value until the user enters a valid integer. Catch invalid entries with exception handling and display <code class="py">Invalid input, try again</code>. When a valid integer is entered, display that integer and stop.</div>
+</article><h2 class="unit">Unit V</h2>
+<article class="q">
+  <header>
+    <span class="qid">LAB-102</span>
+    <span class="meta">Lab 102</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines a class <code class="py">Student</code>&nbsp;with instance attributes <code class="py">name</code>&nbsp;and <code class="py">marks</code>, and an instance method <code class="py">display()</code>&nbsp;that prints <code class="py">name</code>&nbsp;and <code class="py">marks</code>&nbsp;separated by a space. Create one <code class="py">Student</code>&nbsp;object, assign <code class="py">name = &quot;Anu&quot;</code>&nbsp;and <code class="py">marks = 90</code>, display both attributes, then call <code class="py">display()</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-103</span>
+    <span class="meta">Lab 103</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines a class <code class="py">Student</code>&nbsp;whose constructor (<code class="py">__init__</code>) initialises <code class="py">name</code>&nbsp;and <code class="py">marks</code>. Create <code class="py">Student(&quot;Anu&quot;, 90)</code>&nbsp;and display <code class="py">name</code>&nbsp;and <code class="py">marks</code>&nbsp;on one line separated by a space.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-104</span>
+    <span class="meta">Lab 104</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines a class <code class="py">Demo</code>&nbsp;with: an instance method <code class="py">instance_hi(self)</code>&nbsp;returning <code class="py">instance</code>; a class method <code class="py">class_hi(cls)</code>&nbsp;returning <code class="py">class</code>; and a static method <code class="py">static_hi()</code>&nbsp;returning <code class="py">static</code>. Create one <code class="py">Demo</code>&nbsp;object and display the three returned strings, one per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-105</span>
+    <span class="meta">Lab 105</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines a class <code class="py">Person</code>&nbsp;with public attribute <code class="py">name</code>, protected attribute <code class="py">_code</code>, and private attribute <code class="py">__salary</code>. The constructor sets <code class="py">name</code>, <code class="py">_code</code>&nbsp;and <code class="py">__salary</code>. Provide <code class="py">get_salary()</code>&nbsp;to return the private salary. Create <code class="py">Person(&quot;Anu&quot;, &quot;E01&quot;, 50000)</code>&nbsp;and display <code class="py">name</code>, <code class="py">_code</code>&nbsp;and <code class="py">get_salary()</code>&nbsp;on one line, separated by spaces.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-106</span>
+    <span class="meta">Lab 106</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that defines a class <code class="py">Student</code>&nbsp;with a private attribute <code class="py">__marks</code>&nbsp;starting at <code class="py">0</code>. Provide <code class="py">get_marks()</code>&nbsp;and <code class="py">set_marks(value)</code>. The setter must reject a negative value by displaying <code class="py">Invalid marks</code>&nbsp;and leaving <code class="py">__marks</code>&nbsp;unchanged. Create one object, call <code class="py">set_marks(85)</code>, display the value from <code class="py">get_marks()</code>, then call <code class="py">set_marks(-1)</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-107</span>
+    <span class="meta">Lab 107</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates single inheritance. Define class <code class="py">Person</code>&nbsp;with attribute <code class="py">name</code>. Define subclass <code class="py">Student</code>&nbsp;that also stores <code class="py">roll</code>. Create <code class="py">Student(&quot;Anu&quot;, 101)</code>&nbsp;and display <code class="py">name</code>&nbsp;and <code class="py">roll</code>&nbsp;on one line, separated by a space.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-108</span>
+    <span class="meta">Lab 108</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates multiple and multilevel inheritance. Define class <code class="py">A</code>&nbsp;with method <code class="py">show_a()</code>&nbsp;that prints <code class="py">A</code>, and class <code class="py">B</code>&nbsp;with method <code class="py">show_b()</code>&nbsp;that prints <code class="py">B</code>. Define class <code class="py">C</code>&nbsp;that inherits from both <code class="py">A</code>&nbsp;and <code class="py">B</code>; create a <code class="py">C</code>&nbsp;object and call both methods. Separately, define class <code class="py">D</code>&nbsp;inheriting from <code class="py">A</code>&nbsp;and class <code class="py">E</code>&nbsp;inheriting from <code class="py">D</code>; create an <code class="py">E</code>&nbsp;object and call <code class="py">show_a()</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-109</span>
+    <span class="meta">Lab 109</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates method overriding. Define class <code class="py">Parent</code>&nbsp;with method <code class="py">greet()</code>&nbsp;that prints <code class="py">Hello from Parent</code>. Define subclass <code class="py">Child</code>&nbsp;that overrides <code class="py">greet()</code>&nbsp;to print <code class="py">Hello from Child</code>. Create one <code class="py">Parent</code>&nbsp;and one <code class="py">Child</code>&nbsp;and call <code class="py">greet()</code>&nbsp;on each.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-110</span>
+    <span class="meta">Lab 110</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates polymorphism using method overriding. Define class <code class="py">Shape</code>&nbsp;with method <code class="py">area()</code>&nbsp;returning <code class="py">0</code>. Define <code class="py">Square</code>&nbsp;with side <code class="py">4</code>&nbsp;and <code class="py">area()</code>&nbsp;returning side × side. Define <code class="py">Circle</code>&nbsp;with radius <code class="py">3</code>&nbsp;and <code class="py">area()</code>&nbsp;returning <code class="py">3.14 * radius * radius</code>. Place one <code class="py">Square</code>&nbsp;and one <code class="py">Circle</code>&nbsp;in a list and display each object&#x27;s area by iterating over the list, one value per line.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-111</span>
+    <span class="meta">Lab 111</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates operator overloading. Define class <code class="py">Point</code>&nbsp;with attributes <code class="py">x</code>&nbsp;and <code class="py">y</code>. Overload <code class="py">+</code>&nbsp;so that <code class="py">Point + Point</code>&nbsp;returns a new <code class="py">Point</code>&nbsp;whose coordinates are the sums of the matching coordinates. Overload <code class="py">__str__</code>&nbsp;so that printing a point shows <code class="py">(x, y)</code>. Create <code class="py">Point(1, 2)</code>&nbsp;and <code class="py">Point(3, 4)</code>&nbsp;and display their sum.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-112</span>
+    <span class="meta">Lab 112</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program that demonstrates abstraction using the <code class="py">abc</code>&nbsp;module. Define an abstract class <code class="py">Shape</code>&nbsp;with abstract method <code class="py">area()</code>. Define concrete subclass <code class="py">Square</code>&nbsp;with side <code class="py">5</code>&nbsp;that implements <code class="py">area()</code>&nbsp;as side × side. Create <code class="py">Square(5)</code>&nbsp;and display its area. Do not instantiate <code class="py">Shape</code>.</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-113</span>
+    <span class="meta">Lab 113</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program to create and import a user-defined module. Save this function in a file named <code class="py">mymodule.py</code>:<br>
+<br>
+def say_hello(name):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;print(f&quot;Hello, {name}!&quot;)<br>
+<br>
+In a second file, import the module as <code class="py">greetings</code>&nbsp;and call <code class="py">greetings.say_hello(&quot;Madhav&quot;)</code>. The program output must be:<br>
+Hello, Madhav!</div>
+</article>
+<article class="q">
+  <header>
+    <span class="qid">LAB-114</span>
+    <span class="meta">Lab 114</span>
+    <span class="level difficult">Difficult</span>
+    <span class="meta">Object-oriented programming</span>
+  </header>
+  
+  <div class="text">Write a Python program to create a custom package named <code class="py">mypackage</code>&nbsp;with: <code class="py">__init__.py</code>; module <code class="py">math_utils.py</code>&nbsp;containing <code class="py">add(a, b)</code>&nbsp;that returns <code class="py">a + b</code>; and module <code class="py">string_utils.py</code>&nbsp;containing <code class="py">shout(text)</code>&nbsp;that returns <code class="py">text.upper()</code>. In a main program, import both functions, display <code class="py">add(2, 3)</code>, then display <code class="py">shout(&quot;hi&quot;)</code>. Expected output:<br>
+5<br>
+HI</div>
+</article>
+</body>
+</html>
