@@ -44,6 +44,13 @@ def main() -> None:
         desc = ""
         if q.get("new") and q.get("description"):
             desc = f'<p class="desc">{html.escape(q["description"])}</p>'
+        if q.get("task") and q.get("input") and q.get("output"):
+            body = f"""
+  <div class="task"><strong>Task</strong><div class="text">{format_text(q["task"])}</div></div>
+  <div class="io input"><strong>Input</strong><div class="text">{format_text(q["input"])}</div></div>
+  <div class="io output"><strong>Output</strong><div class="text">{format_text(q["output"])}</div></div>"""
+        else:
+            body = f'<div class="text">{format_text(q["text"])}</div>'
         rows.append(
             f"""
 <article class="q">
@@ -54,7 +61,7 @@ def main() -> None:
     <span class="meta">{html.escape(q["topic"])}</span>
   </header>
   {desc}
-  <div class="text">{format_text(q["text"])}</div>
+  {body}
 </article>"""
         )
 
@@ -123,6 +130,24 @@ def main() -> None:
       font-size: 10pt;
       font-style: italic;
       color: #333;
+    }}
+    .task, .io {{
+      margin-top: 6pt;
+      padding: 5pt 7pt;
+      border: 1px solid #ddd;
+    }}
+    .io.input {{
+      background: #f7f9fc;
+    }}
+    .io.output {{
+      background: #f8f8f4;
+    }}
+    .task strong, .io strong {{
+      display: block;
+      margin-bottom: 3pt;
+      font-size: 10pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
     }}
     .text {{
       text-align: left;

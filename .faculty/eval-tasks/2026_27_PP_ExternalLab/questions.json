@@ -6,7 +6,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is the name, read as a string into `name`. The second line is the age, read as an integer into `age`. Compute `age_next_year = age + 1` and `birth_year = 2026 - age`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nName: <name>\nAge: <age>\nAge next year: <age_next_year>\nBirth year: <birth_year> Print every output line using an f-string."
+    "text": "Task:\nCompute `age_next_year = age + 1` and `birth_year = 2026 - age`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is the name, read as a string into `name`. The second line is the age, read as an integer into `age`.\nFormat:\n<name>\n<age>\n\nOutput:\nPrint exactly these four lines:\nName: <name>\nAge: <age>\nAge next year: <age_next_year>\nBirth year: <birth_year>\nPrint every output line using an f-string.",
+    "task": "Compute `age_next_year = age + 1` and `birth_year = 2026 - age`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is the name, read as a string into `name`. The second line is the age, read as an integer into `age`.\nFormat:\n<name>\n<age>",
+    "output": "Print exactly these four lines:\nName: <name>\nAge: <age>\nAge next year: <age_next_year>\nBirth year: <birth_year>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-005",
@@ -15,7 +18,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as floating-point values. Compute `sum = a + b`, `difference = a - b`, `product = a * b`, and `average = (a + b) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nSum: <sum>\nDifference: <difference>\nProduct: <product>\nAverage: <average> Print every output line using an f-string."
+    "text": "Task:\nCompute `sum = a + b`, `difference = a - b`, `product = a * b`, and `average = (a + b) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as floating-point values.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly these four lines:\nSum: <sum>\nDifference: <difference>\nProduct: <product>\nAverage: <average>\nPrint every output line using an f-string.",
+    "task": "Compute `sum = a + b`, `difference = a - b`, `product = a * b`, and `average = (a + b) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as floating-point values.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly these four lines:\nSum: <sum>\nDifference: <difference>\nProduct: <product>\nAverage: <average>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-006",
@@ -24,7 +30,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `quantity`, read as an integer. The second line is `price`, read as a floating-point value. Compute `total = quantity * price`. Display each type using `type(...)`, which prints values such as `<class 'int'>` and `<class 'float'>`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these four lines:\nTotal: <total>\nType of quantity: <type of quantity>\nType of price: <type of price>\nType of total: <type of total> Print every output line using an f-string."
+    "text": "Task:\nCompute `total = quantity * price`. Display each type using `type(...)`, which prints values such as `<class 'int'>` and `<class 'float'>`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `quantity`, read as an integer. The second line is `price`, read as a floating-point value.\nFormat:\n<quantity>\n<price>\n\nOutput:\nPrint exactly these four lines:\nTotal: <total>\nType of quantity: <type of quantity>\nType of price: <type of price>\nType of total: <type of total>\nPrint every output line using an f-string.",
+    "task": "Compute `total = quantity * price`. Display each type using `type(...)`, which prints values such as `<class 'int'>` and `<class 'float'>`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `quantity`, read as an integer. The second line is `price`, read as a floating-point value.\nFormat:\n<quantity>\n<price>",
+    "output": "Print exactly these four lines:\nTotal: <total>\nType of quantity: <type of quantity>\nType of price: <type of price>\nType of total: <type of total>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-007",
@@ -33,7 +42,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `celsius`, read as a floating-point value. Convert it using `fahrenheit = (celsius * 9 / 5) + 32`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFahrenheit: <fahrenheit> Print every output line using an f-string."
+    "text": "Task:\nConvert it using `fahrenheit = (celsius * 9 / 5) + 32`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `celsius`, read as a floating-point value.\nFormat:\n<celsius>\n\nOutput:\nPrint exactly:\nFahrenheit: <fahrenheit>\nPrint every output line using an f-string.",
+    "task": "Convert it using `fahrenheit = (celsius * 9 / 5) + 32`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `celsius`, read as a floating-point value.\nFormat:\n<celsius>",
+    "output": "Print exactly:\nFahrenheit: <fahrenheit>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-008",
@@ -42,7 +54,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Swap them without using a third named variable; tuple assignment is allowed. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly one line: `After swap:` followed by a space, the new value of `a`, a space, and the new value of `b`.\nAfter swap: <a> <b> Print every output line using an f-string."
+    "text": "Task:\nSwap them without using a third named variable; tuple assignment is allowed. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly one line: `After swap:` followed by a space, the new value of `a`, a space, and the new value of `b`.\nAfter swap: <a> <b>\nPrint every output line using an f-string.",
+    "task": "Swap them without using a third named variable; tuple assignment is allowed. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly one line: `After swap:` followed by a space, the new value of `a`, a space, and the new value of `b`.\nAfter swap: <a> <b>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-009",
@@ -51,7 +66,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values. Compute area as `length * breadth` and perimeter as `2 * (length + breadth)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter> Print every output line using an f-string."
+    "text": "Task:\nCompute area as `length * breadth` and perimeter as `2 * (length + breadth)`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values.\nFormat:\n<length>\n<breadth>\n\nOutput:\nPrint exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string.",
+    "task": "Compute area as `length * breadth` and perimeter as `2 * (length + breadth)`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values.\nFormat:\n<length>\n<breadth>",
+    "output": "Print exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-010",
@@ -60,7 +78,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Assume `b` is not `0`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly these seven lines:\nSum: <a + b>\nDifference: <a - b>\nProduct: <a * b>\nDivision: <a / b>\nFloor division: <a // b>\nRemainder: <a % b>\nPower: <a ** b> Print every output line using an f-string."
+    "text": "Task:\nDisplay numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Assume `b` is not `0`.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly these seven lines:\nSum: <a + b>\nDifference: <a - b>\nProduct: <a * b>\nDivision: <a / b>\nFloor division: <a // b>\nRemainder: <a % b>\nPower: <a ** b>\nPrint every output line using an f-string.",
+    "task": "Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Assume `b` is not `0`.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly these seven lines:\nSum: <a + b>\nDifference: <a - b>\nProduct: <a * b>\nDivision: <a / b>\nFloor division: <a // b>\nRemainder: <a % b>\nPower: <a ** b>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-011",
@@ -69,7 +90,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Using the `%` operator, decide whether `n` is even. Print exactly one line:\nEven: <True if n is even, otherwise False> Print every output line using an f-string."
+    "text": "Task:\nUsing the `%` operator, decide whether `n` is even.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly one line:\nEven: <True if n is even, otherwise False>\nPrint every output line using an f-string.",
+    "task": "Using the `%` operator, decide whether `n` is even.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>",
+    "output": "Print exactly one line:\nEven: <True if n is even, otherwise False>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-012",
@@ -78,7 +102,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Print six lines, in this order:\na > b: <result>\na < b: <result>\na >= b: <result>\na <= b: <result>\na == b: <result>\na != b: <result>\nEach result must be `True` or `False`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint six lines, in this order:\na > b: <result>\na < b: <result>\na >= b: <result>\na <= b: <result>\na == b: <result>\na != b: <result>\nEach result must be `True` or `False`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>",
+    "output": "Print six lines, in this order:\na > b: <result>\na < b: <result>\na >= b: <result>\na <= b: <result>\na == b: <result>\na != b: <result>\nEach result must be `True` or `False`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-013",
@@ -87,7 +114,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `age` and the second line is `experience`, both read as integers. If `age >= 18` and `experience >= 2`, print exactly `Eligibility: Eligible`; otherwise print exactly `Eligibility: Not eligible`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `age` and the second line is `experience`, both read as integers.\nFormat:\n<age>\n<experience>\n\nOutput:\nIf `age >= 18` and `experience >= 2`, print exactly `Eligibility: Eligible`; otherwise print exactly `Eligibility: Not eligible`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `age` and the second line is `experience`, both read as integers.\nFormat:\n<age>\n<experience>",
+    "output": "If `age >= 18` and `experience >= 2`, print exactly `Eligibility: Eligible`; otherwise print exactly `Eligibility: Not eligible`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-014",
@@ -96,7 +126,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `word`, read as a string. The second line is `ch`, read as a single character. Print exactly:\nIn word: <ch in word>\nNot in word: <ch not in word>\nEach result must be `True` or `False`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `word`, read as a string. The second line is `ch`, read as a single character.\nFormat:\n<word>\n<ch>\n\nOutput:\nPrint exactly:\nIn word: <ch in word>\nNot in word: <ch not in word>\nEach result must be `True` or `False`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `word`, read as a string. The second line is `ch`, read as a single character.\nFormat:\n<word>\n<ch>",
+    "output": "Print exactly:\nIn word: <ch in word>\nNot in word: <ch not in word>\nEach result must be `True` or `False`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-015",
@@ -105,7 +138,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "This program takes no input. Create `a = [1, 2, 3]`, set `b = a`, and set `c = [1, 2, 3]`. Print exactly:\na is b: True\na is c: False\na is not b: False\na is not c: True Print every output line using an f-string."
+    "text": "Task:\nCreate `a = [1, 2, 3]`, set `b = a`, and set `c = [1, 2, 3]`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint exactly:\na is b: True\na is c: False\na is not b: False\na is not c: True\nPrint every output line using an f-string.",
+    "task": "Create `a = [1, 2, 3]`, set `b = a`, and set `c = [1, 2, 3]`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print exactly:\na is b: True\na is c: False\na is not b: False\na is not c: True\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-016",
@@ -114,7 +150,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p`, the second line is `q`, and the third line is `r`, each read as an integer. Evaluate `p - q + r * 2`. Display numeric results using Python's default `print` form. Print the result on the first line as `Result: <value>`. On the second line, print exactly: Multiplication is performed before subtraction and addition. Print every output line using an f-string."
+    "text": "Task:\nEvaluate `p - q + r * 2`. Display numeric results using Python's default `print` form.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `p`, the second line is `q`, and the third line is `r`, each read as an integer.\nFormat:\n<p>\n<q>\n<r>\n\nOutput:\nPrint the result on the first line as `Result: <value>`. On the second line, print exactly: Multiplication is performed before subtraction and addition.\nPrint every output line using an f-string.",
+    "task": "Evaluate `p - q + r * 2`. Display numeric results using Python's default `print` form.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p`, the second line is `q`, and the third line is `r`, each read as an integer.\nFormat:\n<p>\n<q>\n<r>",
+    "output": "Print the result on the first line as `Result: <value>`. On the second line, print exactly: Multiplication is performed before subtraction and addition.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-017",
@@ -123,7 +162,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value. Compute `SI = (principal * time_years * rate) / 100`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSimple interest: <SI> Print every output line using an f-string."
+    "text": "Task:\nCompute `SI = (principal * time_years * rate) / 100`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value.\nFormat:\n<principal>\n<time_years>\n<rate>\n\nOutput:\nPrint exactly:\nSimple interest: <SI>\nPrint every output line using an f-string.",
+    "task": "Compute `SI = (principal * time_years * rate) / 100`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value.\nFormat:\n<principal>\n<time_years>\n<rate>",
+    "output": "Print exactly:\nSimple interest: <SI>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-018",
@@ -132,7 +174,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value. Compute `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAmount: <Amount>\nCompound interest: <CI> Print every output line using an f-string."
+    "text": "Task:\nCompute `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value.\nFormat:\n<principal>\n<time_years>\n<rate>\n\nOutput:\nPrint exactly:\nAmount: <Amount>\nCompound interest: <CI>\nPrint every output line using an f-string.",
+    "task": "Compute `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `principal`, the second line is `time_years`, and the third line is `rate`, each read as a floating-point value.\nFormat:\n<principal>\n<time_years>\n<rate>",
+    "output": "Print exactly:\nAmount: <Amount>\nCompound interest: <CI>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-019",
@@ -141,7 +186,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as an integer. Display numeric results using Python's default `print` form. Print:\nWithout parentheses: <a + b * c>\nWith parentheses: <(a + b) * c>\nOn the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ. Print every output line using an f-string."
+    "text": "Task:\nDisplay numeric results using Python's default `print` form.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as an integer.\nFormat:\n<a>\n<b>\n<c>\n\nOutput:\nPrint:\nWithout parentheses: <a + b * c>\nWith parentheses: <(a + b) * c>\nOn the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ.\nPrint every output line using an f-string.",
+    "task": "Display numeric results using Python's default `print` form.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as an integer.\nFormat:\n<a>\n<b>\n<c>",
+    "output": "Print:\nWithout parentheses: <a + b * c>\nWith parentheses: <(a + b) * c>\nOn the third line, print exactly: Parentheses change the order of evaluation, so the two results may differ.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-020",
@@ -150,7 +198,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Compute the sum of the first `n` natural numbers using `n * (n + 1) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSum: <result> Print every output line using an f-string."
+    "text": "Task:\nCompute the sum of the first `n` natural numbers using `n * (n + 1) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nSum: <result>\nPrint every output line using an f-string.",
+    "task": "Compute the sum of the first `n` natural numbers using `n * (n + 1) / 2`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print exactly:\nSum: <result>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-021",
@@ -160,7 +211,10 @@
     "marks": 25,
     "new": true,
     "description": "Square and cube of a read integer.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSquare: <n * n>\nCube: <n * n * n> Print every output line using an f-string."
+    "text": "Task:\nDisplay numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nSquare: <n * n>\nCube: <n * n * n>\nPrint every output line using an f-string.",
+    "task": "Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nSquare: <n * n>\nCube: <n * n * n>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-022",
@@ -170,7 +224,10 @@
     "marks": 25,
     "new": true,
     "description": "Area and circumference of a circle using pi = 3.14.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `radius`, read as a floating-point value. Use `pi = 3.14`. Compute `area = pi * radius * radius` and `circumference = 2 * pi * radius`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nCircumference: <circumference> Print every output line using an f-string."
+    "text": "Task:\nUse `pi = 3.14`. Compute `area = pi * radius * radius` and `circumference = 2 * pi * radius`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `radius`, read as a floating-point value.\nFormat:\n<radius>\n\nOutput:\nPrint exactly:\nArea: <area>\nCircumference: <circumference>\nPrint every output line using an f-string.",
+    "task": "Use `pi = 3.14`. Compute `area = pi * radius * radius` and `circumference = 2 * pi * radius`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `radius`, read as a floating-point value.\nFormat:\n<radius>",
+    "output": "Print exactly:\nArea: <area>\nCircumference: <circumference>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-023",
@@ -180,7 +237,10 @@
     "marks": 25,
     "new": true,
     "description": "Average of three floating-point numbers.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Compute `average = (a + b + c) / 3`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAverage: <average> Print every output line using an f-string."
+    "text": "Task:\nCompute `average = (a + b + c) / 3`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>\n\nOutput:\nPrint exactly:\nAverage: <average>\nPrint every output line using an f-string.",
+    "task": "Compute `average = (a + b + c) / 3`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>",
+    "output": "Print exactly:\nAverage: <average>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-024",
@@ -190,7 +250,10 @@
     "marks": 25,
     "new": true,
     "description": "Convert total minutes into hours and leftover minutes.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `total_minutes`, read as a non-negative integer. Compute `hours = total_minutes // 60` and `minutes = total_minutes % 60`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nHours: <hours>\nMinutes: <minutes> Print every output line using an f-string."
+    "text": "Task:\nCompute `hours = total_minutes // 60` and `minutes = total_minutes % 60`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `total_minutes`, read as a non-negative integer.\nFormat:\n<total_minutes>\n\nOutput:\nPrint exactly:\nHours: <hours>\nMinutes: <minutes>\nPrint every output line using an f-string.",
+    "task": "Compute `hours = total_minutes // 60` and `minutes = total_minutes % 60`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `total_minutes`, read as a non-negative integer.\nFormat:\n<total_minutes>",
+    "output": "Print exactly:\nHours: <hours>\nMinutes: <minutes>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-025",
@@ -200,7 +263,10 @@
     "marks": 25,
     "new": true,
     "description": "Area and perimeter of a square.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value. Compute area as `side * side` and perimeter as `4 * side`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter> Print every output line using an f-string."
+    "text": "Task:\nCompute area as `side * side` and perimeter as `4 * side`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value.\nFormat:\n<side>\n\nOutput:\nPrint exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string.",
+    "task": "Compute area as `side * side` and perimeter as `4 * side`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value.\nFormat:\n<side>",
+    "output": "Print exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-026",
@@ -210,7 +276,10 @@
     "marks": 25,
     "new": true,
     "description": "Convert kilometres to metres.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `km`, read as a floating-point value. Compute `metres = km * 1000`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nMetres: <metres> Print every output line using an f-string."
+    "text": "Task:\nCompute `metres = km * 1000`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `km`, read as a floating-point value.\nFormat:\n<km>\n\nOutput:\nPrint exactly:\nMetres: <metres>\nPrint every output line using an f-string.",
+    "task": "Compute `metres = km * 1000`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `km`, read as a floating-point value.\nFormat:\n<km>",
+    "output": "Print exactly:\nMetres: <metres>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-027",
@@ -220,7 +289,10 @@
     "marks": 25,
     "new": true,
     "description": "Logical AND, OR and NOT on two Boolean values.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p` and the second line is `q`. Each line is exactly `True` or `False`. Convert each input with `input() == \"True\"`. Print three Boolean results, one per line, in this order: `p and q`, `p or q`, and `not p`. Each line must be exactly `True` or `False`. Print every output line using an f-string."
+    "text": "Task:\nEvaluate `p and q`, `p or q`, and `not p`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `p` and the second line is `q`. Each line is exactly `True` or `False`. Convert each input with `input() == \"True\"`.\nFormat:\n<p>\n<q>\n\nOutput:\nPrint exactly:\np and q: <result>\np or q: <result>\nnot p: <result>\nEach result must be `True` or `False`.\nPrint every output line using an f-string.",
+    "task": "Evaluate `p and q`, `p or q`, and `not p`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `p` and the second line is `q`. Each line is exactly `True` or `False`. Convert each input with `input() == \"True\"`.\nFormat:\n<p>\n<q>",
+    "output": "Print exactly:\np and q: <result>\np or q: <result>\nnot p: <result>\nEach result must be `True` or `False`.\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-028",
@@ -230,7 +302,10 @@
     "marks": 25,
     "new": true,
     "description": "Last decimal digit of a non-negative integer.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. The last digit is `n % 10`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLast digit: <digit> Print every output line using an f-string."
+    "text": "Task:\nThe last digit is `n % 10`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nLast digit: <digit>\nPrint every output line using an f-string.",
+    "task": "The last digit is `n % 10`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nLast digit: <digit>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-029",
@@ -240,7 +315,10 @@
     "marks": 25,
     "new": true,
     "description": "Convert Fahrenheit temperature to Celsius.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `fahrenheit`, read as a floating-point value. Convert it using `celsius = (fahrenheit - 32) * 5 / 9`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nCelsius: <celsius> Print every output line using an f-string."
+    "text": "Task:\nConvert it using `celsius = (fahrenheit - 32) * 5 / 9`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `fahrenheit`, read as a floating-point value.\nFormat:\n<fahrenheit>\n\nOutput:\nPrint exactly:\nCelsius: <celsius>\nPrint every output line using an f-string.",
+    "task": "Convert it using `celsius = (fahrenheit - 32) * 5 / 9`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `fahrenheit`, read as a floating-point value.\nFormat:\n<fahrenheit>",
+    "output": "Print exactly:\nCelsius: <celsius>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-030",
@@ -250,7 +328,10 @@
     "marks": 25,
     "new": true,
     "description": "Volume of a cube from its side length.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value. Compute volume as `side * side * side`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nVolume: <volume> Print every output line using an f-string."
+    "text": "Task:\nCompute volume as `side * side * side`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value.\nFormat:\n<side>\n\nOutput:\nPrint exactly:\nVolume: <volume>\nPrint every output line using an f-string.",
+    "task": "Compute volume as `side * side * side`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `side`, read as a floating-point value.\nFormat:\n<side>",
+    "output": "Print exactly:\nVolume: <volume>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-031",
@@ -260,7 +341,10 @@
     "marks": 25,
     "new": true,
     "description": "ASCII code of a single input character.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `ch`, read as a single character. Print exactly:\nASCII: <ord(ch)> Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `ch`, read as a single character.\nFormat:\n<ch>\n\nOutput:\nPrint exactly:\nASCII: <ord(ch)>\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `ch`, read as a single character.\nFormat:\n<ch>",
+    "output": "Print exactly:\nASCII: <ord(ch)>\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-032",
@@ -270,7 +354,10 @@
     "marks": 25,
     "new": true,
     "description": "Round a floating-point number to two decimal places.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `value`, read as a floating-point number. Print exactly:\nRounded: <round(value, 2)>\nUse Python's default `print` form for the rounded value. Do not print any extra text. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `value`, read as a floating-point number.\nFormat:\n<value>\n\nOutput:\nPrint exactly:\nRounded: <round(value, 2)>\nUse Python's default `print` form for the rounded value. Do not print any extra text.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `value`, read as a floating-point number.\nFormat:\n<value>",
+    "output": "Print exactly:\nRounded: <round(value, 2)>\nUse Python's default `print` form for the rounded value. Do not print any extra text.\nPrint every output line using an f-string."
   },
   {
     "id": "EASY-033",
@@ -280,7 +367,10 @@
     "marks": 25,
     "new": true,
     "description": "Absolute difference of two integers.",
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nAbsolute difference: <abs(a - b)> Print every output line using an f-string."
+    "text": "Task:\nDisplay numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly:\nAbsolute difference: <abs(a - b)>\nPrint every output line using an f-string.",
+    "task": "Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly:\nAbsolute difference: <abs(a - b)>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-022",
@@ -289,7 +379,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Print exactly `Sign: Positive` if `n > 0`, `Sign: Negative` if `n < 0`, and `Sign: Zero` if `n == 0`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly `Sign: Positive` if `n > 0`, `Sign: Negative` if `n < 0`, and `Sign: Zero` if `n == 0`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>",
+    "output": "Print exactly `Sign: Positive` if `n > 0`, `Sign: Negative` if `n < 0`, and `Sign: Zero` if `n == 0`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-023",
@@ -298,7 +391,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Using nested `if` statements, find the largest value. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <value> Print every output line using an f-string."
+    "text": "Task:\nUsing nested `if` statements, find the largest value. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>\n\nOutput:\nPrint exactly:\nLargest: <value>\nPrint every output line using an f-string.",
+    "task": "Using nested `if` statements, find the largest value. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>",
+    "output": "Print exactly:\nLargest: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-024",
@@ -307,7 +403,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value. Using nested `if` statements, find the smallest value. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSmallest: <value> Print every output line using an f-string."
+    "text": "Task:\nUsing nested `if` statements, find the smallest value. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>\n\nOutput:\nPrint exactly:\nSmallest: <value>\nPrint every output line using an f-string.",
+    "task": "Using nested `if` statements, find the smallest value. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point value.\nFormat:\n<a>\n<b>\n<c>",
+    "output": "Print exactly:\nSmallest: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-025",
@@ -316,7 +415,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `year`, read as an integer. Print exactly `Result: Leap year` if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly `Result: Not a leap year`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `year`, read as an integer.\nFormat:\n<year>\n\nOutput:\nPrint exactly `Result: Leap year` if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly `Result: Not a leap year`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `year`, read as an integer.\nFormat:\n<year>",
+    "output": "Print exactly `Result: Leap year` if the year is divisible by 400, or divisible by 4 but not by 100; otherwise print exactly `Result: Not a leap year`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-026",
@@ -325,7 +427,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer. Print exactly `Result: Eligible to vote` if `age >= 18`; otherwise print exactly `Result: Not eligible to vote`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer.\nFormat:\n<age>\n\nOutput:\nPrint exactly `Result: Eligible to vote` if `age >= 18`; otherwise print exactly `Result: Not eligible to vote`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer.\nFormat:\n<age>",
+    "output": "Print exactly `Result: Eligible to vote` if `age >= 18`; otherwise print exactly `Result: Not eligible to vote`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-027",
@@ -334,7 +439,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `mark`, read as an integer. Assume `0 <= mark <= 100`. Print exactly one line `Grade: <letter>`: `A` if `mark >= 90`; `B` if `80 <= mark < 90`; `C` if `70 <= mark < 80`; otherwise `D`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `mark`, read as an integer. Assume `0 <= mark <= 100`.\nFormat:\n<mark>\n\nOutput:\nPrint exactly one line `Grade: <letter>`: `A` if `mark >= 90`; `B` if `80 <= mark < 90`; `C` if `70 <= mark < 80`; otherwise `D`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `mark`, read as an integer. Assume `0 <= mark <= 100`.\nFormat:\n<mark>",
+    "output": "Print exactly one line `Grade: <letter>`: `A` if `mark >= 90`; `B` if `80 <= mark < 90`; `C` if `70 <= mark < 80`; otherwise `D`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-028",
@@ -343,7 +451,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Print exactly `Result: Prime` if `n` is a prime number; otherwise print exactly `Result: Not prime`. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore `1` prints `Result: Not prime`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly `Result: Prime` if `n` is a prime number; otherwise print exactly `Result: Not prime`. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore `1` prints `Result: Not prime`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>",
+    "output": "Print exactly `Result: Prime` if `n` is a prime number; otherwise print exactly `Result: Not prime`. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Therefore `1` prints `Result: Not prime`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-029",
@@ -352,7 +463,10 @@
     "topic": "Conditional statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point angle in degrees. Print exactly `Triangle: Valid` if all angles are greater than 0 and `a + b + c == 180`; otherwise print exactly `Triangle: Invalid`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point angle in degrees.\nFormat:\n<a>\n<b>\n<c>\n\nOutput:\nPrint exactly `Triangle: Valid` if all angles are greater than 0 and `a + b + c == 180`; otherwise print exactly `Triangle: Invalid`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a`, the second line is `b`, and the third line is `c`, each read as a floating-point angle in degrees.\nFormat:\n<a>\n<b>\n<c>",
+    "output": "Print exactly `Triangle: Valid` if all angles are greater than 0 and `a + b + c == 180`; otherwise print exactly `Triangle: Invalid`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-030",
@@ -361,7 +475,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Using a `for` loop, print all integers from 1 to `N` inclusive, one per line, as `Number: <value>`. Print every output line using an f-string."
+    "text": "Task:\nUsing a `for` loop, print all integers from 1 to `N` inclusive.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>\n\nOutput:\nPrint one line per integer as `Number: <value>`.\nPrint every output line using an f-string.",
+    "task": "Using a `for` loop, print all integers from 1 to `N` inclusive.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>",
+    "output": "Print one line per integer as `Number: <value>`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-031",
@@ -370,7 +487,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer. Using the absolute value of `n`, compute the sum of its decimal digits. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nDigit sum: <sum> Print every output line using an f-string."
+    "text": "Task:\nUsing the absolute value of `n`, compute the sum of its decimal digits. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nDigit sum: <sum>\nPrint every output line using an f-string.",
+    "task": "Using the absolute value of `n`, compute the sum of its decimal digits. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as an integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nDigit sum: <sum>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-032",
@@ -379,7 +499,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Form the integer obtained by reversing its decimal digits. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nReversed: <value> Print every output line using an f-string."
+    "text": "Task:\nForm the integer obtained by reversing its decimal digits. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nReversed: <value>\nPrint every output line using an f-string.",
+    "task": "Form the integer obtained by reversing its decimal digits. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nReversed: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-033",
@@ -388,7 +511,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Print its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6 Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>\n\nOutput:\nPrint its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>",
+    "output": "Print its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-034",
@@ -397,7 +523,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Compute the factorial, where `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFactorial: <value> Print every output line using an f-string."
+    "text": "Task:\nCompute the factorial, where `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nFactorial: <value>\nPrint every output line using an f-string.",
+    "task": "Compute the factorial, where `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nFactorial: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-035",
@@ -406,7 +535,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Print all prime numbers between 1 and `N` inclusive, in increasing order, one per line, as `Prime: <value>`. Do not print `1`. If there is no prime in that range, print exactly `Prime: none`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>\n\nOutput:\nPrint all prime numbers between 1 and `N` inclusive, in increasing order, one per line, as `Prime: <value>`. Do not print `1`. If there is no prime in that range, print exactly `Prime: none`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>",
+    "output": "Print all prime numbers between 1 and `N` inclusive, in increasing order, one per line, as `Prime: <value>`. Do not print `1`. If there is no prime in that range, print exactly `Prime: none`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-036",
@@ -415,7 +547,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are integers. Find the largest among those `N` integers. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <value> Print every output line using an f-string."
+    "text": "Task:\nFind the largest among those `N` integers. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are integers.\nFormat:\n<N>\n<integer 1>\n...\n<integer N>\n\nOutput:\nPrint exactly:\nLargest: <value>\nPrint every output line using an f-string.",
+    "task": "Find the largest among those `N` integers. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are integers.\nFormat:\n<N>\n<integer 1>\n...\n<integer N>",
+    "output": "Print exactly:\nLargest: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-037",
@@ -424,7 +559,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are floating-point numbers. Compute their sum and average. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nSum: <sum>\nAverage: <average> Print every output line using an f-string."
+    "text": "Task:\nCompute their sum and average. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are floating-point numbers.\nFormat:\n<N>\n<number 1>\n...\n<number N>\n\nOutput:\nPrint exactly:\nSum: <sum>\nAverage: <average>\nPrint every output line using an f-string.",
+    "task": "Compute their sum and average. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `N`. The next `N` lines are floating-point numbers.\nFormat:\n<N>\n<number 1>\n...\n<number N>",
+    "output": "Print exactly:\nSum: <sum>\nAverage: <average>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-038",
@@ -433,7 +571,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`. Print the first `N` terms of the Fibonacci sequence, using `F1 = 0`, `F2 = 1`, and each later term equal to the sum of the two preceding terms. Print one line per term as `Term <k>: <value>`, where `k` starts at 1. For `N = 5`, the output is:\nTerm 1: 0\nTerm 2: 1\nTerm 3: 1\nTerm 4: 2\nTerm 5: 3 Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>\n\nOutput:\nPrint the first `N` terms of the Fibonacci sequence, using `F1 = 0`, `F2 = 1`, and each later term equal to the sum of the two preceding terms. Print one line per term as `Term <k>: <value>`, where `k` starts at 1. For `N = 5`, the output is:\nTerm 1: 0\nTerm 2: 1\nTerm 3: 1\nTerm 4: 2\nTerm 5: 3\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `N`.\nFormat:\n<N>",
+    "output": "Print the first `N` terms of the Fibonacci sequence, using `F1 = 0`, `F2 = 1`, and each later term equal to the sum of the two preceding terms. Print one line per term as `Term <k>: <value>`, where `k` starts at 1. For `N = 5`, the output is:\nTerm 1: 0\nTerm 2: 1\nTerm 3: 1\nTerm 4: 2\nTerm 5: 3\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-039",
@@ -442,7 +583,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive 3-digit integer. Print exactly `Result: Armstrong` if the sum of the cubes of its digits equals `n`; otherwise print exactly `Result: Not Armstrong`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive 3-digit integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly `Result: Armstrong` if the sum of the cubes of its digits equals `n`; otherwise print exactly `Result: Not Armstrong`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive 3-digit integer.\nFormat:\n<n>",
+    "output": "Print exactly `Result: Armstrong` if the sum of the cubes of its digits equals `n`; otherwise print exactly `Result: Not Armstrong`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-040",
@@ -451,7 +595,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Print exactly `Result: Palindrome` if the decimal digits read the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`. A single-digit number is a palindrome. `121` is a palindrome. `120` is not. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly `Result: Palindrome` if the decimal digits read the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`. A single-digit number is a palindrome. `121` is a palindrome. `120` is not.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly `Result: Palindrome` if the decimal digits read the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`. A single-digit number is a palindrome. `121` is a palindrome. `120` is not.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-041",
@@ -460,7 +607,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer. Using a `while` loop, print its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`. For `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6 Print every output line using an f-string."
+    "text": "Task:\nUsing a `while` loop, print its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>\n\nOutput:\nPrint the multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`.\nFor `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6\nPrint every output line using an f-string.",
+    "task": "Using a `while` loop, print its multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a positive integer.\nFormat:\n<n>",
+    "output": "Print the multiplication table for multipliers 1 through 10, one line each, as `<n> x <i> = <product>`.\nFor `n = 3`, the first two lines are:\n3 x 1 = 3\n3 x 2 = 6\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-042",
@@ -469,7 +619,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Count how many decimal digits it has. `1205` has `4` digits, and `0` has `1` digit. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nDigits: <count> Print every output line using an f-string."
+    "text": "Task:\nCount how many decimal digits it has. `1205` has `4` digits, and `0` has `1` digit. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nDigits: <count>\nPrint every output line using an f-string.",
+    "task": "Count how many decimal digits it has. `1205` has `4` digits, and `0` has `1` digit. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nDigits: <count>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-043",
@@ -478,7 +631,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Display the integers from 1 to 10, but stop before displaying 8, using a loop and `break`. Print one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 5\nNumber: 6\nNumber: 7 Print every output line using an f-string."
+    "text": "Task:\nDisplay the integers from 1 to 10, but stop before displaying 8, using a loop and `break`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 5\nNumber: 6\nNumber: 7\nPrint every output line using an f-string.",
+    "task": "Display the integers from 1 to 10, but stop before displaying 8, using a loop and `break`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 5\nNumber: 6\nNumber: 7\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-044",
@@ -487,7 +643,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Display every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and `continue`. Print one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 4\nNumber: 5\nNumber: 7\nNumber: 8\nNumber: 10\nNumber: 11\nNumber: 13\nNumber: 14\nNumber: 16\nNumber: 17\nNumber: 19\nNumber: 20 Print every output line using an f-string."
+    "text": "Task:\nDisplay every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and `continue`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 4\nNumber: 5\nNumber: 7\nNumber: 8\nNumber: 10\nNumber: 11\nNumber: 13\nNumber: 14\nNumber: 16\nNumber: 17\nNumber: 19\nNumber: 20\nPrint every output line using an f-string.",
+    "task": "Display every integer from 1 to 20 inclusive that is not a multiple of 3, using a loop and `continue`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 4\nNumber: 5\nNumber: 7\nNumber: 8\nNumber: 10\nNumber: 11\nNumber: 13\nNumber: 14\nNumber: 16\nNumber: 17\nNumber: 19\nNumber: 20\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-045",
@@ -496,7 +655,10 @@
     "topic": "Iterative statements",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Loop from 1 to 10. Skip `5` using `continue`. Stop before `8` using `break`, so do not print `8` or any later number. Include exactly one `pass` statement. Print one line per displayed number as `Number: <value>`. Expected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 6\nNumber: 7 Print every output line using an f-string."
+    "text": "Task:\nLoop from 1 to 10. Skip `5` using `continue`. Stop before `8` using `break`, so do not print `8` or any later number. Include exactly one `pass` statement.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint one line per displayed number as `Number: <value>`.\nExpected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 6\nNumber: 7\nPrint every output line using an f-string.",
+    "task": "Loop from 1 to 10. Skip `5` using `continue`. Stop before `8` using `break`, so do not print `8` or any later number. Include exactly one `pass` statement.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print one line per displayed number as `Number: <value>`.\nExpected output:\nNumber: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 6\nNumber: 7\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-046",
@@ -505,7 +667,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n*\n* *\n* * *\n* * * * Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n*\n* *\n* * *\n* * * *\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n*\n* *\n* * *\n* * * *\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-047",
@@ -514,7 +679,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print an inverted right-angled triangle of stars. The first row contains `n` stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n* * * *\n* * *\n* *\n* Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint an inverted right-angled triangle of stars. The first row contains `n` stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n* * * *\n* * *\n* *\n*\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print an inverted right-angled triangle of stars. The first row contains `n` stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n* * * *\n* * *\n* *\n*\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-048",
@@ -523,7 +691,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print a number pyramid of `n` rows. Row `i` contains the integers `1` to `i`, separated by single spaces, and is preceded by exactly `n - i` leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n   1\n  1 2\n 1 2 3\n1 2 3 4 Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint a number pyramid of `n` rows. Row `i` contains the integers `1` to `i`, separated by single spaces, and is preceded by exactly `n - i` leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n   1\n  1 2\n 1 2 3\n1 2 3 4\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print a number pyramid of `n` rows. Row `i` contains the integers `1` to `i`, separated by single spaces, and is preceded by exactly `n - i` leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n   1\n  1 2\n 1 2 3\n1 2 3 4\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-049",
@@ -532,7 +703,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive odd integer `n`. Print a diamond whose row widths, in stars, are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. The widest row has no leading spaces; other rows are centred with leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n  *\n * *\n* * *\n * *\n  * Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive odd integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint a diamond whose row widths, in stars, are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. The widest row has no leading spaces; other rows are centred with leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n  *\n * *\n* * *\n * *\n  *\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive odd integer `n`.\nFormat:\n<n>",
+    "output": "Print a diamond whose row widths, in stars, are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. The widest row has no leading spaces; other rows are centred with leading spaces. There are no trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n  *\n * *\n* * *\n * *\n  *\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-050",
@@ -541,7 +715,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1 Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces. Print each row as a formatted string. For `n = 5`, the expected output is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-051",
@@ -550,7 +727,10 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Print Floyd's triangle with `n` rows. Consecutive positive integers start from 1. Row `i` has `i` numbers separated by single spaces, with no leading or trailing spaces. Print each row as a formatted string. For `n = 4`, the expected output is:\n1\n2 3\n4 5 6\n7 8 9 10 Print every output line using an f-string."
+    "text": "Task:\nPrint Floyd's triangle with `n` rows. Consecutive positive integers start from 1. Row `i` has `i` numbers separated by single spaces, with no leading or trailing spaces.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint each row as a formatted string. For `n = 4`, the expected output is:\n1\n2 3\n4 5 6\n7 8 9 10\nPrint every output line using an f-string.",
+    "task": "Print Floyd's triangle with `n` rows. Consecutive positive integers start from 1. Row `i` has `i` numbers separated by single spaces, with no leading or trailing spaces.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print each row as a formatted string. For `n = 4`, the expected output is:\n1\n2 3\n4 5 6\n7 8 9 10\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-052",
@@ -559,7 +739,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `first` and the second line is `last`, both read as strings. Assume `last` has at least 3 characters. Print exactly:\nFull name: <first> <last>\nRepeated: <first repeated 3 times with no separator>\nPrefix: <first three characters of last> Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `first` and the second line is `last`, both read as strings. Assume `last` has at least 3 characters.\nFormat:\n<first>\n<last>\n\nOutput:\nPrint exactly:\nFull name: <first> <last>\nRepeated: <first repeated 3 times with no separator>\nPrefix: <first three characters of last>\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `first` and the second line is `last`, both read as strings. Assume `last` has at least 3 characters.\nFormat:\n<first>\n<last>",
+    "output": "Print exactly:\nFull name: <first> <last>\nRepeated: <first repeated 3 times with no separator>\nPrefix: <first three characters of last>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-053",
@@ -568,7 +751,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Display lists using Python's default `print` form inside the formatted line. Print exactly:\nLength: <length of sentence>\nUpper: <uppercase form>\nLower: <lowercase form>\nStripped: <sentence after strip()>\nWords: <list of words from split()> Print every output line using an f-string."
+    "text": "Task:\nDisplay lists using Python's default `print` form inside the formatted line.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>\n\nOutput:\nPrint exactly:\nLength: <length of sentence>\nUpper: <uppercase form>\nLower: <lowercase form>\nStripped: <sentence after strip()>\nWords: <list of words from split()>\nPrint every output line using an f-string.",
+    "task": "Display lists using Python's default `print` form inside the formatted line.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>",
+    "output": "Print exactly:\nLength: <length of sentence>\nUpper: <uppercase form>\nLower: <lowercase form>\nStripped: <sentence after strip()>\nWords: <list of words from split()>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-054",
@@ -577,7 +763,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Remove spaces and treat uppercase and lowercase as the same. Print exactly `Result: Palindrome` if the cleaned text reads the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`. Print every output line using an f-string."
+    "text": "Task:\nRemove spaces and treat uppercase and lowercase as the same.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>\n\nOutput:\nPrint exactly `Result: Palindrome` if the cleaned text reads the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`.\nPrint every output line using an f-string.",
+    "task": "Remove spaces and treat uppercase and lowercase as the same.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>",
+    "output": "Print exactly `Result: Palindrome` if the cleaned text reads the same forwards and backwards; otherwise print exactly `Result: Not a palindrome`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-055",
@@ -586,7 +775,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Print exactly:\nReverse: <reversed text> Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>\n\nOutput:\nPrint exactly:\nReverse: <reversed text>\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>",
+    "output": "Print exactly:\nReverse: <reversed text>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-056",
@@ -595,7 +787,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Count vowels (`a e i o u`, either case), consonants (other alphabetic characters), digit characters, and space characters. Print exactly one line:\nVowels: <v>, Consonants: <c>, Digits: <d>, Spaces: <s> Print every output line using an f-string."
+    "text": "Task:\nCount vowels (`a e i o u`, either case), consonants (other alphabetic characters), digit characters, and space characters.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>\n\nOutput:\nPrint exactly one line:\nVowels: <v>, Consonants: <c>, Digits: <d>, Spaces: <s>\nPrint every output line using an f-string.",
+    "task": "Count vowels (`a e i o u`, either case), consonants (other alphabetic characters), digit characters, and space characters.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>",
+    "output": "Print exactly one line:\nVowels: <v>, Consonants: <c>, Digits: <d>, Spaces: <s>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-058",
@@ -604,7 +799,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string. Count how many times each character appears, ignoring the space character `' '`. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the dictionary using Python's default form inside the formatted line. Print exactly:\nFrequency: <dictionary>\nFor input `hello world`, the output is:\nFrequency: {'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1} Print every output line using an f-string."
+    "text": "Task:\nCount how many times each character appears, ignoring the space character `' '`. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the dictionary using Python's default form inside the formatted line.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>\n\nOutput:\nPrint exactly:\nFrequency: <dictionary>\nFor input `hello world`, the output is:\nFrequency: {'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1}\nPrint every output line using an f-string.",
+    "task": "Count how many times each character appears, ignoring the space character `' '`. Counting is case-sensitive. Store each distinct character as a key and its count as the value, in first-occurrence order. Display the dictionary using Python's default form inside the formatted line.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `text`, read as a string.\nFormat:\n<text>",
+    "output": "Print exactly:\nFrequency: <dictionary>\nFor input `hello world`, the output is:\nFrequency: {'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1}\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-059",
@@ -613,7 +811,10 @@
     "topic": "String manipulation",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `s1` and the second line is `s2`, both read as strings. Ignore letter case and spaces. Print exactly `Result: Anagram` if they contain exactly the same characters with the same frequencies; otherwise print exactly `Result: Not an anagram`. Print every output line using an f-string."
+    "text": "Task:\nIgnore letter case and spaces.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `s1` and the second line is `s2`, both read as strings.\nFormat:\n<s1>\n<s2>\n\nOutput:\nPrint exactly `Result: Anagram` if they contain exactly the same characters with the same frequencies; otherwise print exactly `Result: Not an anagram`.\nPrint every output line using an f-string.",
+    "task": "Ignore letter case and spaces.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `s1` and the second line is `s2`, both read as strings.\nFormat:\n<s1>\n<s2>",
+    "output": "Print exactly `Result: Anagram` if they contain exactly the same characters with the same frequencies; otherwise print exactly `Result: Not an anagram`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-060",
@@ -622,7 +823,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`. Display the list using Python's default form inside the formatted line. Print `Numbers: <numbers>` on the first line, then print each element on its own line as `Element: <value>`. Print every output line using an f-string."
+    "text": "Task:\nDisplay the list using Python's default form inside the formatted line.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`.\nFormat:\n<integer 1>\n<integer 2>\n<integer 3>\n<integer 4>\n<integer 5>\n\nOutput:\nPrint `Numbers: <numbers>` on the first line, then print each element on its own line as `Element: <value>`.\nPrint every output line using an f-string.",
+    "task": "Display the list using Python's default form inside the formatted line.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`.\nFormat:\n<integer 1>\n<integer 2>\n<integer 3>\n<integer 4>\n<integer 5>",
+    "output": "Print `Numbers: <numbers>` on the first line, then print each element on its own line as `Element: <value>`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-061",
@@ -631,7 +835,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Start with `numbers = [10, 20, 30]`. Perform these operations in order and print the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`. Display each list using Python's default form inside the formatted line. Expected output:\nAfter append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10] Print every output line using an f-string."
+    "text": "Task:\nStart with `numbers = [10, 20, 30]`. Perform these operations in order and print the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`. Display each list using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nAfter append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]\nPrint every output line using an f-string.",
+    "task": "Start with `numbers = [10, 20, 30]`. Perform these operations in order and print the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`. Display each list using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nAfter append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-062",
@@ -640,7 +847,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nLargest: <max>\nSmallest: <min> Print every output line using an f-string."
+    "text": "Task:\nDisplay numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`.\nFormat:\n<integer 1>\n<integer 2>\n<integer 3>\n<integer 4>\n<integer 5>\n\nOutput:\nPrint exactly:\nLargest: <max>\nSmallest: <min>\nPrint every output line using an f-string.",
+    "task": "Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. Read five integers, one per line, into a list named `numbers`.\nFormat:\n<integer 1>\n<integer 2>\n<integer 3>\n<integer 4>\n<integer 5>",
+    "output": "Print exactly:\nLargest: <max>\nSmallest: <min>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-063",
@@ -649,7 +859,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `n`. The next `n` lines are integers, stored in a list in input order. Build a new list with duplicates removed, keeping the first occurrence of each value. Display the list using Python's default form inside the formatted line. Print exactly:\nUnique: <new list> Print every output line using an f-string."
+    "text": "Task:\nBuild a new list with duplicates removed, keeping the first occurrence of each value. Display the list using Python's default form inside the formatted line.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `n`. The next `n` lines are integers, stored in a list in input order.\nFormat:\n<n>\n<integer 1>\n...\n<integer n>\n\nOutput:\nPrint exactly:\nUnique: <new list>\nPrint every output line using an f-string.",
+    "task": "Build a new list with duplicates removed, keeping the first occurrence of each value. Display the list using Python's default form inside the formatted line.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is a positive integer `n`. The next `n` lines are integers, stored in a list in input order.\nFormat:\n<n>\n<integer 1>\n...\n<integer n>",
+    "output": "Print exactly:\nUnique: <new list>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-065",
@@ -658,7 +871,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `student = (\"Anu\", 101, 8.5)`, where the fields are name, roll number and CGPA, display the tuple using Python's default form inside the formatted line. Expected output:\nStudent: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5 Print every output line using an f-string."
+    "text": "Task:\nGiven `student = (\"Anu\", 101, 8.5)`, where the fields are name, roll number and CGPA, display the tuple using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nStudent: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5\nPrint every output line using an f-string.",
+    "task": "Given `student = (\"Anu\", 101, 8.5)`, where the fields are name, roll number and CGPA, display the tuple using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nStudent: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-066",
@@ -667,7 +883,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `point1 = (2, 5)` and `point2 = (7, 1)`, display tuples using Python's default form inside the formatted line. Expected output:\nCombined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5 Print every output line using an f-string."
+    "text": "Task:\nGiven `point1 = (2, 5)` and `point2 = (7, 1)`, display tuples using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nCombined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5\nPrint every output line using an f-string.",
+    "task": "Given `point1 = (2, 5)` and `point2 = (7, 1)`, display tuples using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nCombined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-067",
@@ -676,7 +895,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers. Swap them using `a, b = b, a`. Print exactly one line: `After swap:` followed by a space, `a`, a space, and `b`.\nAfter swap: <a> <b> Print every output line using an f-string."
+    "text": "Task:\nSwap them using `a, b = b, a`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly one line: `After swap:` followed by a space, `a`, a space, and `b`.\nAfter swap: <a> <b>\nPrint every output line using an f-string.",
+    "task": "Swap them using `a, b = b, a`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as integers.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly one line: `After swap:` followed by a space, `a`, a space, and `b`.\nAfter swap: <a> <b>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-068",
@@ -685,7 +907,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `scores = (18, 22, 15, 25)`, Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nMaximum: <max>\nMinimum: <min>\nExpected output:\nMaximum: 25\nMinimum: 15 Print every output line using an f-string."
+    "text": "Task:\nGiven `scores = (18, 22, 15, 25)`, Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint exactly:\nMaximum: <max>\nMinimum: <min>\nExpected output:\nMaximum: 25\nMinimum: 15\nPrint every output line using an f-string.",
+    "task": "Given `scores = (18, 22, 15, 25)`, Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print exactly:\nMaximum: <max>\nMinimum: <min>\nExpected output:\nMaximum: 25\nMinimum: 15\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-069",
@@ -694,7 +919,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, print the union, the intersection, and the difference `set_a - set_b`, each on a separate line, as `Union: <set>`, `Intersection: <set>`, and `Difference: <set>`. Display each set using Python's default form inside the formatted line. The elements must be exactly: union `PY101`, `MA102`, `CS103`, `EN104`; intersection `MA102`, `CS103`; difference `PY101`. Set element order in the printed form does not matter. Print every output line using an f-string."
+    "text": "Task:\nGiven `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, compute the union, the intersection, and the difference `set_a - set_b`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint three lines:\nUnion: <set>\nIntersection: <set>\nDifference: <set>\nDisplay each set using Python's default form inside the formatted line. The elements must be exactly: union `PY101`, `MA102`, `CS103`, `EN104`; intersection `MA102`, `CS103`; difference `PY101`. Set element order in the printed form does not matter.\nPrint every output line using an f-string.",
+    "task": "Given `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, compute the union, the intersection, and the difference `set_a - set_b`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print three lines:\nUnion: <set>\nIntersection: <set>\nDifference: <set>\nDisplay each set using Python's default form inside the formatted line. The elements must be exactly: union `PY101`, `MA102`, `CS103`, `EN104`; intersection `MA102`, `CS103`; difference `PY101`. Set element order in the printed form does not matter.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-070",
@@ -703,7 +931,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Start with an empty set named `values`. Add `1`, `2` and `3` using `add`. Remove `2` using `remove`. Discard `9` using `discard`; this must not raise an error. Print whether `3` is in the set on the first line as `Contains 3: <True or False>`, and print the final set on the second line as `Values: <set>`. The first line must be `Contains 3: True`. The second line must contain exactly the elements `1` and `3`. Set element order does not matter. Print every output line using an f-string."
+    "text": "Task:\nStart with an empty set named `values`. Add `1`, `2` and `3` using `add`. Remove `2` using `remove`. Discard `9` using `discard`; this must not raise an error.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint whether `3` is in the set on the first line as `Contains 3: <True or False>`, and print the final set on the second line as `Values: <set>`.\nThe first line must be `Contains 3: True`. The second line must contain exactly the elements `1` and `3`. Set element order does not matter.\nPrint every output line using an f-string.",
+    "task": "Start with an empty set named `values`. Add `1`, `2` and `3` using `add`. Remove `2` using `remove`. Discard `9` using `discard`; this must not raise an error.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print whether `3` is in the set on the first line as `Contains 3: <True or False>`, and print the final set on the second line as `Values: <set>`.\nThe first line must be `Contains 3: True`. The second line must contain exactly the elements `1` and `3`. Set element order does not matter.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-071",
@@ -712,7 +943,10 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `rolls = [11, 12, 11, 13, 12]`, convert the list to a set and print the number of unique roll numbers as:\nUnique rolls: <count>\nExpected output:\nUnique rolls: 3 Print every output line using an f-string."
+    "text": "Task:\nGiven `rolls = [11, 12, 11, 13, 12]`, convert the list to a set and print the number of unique roll numbers as:\nUnique rolls: <count>\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nUnique rolls: 3\nPrint every output line using an f-string.",
+    "task": "Given `rolls = [11, 12, 11, 13, 12]`, convert the list to a set and print the number of unique roll numbers as:\nUnique rolls: <count>",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nUnique rolls: 3\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-072",
@@ -721,7 +955,10 @@
     "topic": "Functions and recursion",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values. Define `rectangle_area_perimeter(length, breadth)` that returns the area and the perimeter, where area is `length * breadth` and perimeter is `2 * (length + breadth)`. Call the function with the input values. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nArea: <area>\nPerimeter: <perimeter> Print every output line using an f-string."
+    "text": "Task:\nDefine `rectangle_area_perimeter(length, breadth)` that returns the area and the perimeter, where area is `length * breadth` and perimeter is `2 * (length + breadth)`. Call the function with the input values. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values.\nFormat:\n<length>\n<breadth>\n\nOutput:\nPrint exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string.",
+    "task": "Define `rectangle_area_perimeter(length, breadth)` that returns the area and the perimeter, where area is `length * breadth` and perimeter is `2 * (length + breadth)`. Call the function with the input values. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `length` and the second line is `breadth`, both read as floating-point values.\nFormat:\n<length>\n<breadth>",
+    "output": "Print exactly:\nArea: <area>\nPerimeter: <perimeter>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-073",
@@ -730,7 +967,10 @@
     "topic": "Functions and recursion",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define `power(base, exp=2)` returning `base ** exp`. Call it three times and print each result on its own line. Expected output:\npower(5): 25\npower(2, 3): 8\npower(base=4, exp=3): 64 Print every output line using an f-string."
+    "text": "Task:\nDefine `power(base, exp=2)` returning `base ** exp`. Call it three times and print each result on its own line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\npower(5): 25\npower(2, 3): 8\npower(base=4, exp=3): 64\nPrint every output line using an f-string.",
+    "task": "Define `power(base, exp=2)` returning `base ** exp`. Call it three times and print each result on its own line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\npower(5): 25\npower(2, 3): 8\npower(base=4, exp=3): 64\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-074",
@@ -739,7 +979,10 @@
     "topic": "Functions and recursion",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define `print_details(**kwargs)` to print each keyword name and value as `<name> = <value>` on a separate line, in the order the keywords are passed, and define `add_all(*args)` to return the sum of its numeric arguments. Call `print_details(name=\"Anu\", age=20)`, then print the result of `add_all(1, 2, 3, 4)` as `Sum: <value>`. Expected output:\nname = Anu\nage = 20\nSum: 10 Print every output line using an f-string."
+    "text": "Task:\nDefine `print_details(**kwargs)` to print each keyword name and value as `<name> = <value>` on a separate line, in the order the keywords are passed, and define `add_all(*args)` to return the sum of its numeric arguments. Call `print_details(name=\"Anu\", age=20)`, then print the result of `add_all(1, 2, 3, 4)` as `Sum: <value>`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nname = Anu\nage = 20\nSum: 10\nPrint every output line using an f-string.",
+    "task": "Define `print_details(**kwargs)` to print each keyword name and value as `<name> = <value>` on a separate line, in the order the keywords are passed, and define `add_all(*args)` to return the sum of its numeric arguments. Call `print_details(name=\"Anu\", age=20)`, then print the result of `add_all(1, 2, 3, 4)` as `Sum: <value>`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nname = Anu\nage = 20\nSum: 10\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-075",
@@ -748,7 +991,10 @@
     "topic": "Functions and recursion",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create a global variable `x = 10`. Define a function that assigns `x = 20` without using `global`. Inside the function, print `Inside:` followed by a space and the local value. After calling the function, print `Outside:` followed by a space and the global value. Expected output:\nInside: 20\nOutside: 10 Print every output line using an f-string."
+    "text": "Task:\nCreate a global variable `x = 10`. Define a function that assigns `x = 20` without using `global`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nInside the function, print `Inside:` followed by a space and the local value. After calling the function, print `Outside:` followed by a space and the global value.\nExpected output:\nInside: 20\nOutside: 10\nPrint every output line using an f-string.",
+    "task": "Create a global variable `x = 10`. Define a function that assigns `x = 20` without using `global`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Inside the function, print `Inside:` followed by a space and the local value. After calling the function, print `Outside:` followed by a space and the global value.\nExpected output:\nInside: 20\nOutside: 10\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-076",
@@ -757,7 +1003,10 @@
     "topic": "Functions and recursion",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer. Define recursive `factorial(n)` that returns `n!`, where `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`. Call `factorial(n)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nFactorial: <value> Print every output line using an f-string."
+    "text": "Task:\nDefine recursive `factorial(n)` that returns `n!`, where `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`. Call `factorial(n)`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>\n\nOutput:\nPrint exactly:\nFactorial: <value>\nPrint every output line using an f-string.",
+    "task": "Define recursive `factorial(n)` that returns `n!`, where `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`. Call `factorial(n)`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `n`, read as a non-negative integer.\nFormat:\n<n>",
+    "output": "Print exactly:\nFactorial: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-077",
@@ -766,7 +1015,10 @@
     "topic": "Functions and recursion",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`. Define a recursive function named `fib(k)` that returns the Fibonacci number, with `fib(0) = 0` and `fib(1) = 1`. Print the first `n` Fibonacci numbers, namely `fib(0)` through `fib(n - 1)`, one per line, as `Term <k>: <value>`. For `n = 5`, the output is:\nTerm 0: 0\nTerm 1: 1\nTerm 2: 1\nTerm 3: 2\nTerm 4: 3 Print every output line using an f-string."
+    "text": "Task:\nDefine a recursive function named `fib(k)` that returns the Fibonacci number, with `fib(0) = 0` and `fib(1) = 1`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>\n\nOutput:\nPrint the first `n` Fibonacci numbers, namely `fib(0)` through `fib(n - 1)`, one per line, as `Term <k>: <value>`. For `n = 5`, the output is:\nTerm 0: 0\nTerm 1: 1\nTerm 2: 1\nTerm 3: 2\nTerm 4: 3\nPrint every output line using an f-string.",
+    "task": "Define a recursive function named `fib(k)` that returns the Fibonacci number, with `fib(0) = 0` and `fib(1) = 1`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is a positive integer `n`.\nFormat:\n<n>",
+    "output": "Print the first `n` Fibonacci numbers, namely `fib(0)` through `fib(n - 1)`, one per line, as `Term <k>: <value>`. For `n = 5`, the output is:\nTerm 0: 0\nTerm 1: 1\nTerm 2: 1\nTerm 3: 2\nTerm 4: 3\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-078",
@@ -775,7 +1027,10 @@
     "topic": "Functions and recursion",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as non-negative integers. Define recursive `gcd(a, b)`, where `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`. Call `gcd(a, b)`. Display numeric results using Python's default `print` form. Do not print any extra text. Print exactly:\nGCD: <value> Print every output line using an f-string."
+    "text": "Task:\nDefine recursive `gcd(a, b)`, where `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`. Call `gcd(a, b)`. Display numeric results using Python's default `print` form. Do not print any extra text.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as non-negative integers.\nFormat:\n<a>\n<b>\n\nOutput:\nPrint exactly:\nGCD: <value>\nPrint every output line using an f-string.",
+    "task": "Define recursive `gcd(a, b)`, where `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`. Call `gcd(a, b)`. Display numeric results using Python's default `print` form. Do not print any extra text.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as non-negative integers.\nFormat:\n<a>\n<b>",
+    "output": "Print exactly:\nGCD: <value>\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-079",
@@ -784,7 +1039,10 @@
     "topic": "Functions and recursion",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Given `numbers = [1, 2, 3, 4, 5, 6]`, use `filter` with a `lambda` to keep the even numbers, then use `map` with a `lambda` to square each kept number. Display the resulting list using Python's default form inside the formatted line. Print exactly:\nSquares: [4, 16, 36] Print every output line using an f-string."
+    "text": "Task:\nGiven `numbers = [1, 2, 3, 4, 5, 6]`, use `filter` with a `lambda` to keep the even numbers, then use `map` with a `lambda` to square each kept number. Display the resulting list using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nPrint exactly:\nSquares: [4, 16, 36]\nPrint every output line using an f-string.",
+    "task": "Given `numbers = [1, 2, 3, 4, 5, 6]`, use `filter` with a `lambda` to keep the even numbers, then use `map` with a `lambda` to square each kept number. Display the resulting list using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Print exactly:\nSquares: [4, 16, 36]\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-080",
@@ -793,7 +1051,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Given `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, the first input line is `item`, read as a string, and the second input line is `quantity`, read as an integer. If the item exists, print `Payable:` followed by a space and price times quantity. Otherwise print exactly `Item not found`. Display numeric results using Python's default `print` form. Do not print any extra text.\nFor item `oil` and quantity `2`, the output is:\nPayable: 280 Print every output line using an f-string."
+    "text": "Task:\nGiven `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, compute the payable amount when the item exists.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text.\nLine 1: `item`, read as a string.\nLine 2: `quantity`, read as an integer.\nFormat:\n<item>\n<quantity>\n\nOutput:\nIf the item exists, print `Payable:` followed by a space and price times quantity. Otherwise print exactly `Item: not found`.\nDisplay numeric results using Python's default `print` form.\nFor item `oil` and quantity `2`, the output is:\nPayable: 280\nPrint every output line using an f-string.",
+    "task": "Given `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, compute the payable amount when the item exists.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text.\nLine 1: `item`, read as a string.\nLine 2: `quantity`, read as an integer.\nFormat:\n<item>\n<quantity>",
+    "output": "If the item exists, print `Payable:` followed by a space and price times quantity. Otherwise print exactly `Item: not found`.\nDisplay numeric results using Python's default `print` form.\nFor item `oil` and quantity `2`, the output is:\nPayable: 280\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-081",
@@ -802,7 +1063,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, update Anu's number to `\"9999900001\"`. Then print keys, values and items as lists, using Python's default form inside each formatted line. Print the number for `\"Bala\"` using `get`. Remove `\"Bala\"` using `pop`, then print the dictionary. Expected output:\nKeys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'} Print every output line using an f-string."
+    "text": "Task:\nGiven `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, update Anu's number to `\"9999900001\"`. Then print keys, values and items as lists, using Python's default form inside each formatted line. Print the number for `\"Bala\"` using `get`. Remove `\"Bala\"` using `pop`, then print the dictionary.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nKeys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}\nPrint every output line using an f-string.",
+    "task": "Given `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, update Anu's number to `\"9999900001\"`. Then print keys, values and items as lists, using Python's default form inside each formatted line. Print the number for `\"Bala\"` using `get`. Remove `\"Bala\"` using `pop`, then print the dictionary.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nKeys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-082",
@@ -811,7 +1075,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string. Count the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase. Print each word and its count as `<word>: <count>`, one per line, in first-occurrence order. For input `To be or not to be`, the output is:\nto: 2\nbe: 2\nor: 1\nnot: 1 Print every output line using an f-string."
+    "text": "Task:\nCount the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>\n\nOutput:\nPrint each word and its count as `<word>: <count>`, one per line, in first-occurrence order. For input `To be or not to be`, the output is:\nto: 2\nbe: 2\nor: 1\nnot: 1\nPrint every output line using an f-string.",
+    "task": "Count the frequency of each word after splitting on whitespace, treating uppercase and lowercase as the same by converting each word to lowercase.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `sentence`, read as a string.\nFormat:\n<sentence>",
+    "output": "Print each word and its count as `<word>: <count>`, one per line, in first-occurrence order. For input `To be or not to be`, the output is:\nto: 2\nbe: 2\nor: 1\nnot: 1\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-083",
@@ -820,7 +1087,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `student = {\"name\": \"Anu\", \"marks\": {\"math\": 88, \"science\": 92}}`, print the student name and the science marks using nested dictionary access. Expected output:\nName: Anu\nScience: 92 Print every output line using an f-string."
+    "text": "Task:\nGiven `student = {\"name\": \"Anu\", \"marks\": {\"math\": 88, \"science\": 92}}`, print the student name and the science marks using nested dictionary access.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu\nScience: 92\nPrint every output line using an f-string.",
+    "task": "Given `student = {\"name\": \"Anu\", \"marks\": {\"math\": 88, \"science\": 92}}`, print the student name and the science marks using nested dictionary access.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu\nScience: 92\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-084",
@@ -829,7 +1099,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "This program takes no input. Given `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, print each student on a separate line as `Name: <name>, Marks: <marks>`, by iterating through the dictionary in insertion order. Expected output:\nName: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95 Print every output line using an f-string."
+    "text": "Task:\nGiven `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, print each student on a separate line as `Name: <name>, Marks: <marks>`, by iterating through the dictionary in insertion order.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95\nPrint every output line using an f-string.",
+    "task": "Given `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, print each student on a separate line as `Name: <name>, Marks: <marks>`, by iterating through the dictionary in insertion order.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-085",
@@ -838,7 +1111,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Given `numbers = [1, 2, 3, 4, 5, 6]`, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display each list using Python's default form inside the formatted line. Expected output:\nSquares: [1, 4, 9, 16, 25, 36]\nEven: [2, 4, 6] Print every output line using an f-string."
+    "text": "Task:\nGiven `numbers = [1, 2, 3, 4, 5, 6]`, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display each list using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nSquares: [1, 4, 9, 16, 25, 36]\nEven: [2, 4, 6]\nPrint every output line using an f-string.",
+    "task": "Given `numbers = [1, 2, 3, 4, 5, 6]`, use list comprehension to build the list of squares of all numbers and the list of only the even numbers. Display each list using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nSquares: [1, 4, 9, 16, 25, 36]\nEven: [2, 4, 6]\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-086",
@@ -847,7 +1123,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Given `words = [\"hi\", \"python\", \"lab\", \"code\"]`, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display the dictionary using Python's default form inside the formatted line. Expected output:\nLengths: {'hi': 2, 'python': 6, 'lab': 3, 'code': 4} Print every output line using an f-string."
+    "text": "Task:\nGiven `words = [\"hi\", \"python\", \"lab\", \"code\"]`, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display the dictionary using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nLengths: {'hi': 2, 'python': 6, 'lab': 3, 'code': 4}\nPrint every output line using an f-string.",
+    "task": "Given `words = [\"hi\", \"python\", \"lab\", \"code\"]`, use dictionary comprehension to build a dictionary mapping each word to its length, in list order. Display the dictionary using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nLengths: {'hi': 2, 'python': 6, 'lab': 3, 'code': 4}\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-087",
@@ -856,7 +1135,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Given `d1 = {\"a\": 1, \"b\": 2}` and `d2 = {\"b\": 3, \"c\": 4}`, merge them into a new dictionary. Start with the keys of `d1` in insertion order, then add keys that appear only in `d2`. If a key appears in both, keep the value from `d2`. Display the dictionary using Python's default form inside the formatted line. Expected output:\nMerged: {'a': 1, 'b': 3, 'c': 4} Print every output line using an f-string."
+    "text": "Task:\nGiven `d1 = {\"a\": 1, \"b\": 2}` and `d2 = {\"b\": 3, \"c\": 4}`, merge them into a new dictionary. Start with the keys of `d1` in insertion order, then add keys that appear only in `d2`. If a key appears in both, keep the value from `d2`. Display the dictionary using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nMerged: {'a': 1, 'b': 3, 'c': 4}\nPrint every output line using an f-string.",
+    "task": "Given `d1 = {\"a\": 1, \"b\": 2}` and `d2 = {\"b\": 3, \"c\": 4}`, merge them into a new dictionary. Start with the keys of `d1` in insertion order, then add keys that appear only in `d2`. If a key appears in both, keep the value from `d2`. Display the dictionary using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nMerged: {'a': 1, 'b': 3, 'c': 4}\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-088",
@@ -865,7 +1147,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Store these student records in a dictionary, using the integer roll number as the key and a nested dictionary with keys `name`, `marks` and `grade`:\n101: Anu, 88, A\n102: Bala, 72, B\n103: Chitra, 95, A\nThe only input line is a roll number, read as an integer. Display dictionaries using Python's default form inside the formatted line. First print `Records: <records dictionary>`. Then, if the roll number exists, print `Student: <that student's nested dictionary>`; otherwise print exactly `Student: Not found`. The records line must be:\nRecords: {101: {'name': 'Anu', 'marks': 88, 'grade': 'A'}, 102: {'name': 'Bala', 'marks': 72, 'grade': 'B'}, 103: {'name': 'Chitra', 'marks': 95, 'grade': 'A'}} Print every output line using an f-string."
+    "text": "Task:\nStore these student records in a dictionary, using the integer roll number as the key and a nested dictionary with keys `name`, `marks` and `grade`:\n101: Anu, 88, A\n102: Bala, 72, B\n103: Chitra, 95, A\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text.\nLine 1: roll number, read as an integer.\nFormat:\n<roll>\n\nOutput:\nDisplay dictionaries using Python's default form inside the formatted line.\nFirst print `Records: <records dictionary>`.\nThen, if the roll number exists, print `Student: <that student's nested dictionary>`; otherwise print exactly `Student: Not found`.\nThe records line must be:\nRecords: {101: {'name': 'Anu', 'marks': 88, 'grade': 'A'}, 102: {'name': 'Bala', 'marks': 72, 'grade': 'B'}, 103: {'name': 'Chitra', 'marks': 95, 'grade': 'A'}}\nPrint every output line using an f-string.",
+    "task": "Store these student records in a dictionary, using the integer roll number as the key and a nested dictionary with keys `name`, `marks` and `grade`:\n101: Anu, 88, A\n102: Bala, 72, B\n103: Chitra, 95, A",
+    "input": "Read each input value on its own line using `input()`, with no prompt text.\nLine 1: roll number, read as an integer.\nFormat:\n<roll>",
+    "output": "Display dictionaries using Python's default form inside the formatted line.\nFirst print `Records: <records dictionary>`.\nThen, if the roll number exists, print `Student: <that student's nested dictionary>`; otherwise print exactly `Student: Not found`.\nThe records line must be:\nRecords: {101: {'name': 'Anu', 'marks': 88, 'grade': 'A'}, 102: {'name': 'Bala', 'marks': 72, 'grade': 'B'}, 103: {'name': 'Chitra', 'marks': 95, 'grade': 'A'}}\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-089",
@@ -874,7 +1159,10 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Given `students = [{\"name\": \"Anu\", \"marks\": 88}, {\"name\": \"Bala\", \"marks\": 72}, {\"name\": \"Chitra\", \"marks\": 95}]`, sort the list in ascending order of `marks`. Display the list using Python's default form inside the formatted line. Expected output:\nSorted: [{'name': 'Bala', 'marks': 72}, {'name': 'Anu', 'marks': 88}, {'name': 'Chitra', 'marks': 95}] Print every output line using an f-string."
+    "text": "Task:\nGiven `students = [{\"name\": \"Anu\", \"marks\": 88}, {\"name\": \"Bala\", \"marks\": 72}, {\"name\": \"Chitra\", \"marks\": 95}]`, sort the list in ascending order of `marks`. Display the list using Python's default form inside the formatted line.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nSorted: [{'name': 'Bala', 'marks': 72}, {'name': 'Anu', 'marks': 88}, {'name': 'Chitra', 'marks': 95}]\nPrint every output line using an f-string.",
+    "task": "Given `students = [{\"name\": \"Anu\", \"marks\": 88}, {\"name\": \"Bala\", \"marks\": 72}, {\"name\": \"Chitra\", \"marks\": 95}]`, sort the list in ascending order of `marks`. Display the list using Python's default form inside the formatted line.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nSorted: [{'name': 'Bala', 'marks': 72}, {'name': 'Anu', 'marks': 88}, {'name': 'Chitra', 'marks': 95}]\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-090",
@@ -883,7 +1171,10 @@
     "topic": "File handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create a text file named `notes.txt` with exactly these three lines, each followed by a newline: `Python`, `File handling`, and `Lab task`. Then open `notes.txt`, read all of its contents, and print each file line as `Line: <text>`. Expected output:\nLine: Python\nLine: File handling\nLine: Lab task Print every output line using an f-string."
+    "text": "Task:\nCreate a text file named `notes.txt` with exactly these three lines, each followed by a newline: `Python`, `File handling`, and `Lab task`. Then open `notes.txt`, read all of its contents, and print each file line as `Line: <text>`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nLine: Python\nLine: File handling\nLine: Lab task\nPrint every output line using an f-string.",
+    "task": "Create a text file named `notes.txt` with exactly these three lines, each followed by a newline: `Python`, `File handling`, and `Lab task`. Then open `notes.txt`, read all of its contents, and print each file line as `Line: <text>`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nLine: Python\nLine: File handling\nLine: Lab task\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-091",
@@ -892,7 +1183,10 @@
     "topic": "File handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create a text file named `students.txt` containing exactly these five names, each followed by a newline: `Anu`, `Bala`, `Chitra`, `Deepak`, and `Esha`. Close the file, then print exactly `Status: Written`. Print every output line using an f-string."
+    "text": "Task:\nCreate a text file named `students.txt` containing exactly these five names, each followed by a newline: `Anu`, `Bala`, `Chitra`, `Deepak`, and `Esha`. Close the file, then\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nprint exactly `Status: Written`.\nPrint every output line using an f-string.",
+    "task": "Create a text file named `students.txt` containing exactly these five names, each followed by a newline: `Anu`, `Bala`, `Chitra`, `Deepak`, and `Esha`. Close the file, then",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "print exactly `Status: Written`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-092",
@@ -901,7 +1195,10 @@
     "topic": "File handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create `notes.txt` with exactly these three lines, each followed by a newline: `Python is easy`, `File handling lab`, and `Count words lines`. Read the file and print each content line as `Line: <text>`, then print the number of lines, the number of words after splitting on whitespace, and the number of characters using `len` of the full contents, including newline characters. Expected output:\nLine: Python is easy\nLine: File handling lab\nLine: Count words lines\nLines: 3\nWords: 9\nCharacters: 51 Print every output line using an f-string."
+    "text": "Task:\nCreate `notes.txt` with exactly these three lines, each followed by a newline: `Python is easy`, `File handling lab`, and `Count words lines`. Read the file and print each content line as `Line: <text>`, then print the number of lines, the number of words after splitting on whitespace, and the number of characters using `len` of the full contents, including newline characters.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nLine: Python is easy\nLine: File handling lab\nLine: Count words lines\nLines: 3\nWords: 9\nCharacters: 51\nPrint every output line using an f-string.",
+    "task": "Create `notes.txt` with exactly these three lines, each followed by a newline: `Python is easy`, `File handling lab`, and `Count words lines`. Read the file and print each content line as `Line: <text>`, then print the number of lines, the number of words after splitting on whitespace, and the number of characters using `len` of the full contents, including newline characters.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nLine: Python is easy\nLine: File handling lab\nLine: Count words lines\nLines: 3\nWords: 9\nCharacters: 51\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-093",
@@ -910,7 +1207,10 @@
     "topic": "File handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create `sample.txt` with exactly these three lines, each followed by a newline: `Line one`, `Line two`, and `Line three`. Copy the entire contents into `copy.txt`, then print exactly `Status: Copy complete`. Print every output line using an f-string."
+    "text": "Task:\nCreate `sample.txt` with exactly these three lines, each followed by a newline: `Line one`, `Line two`, and `Line three`. Copy the entire contents into `copy.txt`, then\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nprint exactly `Status: Copy complete`.\nPrint every output line using an f-string.",
+    "task": "Create `sample.txt` with exactly these three lines, each followed by a newline: `Line one`, `Line two`, and `Line three`. Copy the entire contents into `copy.txt`, then",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "print exactly `Status: Copy complete`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-094",
@@ -919,7 +1219,10 @@
     "topic": "File handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Create `story.txt` with exactly the text `I learn Python. Python is useful.` and no extra newline at the end. Replace every occurrence of `Python` with `Java`, write the result to `story_updated.txt`, then print the original contents and the updated contents. Expected output:\nOriginal: I learn Python. Python is useful.\nUpdated: I learn Java. Java is useful. Print every output line using an f-string."
+    "text": "Task:\nCreate `story.txt` with exactly the text `I learn Python. Python is useful.` and no extra newline at the end. Replace every occurrence of `Python` with `Java`, write the result to `story_updated.txt`, then print the original contents and the updated contents.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nOriginal: I learn Python. Python is useful.\nUpdated: I learn Java. Java is useful.\nPrint every output line using an f-string.",
+    "task": "Create `story.txt` with exactly the text `I learn Python. Python is useful.` and no extra newline at the end. Replace every occurrence of `Python` with `Java`, write the result to `story_updated.txt`, then print the original contents and the updated contents.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nOriginal: I learn Python. Python is useful.\nUpdated: I learn Java. Java is useful.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-095",
@@ -928,7 +1231,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as strings. Convert both to floating-point numbers and compute `a / b`. Use `try` and `except`. If either input cannot be converted to a number, print exactly `Error: Invalid number`. Otherwise print `Quotient: <a / b>`. Assume that when both inputs convert successfully, `b` is not zero. Display a successful quotient using Python's default `print` form. Print every output line using an f-string."
+    "text": "Task:\nConvert both inputs to floating-point numbers and compute `a / b`. Use `try` and `except`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as strings.\nFormat:\n<a>\n<b>\n\nOutput:\nIf either input cannot be converted to a number, print exactly `Error: Invalid number`. Otherwise print `Quotient: <a / b>`.\nAssume that when both inputs convert successfully, `b` is not zero. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string.",
+    "task": "Convert both inputs to floating-point numbers and compute `a / b`. Use `try` and `except`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line is `a` and the second line is `b`, both read as strings.\nFormat:\n<a>\n<b>",
+    "output": "If either input cannot be converted to a number, print exactly `Error: Invalid number`. Otherwise print `Quotient: <a / b>`.\nAssume that when both inputs convert successfully, `b` is not zero. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-096",
@@ -937,7 +1243,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Given `data = [10, 20, 30]`, the only input line is an index, read as a string. Convert it with `int` and print `Value: <data[index]>` using Python's default `print` form. Use separate `except` blocks: if the input is not a valid integer, print exactly `Error: Index is not an integer`; if the index is out of range, print exactly `Error: Index is out of range`. Print every output line using an f-string."
+    "text": "Task:\nGiven `data = [10, 20, 30]`, convert the index with `int` and read `data[index]`.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text.\nLine 1: index, read as a string.\nFormat:\n<index>\n\nOutput:\nOn success, print `Value: <data[index]>` using Python's default `print` form.\nUse separate `except` blocks: if the input is not a valid integer, print exactly `Error: Index is not an integer`; if the index is out of range, print exactly `Error: Index is out of range`.\nPrint every output line using an f-string.",
+    "task": "Given `data = [10, 20, 30]`, convert the index with `int` and read `data[index]`.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text.\nLine 1: index, read as a string.\nFormat:\n<index>",
+    "output": "On success, print `Value: <data[index]>` using Python's default `print` form.\nUse separate `except` blocks: if the input is not a valid integer, print exactly `Error: Index is not an integer`; if the index is out of range, print exactly `Error: Index is out of range`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-097",
@@ -946,7 +1255,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with `float` and compute the quotient. Use `try`, `except`, `else` and `finally`: print exactly `Error: Error in input or division` on invalid input or division by zero; in `else`, print `Success: <quotient>`; in `finally`, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form. Print every output line using an f-string."
+    "text": "Task:\nConvert both with `float` and compute the quotient. Use `try`, `except`, `else` and `finally`:\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings.\nFormat:\n<first operand>\n<second operand>\n\nOutput:\nprint exactly `Error: Error in input or division` on invalid input or division by zero; in `else`, print `Success: <quotient>`; in `finally`, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string.",
+    "task": "Convert both with `float` and compute the quotient. Use `try`, `except`, `else` and `finally`:",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings.\nFormat:\n<first operand>\n<second operand>",
+    "output": "print exactly `Error: Error in input or division` on invalid input or division by zero; in `else`, print `Success: <quotient>`; in `finally`, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-098",
@@ -955,7 +1267,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings. Convert both with `float` and compute their quotient. On success, print `Quotient: <value>`. Handle `ValueError` by printing exactly `Error: Invalid number`, and handle `ZeroDivisionError` by printing exactly `Error: Cannot divide by zero`. After the attempt, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form. Print every output line using an f-string."
+    "text": "Task:\nConvert both with `float` and compute their quotient. On success,\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings.\nFormat:\n<first operand>\n<second operand>\n\nOutput:\nprint `Quotient: <value>`. Handle `ValueError` by printing exactly `Error: Invalid number`, and handle `ZeroDivisionError` by printing exactly `Error: Cannot divide by zero`. After the attempt, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string.",
+    "task": "Convert both with `float` and compute their quotient. On success,",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The first line and the second line are the two operands, read as strings.\nFormat:\n<first operand>\n<second operand>",
+    "output": "print `Quotient: <value>`. Handle `ValueError` by printing exactly `Error: Invalid number`, and handle `ZeroDivisionError` by printing exactly `Error: Cannot divide by zero`. After the attempt, always print exactly `Status: Program finished.`. Display a successful quotient using Python's default `print` form.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-099",
@@ -964,7 +1279,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer. If `age < 0`, raise `ValueError` with the message `Invalid age`. Catch the exception and print `Error: <exception message>`. If the age is valid, print `Age: <age>`. Print every output line using an f-string."
+    "text": "Task:\nSolve the problem described by the input and output sections.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer.\nFormat:\n<age>\n\nOutput:\nIf `age < 0`, raise `ValueError` with the message `Invalid age`. Catch the exception and print `Error: <exception message>`. If the age is valid, print `Age: <age>`.\nPrint every output line using an f-string.",
+    "task": "Solve the problem described by the input and output sections.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text. The only input line is `age`, read as an integer.\nFormat:\n<age>",
+    "output": "If `age < 0`, raise `ValueError` with the message `Invalid age`. Catch the exception and print `Error: <exception message>`. If the age is valid, print `Age: <age>`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-100",
@@ -973,7 +1291,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Define a custom exception class `InvalidMarkError`. The only input line is a mark, read as an integer. Raise `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive. Catch the exception and print `Error: <exception message>`. If the mark is valid, print `Mark: <mark>`. Print every output line using an f-string."
+    "text": "Task:\nDefine a custom exception class `InvalidMarkError`. Raise `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive. Catch the exception.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text.\nLine 1: mark, read as an integer.\nFormat:\n<mark>\n\nOutput:\nIf the mark is invalid, print `Error: <exception message>`. If the mark is valid, print `Mark: <mark>`.\nPrint every output line using an f-string.",
+    "task": "Define a custom exception class `InvalidMarkError`. Raise `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive. Catch the exception.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text.\nLine 1: mark, read as an integer.\nFormat:\n<mark>",
+    "output": "If the mark is invalid, print `Error: <exception message>`. If the mark is valid, print `Mark: <mark>`.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-101",
@@ -982,7 +1303,10 @@
     "topic": "Exception handling",
     "level": "Difficult",
     "marks": 40,
-    "text": "Read each input value on its own line using `input()`, with no prompt text. Repeatedly read one value per line until a valid integer is entered. A valid integer is a line that `int(...)` accepts, including negative integers. Catch invalid entries and print exactly `Error: Invalid input, try again` for each invalid line. When a valid integer is entered, print `Integer: <value>` and stop. Print every output line using an f-string."
+    "text": "Task:\nKeep reading values until a valid integer is entered. A valid integer is a line that `int(...)` accepts, including negative integers.\n\nInput:\nRead each input value on its own line using `input()`, with no prompt text.\nEach line is one attempted value.\nFormat:\n<value>\n<value>\n...\n\nOutput:\nFor each invalid line, print exactly `Error: Invalid input, try again`. When a valid integer is entered, print `Integer: <value>` and stop.\nPrint every output line using an f-string.",
+    "task": "Keep reading values until a valid integer is entered. A valid integer is a line that `int(...)` accepts, including negative integers.",
+    "input": "Read each input value on its own line using `input()`, with no prompt text.\nEach line is one attempted value.\nFormat:\n<value>\n<value>\n...",
+    "output": "For each invalid line, print exactly `Error: Invalid input, try again`. When a valid integer is entered, print `Integer: <value>` and stop.\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-102",
@@ -991,7 +1315,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Create one `Student` object, assign `name = \"Anu\"` and `marks = 90`, print the attributes, then call `display()`. Expected output:\nName: Anu\nMarks: 90\nName: Anu, Marks: 90 Print every output line using an f-string."
+    "text": "Task:\nDefine a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Create one `Student` object, assign `name = \"Anu\"` and `marks = 90`, print the attributes, then call `display()`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu\nMarks: 90\nName: Anu, Marks: 90\nPrint every output line using an f-string.",
+    "task": "Define a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Create one `Student` object, assign `name = \"Anu\"` and `marks = 90`, print the attributes, then call `display()`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu\nMarks: 90\nName: Anu, Marks: 90\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-103",
@@ -1000,7 +1327,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define a class `Student` whose constructor (`__init__`) initialises `name` and `marks`. Create `Student(\"Anu\", 90)` and print its fields. Expected output:\nName: Anu, Marks: 90 Print every output line using an f-string."
+    "text": "Task:\nDefine a class `Student` whose constructor (`__init__`) initialises `name` and `marks`. Create `Student(\"Anu\", 90)` and print its fields.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu, Marks: 90\nPrint every output line using an f-string.",
+    "task": "Define a class `Student` whose constructor (`__init__`) initialises `name` and `marks`. Create `Student(\"Anu\", 90)` and print its fields.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu, Marks: 90\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-104",
@@ -1009,7 +1339,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Create one `Demo` object and print the three returned strings, in that order. Expected output:\nInstance method: instance\nClass method: class\nStatic method: static Print every output line using an f-string."
+    "text": "Task:\nDefine a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Create one `Demo` object and print the three returned strings, in that order.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nInstance method: instance\nClass method: class\nStatic method: static\nPrint every output line using an f-string.",
+    "task": "Define a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Create one `Demo` object and print the three returned strings, in that order.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nInstance method: instance\nClass method: class\nStatic method: static\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-105",
@@ -1018,7 +1351,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets `name`, `_code` and `__salary`. Provide `get_salary()` to return the private salary. Create `Person(\"Anu\", \"E01\", 50000)` and print the three values. Expected output:\nName: Anu, Code: E01, Salary: 50000 Print every output line using an f-string."
+    "text": "Task:\nDefine a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets `name`, `_code` and `__salary`. Provide `get_salary()` to return the private salary. Create `Person(\"Anu\", \"E01\", 50000)` and print the three values.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu, Code: E01, Salary: 50000\nPrint every output line using an f-string.",
+    "task": "Define a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets `name`, `_code` and `__salary`. Provide `get_salary()` to return the private salary. Create `Person(\"Anu\", \"E01\", 50000)` and print the three values.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu, Code: E01, Salary: 50000\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-106",
@@ -1027,7 +1363,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Define a class `Student` with a private attribute `__marks` starting at `0`. Provide `get_marks()` and `set_marks(value)`. The setter must reject a negative value by printing exactly `Error: Invalid marks` and leaving `__marks` unchanged. Create one object, call `set_marks(85)`, print the value from `get_marks()` as `Marks: <value>`, then call `set_marks(-1)`. Expected output:\nMarks: 85\nError: Invalid marks Print every output line using an f-string."
+    "text": "Task:\nDefine a class `Student` with a private attribute `__marks` starting at `0`. Provide `get_marks()` and `set_marks(value)`. The setter must reject a negative value by printing exactly `Error: Invalid marks` and leaving `__marks` unchanged. Create one object, call `set_marks(85)`, print the value from `get_marks()` as `Marks: <value>`, then call `set_marks(-1)`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nMarks: 85\nError: Invalid marks\nPrint every output line using an f-string.",
+    "task": "Define a class `Student` with a private attribute `__marks` starting at `0`. Provide `get_marks()` and `set_marks(value)`. The setter must reject a negative value by printing exactly `Error: Invalid marks` and leaving `__marks` unchanged. Create one object, call `set_marks(85)`, print the value from `get_marks()` as `Marks: <value>`, then call `set_marks(-1)`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nMarks: 85\nError: Invalid marks\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-107",
@@ -1036,7 +1375,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Create `Student(\"Anu\", 101)` and print both fields. Expected output:\nName: Anu, Roll: 101 Print every output line using an f-string."
+    "text": "Task:\nDemonstrate single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Create `Student(\"Anu\", 101)` and print both fields.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nName: Anu, Roll: 101\nPrint every output line using an f-string.",
+    "task": "Demonstrate single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Create `Student(\"Anu\", 101)` and print both fields.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nName: Anu, Roll: 101\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-108",
@@ -1045,7 +1387,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate multiple and multilevel inheritance. Define class `A` with method `show_a()` that prints exactly `From A: A`, and class `B` with method `show_b()` that prints exactly `From B: B`. Define class `C` that inherits from both `A` and `B`; create a `C` object and call `show_a()`, then `show_b()`. Separately, define class `D` inheriting from `A` and class `E` inheriting from `D`; create an `E` object and call `show_a()`. Expected output:\nFrom A: A\nFrom B: B\nFrom A: A Print every output line using an f-string."
+    "text": "Task:\nDemonstrate multiple and multilevel inheritance. Define class `A` with method `show_a()` that prints exactly `From A: A`, and class `B` with method `show_b()` that prints exactly `From B: B`. Define class `C` that inherits from both `A` and `B`; create a `C` object and call `show_a()`, then `show_b()`. Separately, define class `D` inheriting from `A` and class `E` inheriting from `D`; create an `E` object and call `show_a()`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nFrom A: A\nFrom B: B\nFrom A: A\nPrint every output line using an f-string.",
+    "task": "Demonstrate multiple and multilevel inheritance. Define class `A` with method `show_a()` that prints exactly `From A: A`, and class `B` with method `show_b()` that prints exactly `From B: B`. Define class `C` that inherits from both `A` and `B`; create a `C` object and call `show_a()`, then `show_b()`. Separately, define class `D` inheriting from `A` and class `E` inheriting from `D`; create an `E` object and call `show_a()`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nFrom A: A\nFrom B: B\nFrom A: A\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-109",
@@ -1054,7 +1399,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate method overriding. Define class `Parent` with method `greet()` that prints exactly `Parent: Hello from Parent`. Define subclass `Child` that overrides `greet()` to print exactly `Child: Hello from Child`. Create one `Parent` and one `Child` and call `greet()` on the parent first, then on the child. Expected output:\nParent: Hello from Parent\nChild: Hello from Child Print every output line using an f-string."
+    "text": "Task:\nDemonstrate method overriding. Define class `Parent` with method `greet()` that prints exactly `Parent: Hello from Parent`. Define subclass `Child` that overrides `greet()` to print exactly `Child: Hello from Child`. Create one `Parent` and one `Child` and call `greet()` on the parent first, then on the child.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nParent: Hello from Parent\nChild: Hello from Child\nPrint every output line using an f-string.",
+    "task": "Demonstrate method overriding. Define class `Parent` with method `greet()` that prints exactly `Parent: Hello from Parent`. Define subclass `Child` that overrides `greet()` to print exactly `Child: Hello from Child`. Create one `Parent` and one `Child` and call `greet()` on the parent first, then on the child.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nParent: Hello from Parent\nChild: Hello from Child\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-110",
@@ -1063,7 +1411,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate polymorphism using method overriding. Define class `Shape` with method `area()` returning `0`. Define `Square` with side `4` and `area()` returning side times side. Define `Circle` with radius `3` and `area()` returning `3.14 * radius * radius`. Place one `Square` and one `Circle` in a list, in that order, and print each object's area by iterating over the list, one line per object, as `Area: <value>`. Expected output:\nArea: 16\nArea: 28.26 Print every output line using an f-string."
+    "text": "Task:\nDemonstrate polymorphism using method overriding. Define class `Shape` with method `area()` returning `0`. Define `Square` with side `4` and `area()` returning side times side. Define `Circle` with radius `3` and `area()` returning `3.14 * radius * radius`. Place one `Square` and one `Circle` in a list, in that order, and print each object's area by iterating over the list, one line per object, as `Area: <value>`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nArea: 16\nArea: 28.26\nPrint every output line using an f-string.",
+    "task": "Demonstrate polymorphism using method overriding. Define class `Shape` with method `area()` returning `0`. Define `Square` with side `4` and `area()` returning side times side. Define `Circle` with radius `3` and `area()` returning `3.14 * radius * radius`. Place one `Square` and one `Circle` in a list, in that order, and print each object's area by iterating over the list, one line per object, as `Area: <value>`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nArea: 16\nArea: 28.26\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-111",
@@ -1072,7 +1423,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` whose coordinates are the sums of the matching coordinates. Overload `__str__` so that printing a point shows `(x, y)`, with a comma and one space between the coordinates. Create `Point(1, 2)` and `Point(3, 4)` and print their sum. Expected output:\nSum: (4, 6) Print every output line using an f-string."
+    "text": "Task:\nDemonstrate operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` whose coordinates are the sums of the matching coordinates. Overload `__str__` so that printing a point shows `(x, y)`, with a comma and one space between the coordinates. Create `Point(1, 2)` and `Point(3, 4)` and print their sum.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nSum: (4, 6)\nPrint every output line using an f-string.",
+    "task": "Demonstrate operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` whose coordinates are the sums of the matching coordinates. Overload `__str__` so that printing a point shows `(x, y)`, with a comma and one space between the coordinates. Create `Point(1, 2)` and `Point(3, 4)` and print their sum.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nSum: (4, 6)\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-112",
@@ -1081,7 +1435,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no input. Demonstrate abstraction using the `abc` module. Define an abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` with side `5` that implements `area()` as side times side. Create `Square(5)` and print its area. Do not instantiate `Shape`. Expected output:\nArea: 25 Print every output line using an f-string."
+    "text": "Task:\nDemonstrate abstraction using the `abc` module. Define an abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` with side `5` that implements `area()` as side times side. Create `Square(5)` and print its area. Do not instantiate `Shape`.\n\nInput:\nThis program takes no input.\nFormat:\nNo standard input.\n\nOutput:\nExpected output:\nArea: 25\nPrint every output line using an f-string.",
+    "task": "Demonstrate abstraction using the `abc` module. Define an abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` with side `5` that implements `area()` as side times side. Create `Square(5)` and print its area. Do not instantiate `Shape`.",
+    "input": "This program takes no input.\nFormat:\nNo standard input.",
+    "output": "Expected output:\nArea: 25\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-113",
@@ -1090,7 +1447,10 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no standard input. Create a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`. The program output must be:\nHello, Madhav! Print every output line using an f-string."
+    "text": "Task:\nCreate a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`.\n\nInput:\nThis program takes no standard input.\nFormat:\nNo standard input.\n\nOutput:\nThe program output must be:\nHello, Madhav!\nPrint every output line using an f-string.",
+    "task": "Create a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`.",
+    "input": "This program takes no standard input.\nFormat:\nNo standard input.",
+    "output": "The program output must be:\nHello, Madhav!\nPrint every output line using an f-string."
   },
   {
     "id": "LAB-114",
@@ -1099,6 +1459,9 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "This program takes no standard input. Create a custom package named `mypackage` with `__init__.py`; module `math_utils.py` containing `add(a, b)` that returns `a + b`; and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, print `add(2, 3)` and `shout(\"hi\")`. Expected output:\nSum: 5\nShout: HI Print every output line using an f-string."
+    "text": "Task:\nCreate a custom package named `mypackage` with `__init__.py`; module `math_utils.py` containing `add(a, b)` that returns `a + b`; and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions,\n\nInput:\nThis program takes no standard input.\nFormat:\nNo standard input.\n\nOutput:\nprint `add(2, 3)` and `shout(\"hi\")`. Expected output:\nSum: 5\nShout: HI\nPrint every output line using an f-string.",
+    "task": "Create a custom package named `mypackage` with `__init__.py`; module `math_utils.py` containing `add(a, b)` that returns `a + b`; and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions,",
+    "input": "This program takes no standard input.\nFormat:\nNo standard input.",
+    "output": "print `add(2, 3)` and `shout(\"hi\")`. Expected output:\nSum: 5\nShout: HI\nPrint every output line using an f-string."
   }
 ]
