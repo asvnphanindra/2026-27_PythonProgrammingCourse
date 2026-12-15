@@ -11,6 +11,7 @@ SRC = HERE / "questions.json"
 OUT = HERE / "external_lab_questions.html"
 
 LEVELS = ("Easy", "Medium", "Difficult")
+VIEWS = ("Easy", "Medium", "Difficult", "Needs input")
 
 MARK_ICON = (
     '<svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true">'
@@ -39,12 +40,21 @@ def section_block(label: str, content: str, css: str) -> str:
   </section>"""
 
 
-def render_question(q: dict) -> str:
+def render_question(q: dict, *, id_prefix: str = "") -> str:
     source = f'Lab {q["lab"]}' if q.get("lab") is not None else "New"
     desc = ""
     if q.get("new") and q.get("description"):
         desc = f'<p class="desc">{html.escape(q["description"])}</p>'
-    if q.get("task") and q.get("input") and q.get("output"):
+    note = ""
+    if q.get("stdin_testable") is False:
+        note = (
+            '<p class="review-note">Needs reframing: no stdin. '
+            "Rewrite so the program reads input and prints output, "
+            "then public/private tests can use different inputs.</p>"
+        )
+        if q.get("review_note"):
+            note = f'<p class="review-note">{html.escape(q["review_note"])}</p>'
+    if q.get("task") and q.get("input") is not None and q.get("output") is not None:
         combined = (
             f"Task:\n{q['task']}\n\nInput:\n{q['input']}\n\nOutput:\n{q['output']}"
         )
@@ -57,17 +67,21 @@ def render_question(q: dict) -> str:
         combined = q["text"]
         body = section_block("Question", q["text"], "task")
     qid = html.escape(q["id"])
-    copy_id = html.escape(f"{q['id']}-all")
+    copy_id = html.escape(f"{id_prefix}{q['id']}-all")
     level = html.escape(q["level"].lower())
+    stdin_ok = "true" if q.get("stdin_testable", True) else "false"
+    badges = f'<span class="badge level {level}">{html.escape(q["level"])}</span>'
+    if q.get("stdin_testable") is False:
+        badges += '<span class="badge needs-input">No stdin</span>'
     return f"""
-<article class="q" data-qid="{qid}" data-level="{level}">
+<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {qid}" aria-pressed="false">{MARK_ICON}</button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">{qid}</span>
-          <span class="badge level {level}">{html.escape(q["level"])}</span>
+          {badges}
         </div>
         <div class="q-submeta">
           <span>{html.escape(source)}</span>
@@ -79,6 +93,7 @@ def render_question(q: dict) -> str:
     <button type="button" class="copy" data-target="{copy_id}">Copy for portal</button>
   </header>
   {desc}
+  {note}
   <div class="q-body">{body}</div>
   <textarea id="{copy_id}" class="copy-source" readonly hidden>{html.escape(combined)}</textarea>
 </article>"""
@@ -100,14 +115,31 @@ def render_level_view(level: str, questions: list[dict], active: bool) -> str:
 </section>"""
 
 
+def render_needs_input_view(questions: list[dict]) -> str:
+    by_unit: dict[str, list[dict]] = defaultdict(list)
+    for q in questions:
+        by_unit[q["unit"]].append(q)
+    blocks = []
+    for unit, items in by_unit.items():
+        blocks.append(f'<h2 class="unit">Unit {html.escape(unit)}</h2>')
+        blocks.extend(render_question(q, id_prefix="needs-") for q in items)
+    return f"""
+<section class="level-view" id="view-needs-input" data-view="needs-input" hidden>
+  <p class="view-summary">Needs input · {len(questions)} questions · fixed demos that cannot use different stdin test cases until reframed</p>
+  {"".join(blocks)}
+</section>"""
+
+
 def main() -> None:
     questions = json.loads(SRC.read_text(encoding="utf-8"))
     counts = Counter(q["level"] for q in questions)
+    needs_input = [q for q in questions if q.get("stdin_testable") is False]
     by_level = {level: [q for q in questions if q["level"] == level] for level in LEVELS}
     views = [
         render_level_view(level, by_level[level], active=(level == "Easy"))
         for level in LEVELS
     ]
+    views.append(render_needs_input_view(needs_input))
     tabs = []
     for level in LEVELS:
         active = " active" if level == "Easy" else ""
@@ -115,6 +147,10 @@ def main() -> None:
             f'<button type="button" class="tab{active}" data-view="{level.lower()}">'
             f"{html.escape(level)} ({counts[level]})</button>"
         )
+    tabs.append(
+        f'<button type="button" class="tab tab-needs" data-view="needs-input">'
+        f"Needs input ({len(needs_input)})</button>"
+    )
     tabs.append(
         '<button type="button" class="tab tab-marked" data-view="marked">'
         f"{MARK_ICON}<span>Marked (<span id=\"marked-count\">0</span>)</span></button>"
@@ -165,6 +201,10 @@ def main() -> None:
       --mark-fg: #e65100;
       --comment-fg: #bf360c;
       --copied: #1b5e20;
+      --needs-bg: #fff3e0;
+      --needs-fg: #e65100;
+      --needs-note-bg: #fff8e1;
+      --needs-note-border: #ffcc80;
     }}
     html[data-theme="dark"] {{
       --bg: #12151a;
@@ -202,6 +242,10 @@ def main() -> None:
       --mark-fg: #ff8a50;
       --comment-fg: #ffab91;
       --copied: #81c784;
+      --needs-bg: #3a2a18;
+      --needs-fg: #ffb74d;
+      --needs-note-bg: #2e2618;
+      --needs-note-border: #8d6e41;
       color-scheme: dark;
     }}
     html {{
@@ -269,7 +313,7 @@ def main() -> None:
     }}
     .tabs {{
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 8px;
       position: sticky;
       top: 0;
@@ -308,6 +352,7 @@ def main() -> None:
     .tab[data-view="easy"].active {{ background: #1b5e20; }}
     .tab[data-view="medium"].active {{ background: #0d47a1; }}
     .tab[data-view="difficult"].active {{ background: #b71c1c; }}
+    .tab[data-view="needs-input"].active {{ background: #ef6c00; }}
     .tab[data-view="marked"].active {{ background: #e65100; }}
     .view-summary {{
       margin: 0 0 14px;
@@ -383,6 +428,29 @@ def main() -> None:
     .badge.level.easy {{ background: var(--easy-bg); color: var(--easy-fg); }}
     .badge.level.medium {{ background: var(--medium-bg); color: var(--medium-fg); }}
     .badge.level.difficult {{ background: var(--difficult-bg); color: var(--difficult-fg); }}
+    .badge.needs-input {{
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--needs-bg);
+      color: var(--needs-fg);
+      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }}
+    .review-note {{
+      margin: 0;
+      padding: 10px 14px;
+      border-top: 1px solid var(--needs-note-border);
+      border-bottom: 1px solid var(--needs-note-border);
+      background: var(--needs-note-bg);
+      color: var(--needs-fg);
+      font: 0.9rem "Segoe UI", Tahoma, sans-serif;
+    }}
+    .q[data-stdin-testable="false"] {{
+      border-color: var(--needs-fg);
+    }}
     .q-submeta {{
       margin-top: 4px;
       color: var(--text-soft);
@@ -561,12 +629,15 @@ def main() -> None:
       background: var(--bg-empty);
       font: 0.95rem "Segoe UI", Tahoma, sans-serif;
     }}
-    @media (max-width: 720px) {{
+    @media (max-width: 900px) {{
       .tabs {{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }}
     }}
     @media (max-width: 640px) {{
+      .tabs {{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }}
       body {{
         padding: 12px 10px 28px;
         font-size: 16px;
