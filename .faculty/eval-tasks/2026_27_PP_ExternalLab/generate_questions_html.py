@@ -1,4 +1,4 @@
-"""Generate a print-friendly HTML listing of the external lab question bank."""
+"""Generate a mobile-friendly HTML listing of the external lab question bank."""
 from __future__ import annotations
 
 import html
@@ -12,6 +12,32 @@ OUT = HERE / "external_lab_questions.html"
 
 LEVELS = ("Easy", "Medium", "Difficult")
 
+MARK_ICON = (
+    '<svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true">'
+    '<path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/>'
+    "</svg>"
+)
+
+
+def format_inline(text: str) -> str:
+    """Escape HTML and turn `code` spans into <code>."""
+    parts: list[str] = []
+    for i, chunk in enumerate(text.split("`")):
+        if i % 2 == 0:
+            parts.append(html.escape(chunk))
+        else:
+            parts.append(f"<code>{html.escape(chunk)}</code>")
+    return "".join(parts)
+
+
+def section_block(label: str, content: str, css: str) -> str:
+    body_class = "prose" if css == "task" else "sample"
+    return f"""
+  <section class="sec {css}">
+    <div class="sec-label">{html.escape(label)}</div>
+    <div class="{body_class}">{format_inline(content)}</div>
+  </section>"""
+
 
 def render_question(q: dict) -> str:
     source = f'Lab {q["lab"]}' if q.get("lab") is not None else "New"
@@ -22,23 +48,39 @@ def render_question(q: dict) -> str:
         combined = (
             f"Task:\n{q['task']}\n\nInput:\n{q['input']}\n\nOutput:\n{q['output']}"
         )
+        body = (
+            section_block("Task", q["task"], "task")
+            + section_block("Input", q["input"], "input")
+            + section_block("Output", q["output"], "output")
+        )
     else:
         combined = q["text"]
+        body = section_block("Question", q["text"], "task")
+    qid = html.escape(q["id"])
     copy_id = html.escape(f"{q['id']}-all")
-    rows = max(8, min(28, combined.count("\n") + 2))
+    level = html.escape(q["level"].lower())
     return f"""
-<article class="q" data-level="{html.escape(q['level'].lower())}">
-  <header>
-    <span class="qid">{html.escape(q["id"])}</span>
-    <span class="meta">{html.escape(source)}</span>
-    <span class="level {html.escape(q["level"].lower())}">{html.escape(q["level"])}</span>
-    <span class="meta">{html.escape(q["topic"])}</span>
-    <button type="button" class="copy" data-target="{copy_id}">Copy</button>
+<article class="q" data-qid="{qid}" data-level="{level}">
+  <header class="q-head">
+    <div class="q-head-main">
+      <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {qid}" aria-pressed="false">{MARK_ICON}</button>
+      <div class="q-titles">
+        <div class="q-title-row">
+          <span class="qid">{qid}</span>
+          <span class="badge level {level}">{html.escape(q["level"])}</span>
+        </div>
+        <div class="q-submeta">
+          <span>{html.escape(source)}</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>{html.escape(q["topic"])}</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="copy" data-target="{copy_id}">Copy for portal</button>
   </header>
   {desc}
-  <div class="field">
-    <textarea id="{copy_id}" class="portal" readonly rows="{rows}">{html.escape(combined)}</textarea>
-  </div>
+  <div class="q-body">{body}</div>
+  <textarea id="{copy_id}" class="copy-source" readonly hidden>{html.escape(combined)}</textarea>
 </article>"""
 
 
@@ -52,7 +94,7 @@ def render_level_view(level: str, questions: list[dict], active: bool) -> str:
         blocks.extend(render_question(q) for q in items)
     hidden = "" if active else " hidden"
     return f"""
-<section class="level-view" id="view-{level.lower()}" data-level="{level.lower()}"{hidden}>
+<section class="level-view" id="view-{level.lower()}" data-view="{level.lower()}"{hidden}>
   <p class="view-summary">{html.escape(level)} · {len(questions)} questions</p>
   {"".join(blocks)}
 </section>"""
@@ -73,6 +115,10 @@ def main() -> None:
             f'<button type="button" class="tab{active}" data-view="{level.lower()}">'
             f"{html.escape(level)} ({counts[level]})</button>"
         )
+    tabs.append(
+        '<button type="button" class="tab tab-marked" data-view="marked">'
+        f"{MARK_ICON}<span>Marked (<span id=\"marked-count\">0</span>)</span></button>"
+    )
 
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -81,254 +127,725 @@ def main() -> None:
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>2026-27 PP External Lab — Question Bank</title>
   <style>
-    @page {{ size: A4 portrait; margin: 16mm 14mm; }}
+    @page {{ size: A4 portrait; margin: 14mm; }}
     *, *::before, *::after {{ box-sizing: border-box; }}
+    :root {{
+      --bg: #eef1f4;
+      --bg-elevated: #ffffff;
+      --bg-head: #f7f9fb;
+      --bg-input: #f3f8ff;
+      --bg-output: #f7faf3;
+      --bg-sample: #ffffff;
+      --bg-mark: #fff4ec;
+      --bg-comment: #fffaf5;
+      --bg-empty: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #4a5560;
+      --text-soft: #5a6570;
+      --text-label: #607080;
+      --text-input-label: #1565c0;
+      --text-output-label: #2e7d32;
+      --border: #d0d5dc;
+      --border-card: #d5dae2;
+      --border-soft: #e4e8ee;
+      --border-sec: #edf0f4;
+      --border-sample: #d7deea;
+      --border-sample-out: #d5e3c8;
+      --border-ui: #b7bec8;
+      --border-marked: #f0a060;
+      --code-bg: #eef2f7;
+      --code-bg-sample: #e8eef8;
+      --shadow: 0 1px 2px rgba(20, 30, 40, 0.04);
+      --easy-bg: #e8f5e9;
+      --easy-fg: #1b5e20;
+      --medium-bg: #e3f2fd;
+      --medium-fg: #0d47a1;
+      --difficult-bg: #ffebee;
+      --difficult-fg: #b71c1c;
+      --mark-fg: #e65100;
+      --comment-fg: #bf360c;
+      --copied: #1b5e20;
+    }}
+    html[data-theme="dark"] {{
+      --bg: #12151a;
+      --bg-elevated: #1c2128;
+      --bg-head: #232a33;
+      --bg-input: #1a2534;
+      --bg-output: #1a2820;
+      --bg-sample: #151a21;
+      --bg-mark: #3a2418;
+      --bg-comment: #2a1f18;
+      --bg-empty: #1c2128;
+      --text: #e8eaed;
+      --text-muted: #a8b0ba;
+      --text-soft: #9aa3ad;
+      --text-label: #9aa8b8;
+      --text-input-label: #7eb6ff;
+      --text-output-label: #8fd19a;
+      --border: #303843;
+      --border-card: #303843;
+      --border-soft: #2a313a;
+      --border-sec: #2a313a;
+      --border-sample: #3a4656;
+      --border-sample-out: #3a5244;
+      --border-ui: #4a5563;
+      --border-marked: #e65100;
+      --code-bg: #2a3340;
+      --code-bg-sample: #243041;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --easy-bg: #1b3a22;
+      --easy-fg: #9ccc9c;
+      --medium-bg: #1a2f4a;
+      --medium-fg: #8ab4f8;
+      --difficult-bg: #3a1c1c;
+      --difficult-fg: #f2a0a0;
+      --mark-fg: #ff8a50;
+      --comment-fg: #ffab91;
+      --copied: #81c784;
+      color-scheme: dark;
+    }}
     html {{
       -webkit-text-size-adjust: 100%;
       text-size-adjust: 100%;
     }}
     body {{
-      font-family: "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
-      color: #111;
       margin: 0;
-      padding: 16px clamp(12px, 4vw, 40px) 32px;
+      color: var(--text);
+      background: var(--bg);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 17px;
+      line-height: 1.55;
+      padding: 20px clamp(12px, 3vw, 28px) 40px;
       padding-left: max(12px, env(safe-area-inset-left));
       padding-right: max(12px, env(safe-area-inset-right));
-      padding-bottom: max(24px, env(safe-area-inset-bottom));
-      font-size: 16px;
-      line-height: 1.5;
-      max-width: 920px;
+      padding-bottom: max(28px, env(safe-area-inset-bottom));
+      max-width: 880px;
       margin-inline: auto;
       overflow-x: hidden;
     }}
+    .topbar {{
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-end;
+      gap: 8px;
+      margin: 0 0 4px;
+    }}
+    .theme-toggle {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--border-ui);
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      font: 600 0.85rem "Segoe UI", Tahoma, sans-serif;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }}
+    .theme-toggle .theme-icon {{
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }}
+    .theme-toggle .theme-icon-moon {{ display: none; }}
+    html[data-theme="dark"] .theme-toggle .theme-icon-sun {{ display: none; }}
+    html[data-theme="dark"] .theme-toggle .theme-icon-moon {{ display: block; }}
     h1 {{
-      font-size: clamp(1.05rem, 4vw, 1.25rem);
+      margin: 0 0 6px;
       text-align: center;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin: 0 0 8px;
-      line-height: 1.3;
+      font-size: clamp(1.15rem, 4.2vw, 1.45rem);
+      line-height: 1.25;
+      letter-spacing: 0.02em;
     }}
     .sub {{
+      margin: 0 0 16px;
       text-align: center;
-      margin: 0 0 14px;
-      color: #333;
-      font-size: clamp(0.85rem, 3.2vw, 0.95rem);
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.4;
     }}
     .tabs {{
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
-      margin: 0 0 14px;
       position: sticky;
       top: 0;
-      z-index: 5;
-      padding: 8px 0;
-      padding-top: max(8px, env(safe-area-inset-top));
-      background: #fff;
-      border-bottom: 1px solid #ccc;
+      z-index: 8;
+      margin: 0 0 16px;
+      padding: 10px 0;
+      padding-top: max(10px, env(safe-area-inset-top));
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
     }}
     .tab {{
-      font: 0.95rem Consolas, "Courier New", monospace;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
       min-height: 44px;
       padding: 8px 6px;
-      border: 1px solid #888;
-      border-radius: 6px;
-      background: #fff;
+      border: 1px solid var(--border-ui);
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      font: 600 0.85rem "Segoe UI", Tahoma, sans-serif;
       cursor: pointer;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
     }}
+    .tab .mark-icon {{
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }}
     .tab.active {{
-      background: #111;
       color: #fff;
-      border-color: #111;
+      border-color: transparent;
     }}
-    .tab[data-view="easy"].active {{ background: #1b5e20; border-color: #1b5e20; }}
-    .tab[data-view="medium"].active {{ background: #0d47a1; border-color: #0d47a1; }}
-    .tab[data-view="difficult"].active {{ background: #b71c1c; border-color: #b71c1c; }}
+    .tab[data-view="easy"].active {{ background: #1b5e20; }}
+    .tab[data-view="medium"].active {{ background: #0d47a1; }}
+    .tab[data-view="difficult"].active {{ background: #b71c1c; }}
+    .tab[data-view="marked"].active {{ background: #e65100; }}
     .view-summary {{
+      margin: 0 0 14px;
       text-align: center;
-      margin: 0 0 12px;
-      font-size: 0.95rem;
-      color: #333;
+      color: var(--text-muted);
+      font: 0.95rem "Segoe UI", Tahoma, sans-serif;
     }}
-    .level-view[hidden] {{
+    .level-view[hidden],
+    .marked-view[hidden] {{
       display: none;
     }}
     h2.unit {{
-      font-size: 1.05rem;
-      margin: 18px 0 10px;
-      padding-bottom: 4px;
-      border-bottom: 1px solid #999;
+      margin: 22px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+      font: 700 1.05rem "Segoe UI", Tahoma, sans-serif;
+      color: var(--text);
     }}
     .q {{
-      margin: 0 0 14px;
-      padding: 12px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
+      margin: 0 0 18px;
+      padding: 0;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-card);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
       break-inside: avoid;
       page-break-inside: avoid;
     }}
-    .q header {{
+    .q.is-marked {{
+      border-color: var(--border-marked);
+      box-shadow: inset 4px 0 0 var(--mark-fg);
+    }}
+    .q-head {{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px 12px;
+      padding: 14px 14px 12px;
+      background: var(--bg-head);
+      border-bottom: 1px solid var(--border-soft);
+    }}
+    .q-head-main {{
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 220px;
+    }}
+    .q-titles {{
+      min-width: 0;
+    }}
+    .q-title-row {{
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px 10px;
-      margin-bottom: 8px;
-      font-size: 0.85rem;
-      color: #333;
+      gap: 8px;
     }}
     .qid {{
-      font-family: Consolas, "Courier New", monospace;
-      font-weight: 700;
-      color: #111;
+      font: 700 1rem Consolas, "Courier New", monospace;
+      color: var(--text);
     }}
-    .level {{
-      font-weight: 700;
+    .badge.level {{
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
     }}
-    .level.easy {{ color: #1b5e20; }}
-    .level.medium {{ color: #0d47a1; }}
-    .level.difficult {{ color: #b71c1c; }}
-    .meta {{
+    .badge.level.easy {{ background: var(--easy-bg); color: var(--easy-fg); }}
+    .badge.level.medium {{ background: var(--medium-bg); color: var(--medium-fg); }}
+    .badge.level.difficult {{ background: var(--difficult-bg); color: var(--difficult-fg); }}
+    .q-submeta {{
+      margin-top: 4px;
+      color: var(--text-soft);
+      font: 0.86rem "Segoe UI", Tahoma, sans-serif;
       overflow-wrap: anywhere;
     }}
+    .q-submeta .dot {{
+      margin: 0 4px;
+      opacity: 0.6;
+    }}
     .desc {{
-      margin: 0 0 8px;
-      font-size: 0.9rem;
-      font-style: italic;
-      color: #333;
-    }}
-    .field {{
-      margin-top: 6px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      background: #fafafa;
-      overflow: hidden;
-    }}
-    .copy {{
-      margin-left: auto;
-      font: 0.9rem Consolas, "Courier New", monospace;
-      min-height: 40px;
-      min-width: 72px;
-      padding: 6px 12px;
-      border: 1px solid #888;
-      border-radius: 6px;
-      background: #fff;
-      cursor: pointer;
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }}
-    .copy.copied {{
-      border-color: #1b5e20;
-      color: #1b5e20;
-    }}
-    textarea.portal {{
-      display: block;
-      width: 100%;
-      max-width: 100%;
       margin: 0;
-      padding: 12px;
-      border: 0;
-      resize: vertical;
-      background: transparent;
-      font-family: Consolas, "Courier New", monospace;
-      font-size: 0.92rem;
-      line-height: 1.5;
-      color: #111;
+      padding: 10px 14px 0;
+      color: var(--text-muted);
+      font: italic 0.92rem Georgia, "Times New Roman", serif;
+    }}
+    .q-body {{
+      display: grid;
+      gap: 0;
+      padding: 4px 0 6px;
+    }}
+    .sec {{
+      padding: 14px 16px 16px;
+      border-top: 1px solid var(--border-sec);
+    }}
+    .sec:first-child {{
+      border-top: 0;
+    }}
+    .sec.task {{
+      background: var(--bg-elevated);
+    }}
+    .sec.input {{
+      background: var(--bg-input);
+    }}
+    .sec.output {{
+      background: var(--bg-output);
+    }}
+    .sec-label {{
+      margin: 0 0 8px;
+      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-label);
+    }}
+    .sec.input .sec-label {{ color: var(--text-input-label); }}
+    .sec.output .sec-label {{ color: var(--text-output-label); }}
+    .prose {{
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--text);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }}
+    .sample {{
+      margin: 0;
+      padding: 12px 14px;
+      border: 1px solid var(--border-sample);
+      border-radius: 10px;
+      background: var(--bg-sample);
+      font: 0.95rem/1.55 Consolas, "Courier New", monospace;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
       word-break: break-word;
-      min-height: 8rem;
+      color: var(--text);
+    }}
+    .sec.output .sample {{
+      border-color: var(--border-sample-out);
+    }}
+    .prose code,
+    .sample code {{
+      font-family: Consolas, "Courier New", monospace;
+      font-weight: 700;
+      font-size: 0.95em;
+      background: var(--code-bg);
+      border-radius: 4px;
+      padding: 0.05em 0.3em;
+    }}
+    .sample code {{
+      background: var(--code-bg-sample);
+    }}
+    .mark,
+    .copy,
+    .copy-marked {{
+      border-radius: 10px;
+      border: 1px solid var(--border-ui);
+      background: var(--bg-elevated);
+      color: var(--text);
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      font: 600 0.88rem "Segoe UI", Tahoma, sans-serif;
+    }}
+    .mark {{
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      color: var(--text-soft);
+    }}
+    .mark .mark-icon {{
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+    }}
+    .mark[aria-pressed="true"] {{
+      color: var(--mark-fg);
+      border-color: var(--mark-fg);
+      background: var(--bg-mark);
+    }}
+    .mark[aria-pressed="true"] .mark-icon {{
+      fill: currentColor;
+    }}
+    .copy,
+    .copy-marked {{
+      min-height: 42px;
+      padding: 8px 14px;
+      white-space: nowrap;
+    }}
+    .copy.copied,
+    .copy-marked.copied {{
+      border-color: var(--copied);
+      color: var(--copied);
+    }}
+    textarea.copy-source {{
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+    }}
+    .comment-wrap {{
+      margin: 0 14px 14px;
+      border: 1px dashed var(--mark-fg);
+      border-radius: 10px;
+      background: var(--bg-comment);
+      overflow: hidden;
+    }}
+    .comment-wrap label {{
+      display: block;
+      padding: 10px 12px 0;
+      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--comment-fg);
+    }}
+    textarea.comment {{
+      display: block;
+      width: 100%;
+      min-height: 4.5rem;
+      margin: 0;
+      padding: 10px 12px 12px;
+      border: 0;
+      resize: vertical;
+      background: transparent;
+      font: 0.95rem/1.5 Georgia, "Times New Roman", serif;
+      color: var(--text);
+    }}
+    .marked-toolbar {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 0 0 14px;
+    }}
+    .marked-empty {{
+      text-align: center;
+      color: var(--text-soft);
+      padding: 28px 14px;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      background: var(--bg-empty);
+      font: 0.95rem "Segoe UI", Tahoma, sans-serif;
+    }}
+    @media (max-width: 720px) {{
+      .tabs {{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }}
     }}
     @media (max-width: 640px) {{
       body {{
         padding: 12px 10px 28px;
-        font-size: 15px;
+        font-size: 16px;
       }}
-      .tabs {{
-        gap: 6px;
-      }}
-      .tab {{
-        font-size: 0.8rem;
-        padding: 8px 4px;
-      }}
-      .q header {{
-        gap: 6px 8px;
+      .q-head {{
+        padding: 12px;
       }}
       .copy {{
         width: 100%;
-        margin-left: 0;
-        order: 10;
       }}
-      textarea.portal {{
-        font-size: 0.88rem;
-        padding: 10px;
-      }}
-    }}
-    @media (max-width: 420px) {{
-      .tabs {{
-        grid-template-columns: 1fr;
-      }}
-      .tab {{
+      .copy-marked {{
         width: 100%;
+      }}
+      .prose {{
+        font-size: 1.02rem;
+      }}
+      .sec {{
+        padding: 12px;
+      }}
+      .sample {{
+        padding: 10px 12px;
+        font-size: 0.9rem;
       }}
     }}
     @media print {{
       body {{
+        background: #fff;
+        color: #111;
         padding: 0;
-        font-size: 11pt;
         max-width: none;
+        font-size: 11pt;
       }}
-      .tabs {{ display: none; }}
+      .tabs,
+      .mark,
+      .copy,
+      .copy-marked,
+      .theme-toggle,
+      .topbar,
+      .marked-toolbar,
+      .comment-wrap,
+      textarea.copy-source {{
+        display: none !important;
+      }}
       .level-view[hidden] {{ display: block !important; }}
-      .copy {{ display: none; }}
-      .q {{ border-radius: 0; }}
-      textarea.portal {{
-        border: 0;
-        overflow: hidden;
+      .marked-view {{ display: none !important; }}
+      .q {{
+        box-shadow: none;
+        border-radius: 0;
       }}
     }}
   </style>
+  <script>
+    (function () {{
+      const key = "pp-external-lab-theme-v1";
+      try {{
+        const saved = localStorage.getItem(key);
+        const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      }} catch (error) {{
+        document.documentElement.setAttribute("data-theme", "light");
+      }}
+    }})();
+  </script>
 </head>
 <body>
+  <div class="topbar">
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+      <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5V2m0 20v-2.5M4.5 12H2m20 0h-2.5M6.3 6.3 4.5 4.5m13.2 13.2 1.8 1.8m0-15-1.8 1.8M6.3 17.7 4.5 19.5M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A7.5 7.5 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/></svg>
+      <span id="theme-toggle-label">Dark</span>
+    </button>
+  </div>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · {len(questions)} questions · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · solutions not included</p>
-  <nav class="tabs" aria-label="Difficulty views">
+  <p class="sub">2026-27 · {len(questions)} questions · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <nav class="tabs" aria-label="Question views">
     {"".join(tabs)}
   </nav>
   {"".join(views)}
+  <section class="marked-view" id="view-marked" data-view="marked" hidden>
+    <p class="view-summary">Marked questions</p>
+    <div class="marked-toolbar">
+      <button type="button" class="copy-marked" id="copy-marked">Copy numbers and comments</button>
+    </div>
+    <div id="marked-list"></div>
+    <p class="marked-empty" id="marked-empty">No marked questions yet. Tap the bookmark icon on any question.</p>
+  </section>
   <script>
+    const STORAGE_KEY = "pp-external-lab-marks-v1";
+    const THEME_KEY = "pp-external-lab-theme-v1";
     const tabs = document.querySelectorAll(".tab");
-    const views = document.querySelectorAll(".level-view");
-    tabs.forEach((tab) => {{
-      tab.addEventListener("click", () => {{
-        const level = tab.dataset.view;
-        tabs.forEach((item) => item.classList.toggle("active", item === tab));
-        views.forEach((view) => {{
-          view.hidden = view.dataset.level !== level;
-        }});
-      }});
-    }});
-    document.addEventListener("click", async (event) => {{
-      const button = event.target.closest("button.copy");
-      if (!button) return;
-      const target = document.getElementById(button.dataset.target);
-      if (!target) return;
+    const views = document.querySelectorAll(".level-view, .marked-view");
+    const markedCount = document.getElementById("marked-count");
+    const markedList = document.getElementById("marked-list");
+    const markedEmpty = document.getElementById("marked-empty");
+    const copyMarkedBtn = document.getElementById("copy-marked");
+    const themeToggle = document.getElementById("theme-toggle");
+    const themeToggleLabel = document.getElementById("theme-toggle-label");
+
+    function currentTheme() {{
+      return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    }}
+
+    function applyTheme(theme) {{
+      document.documentElement.setAttribute("data-theme", theme);
       try {{
-        await navigator.clipboard.writeText(target.value);
+        localStorage.setItem(THEME_KEY, theme);
+      }} catch (error) {{}}
+      themeToggleLabel.textContent = theme === "dark" ? "Light" : "Dark";
+      themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    }}
+
+    applyTheme(currentTheme());
+    themeToggle.addEventListener("click", () => {{
+      applyTheme(currentTheme() === "dark" ? "light" : "dark");
+    }});
+
+    function loadMarks() {{
+      try {{
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const data = raw ? JSON.parse(raw) : {{}};
+        return data && typeof data === "object" ? data : {{}};
       }} catch (error) {{
-        target.focus();
-        target.select();
-        document.execCommand("copy");
+        return {{}};
       }}
+    }}
+
+    function saveMarks(data) {{
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    }}
+
+    let marks = loadMarks();
+
+    function markedIds() {{
+      return Object.keys(marks).sort((a, b) => a.localeCompare(b, undefined, {{ numeric: true }}));
+    }}
+
+    function flashCopied(button, label) {{
+      const original = button.dataset.label || label || button.textContent;
+      button.dataset.label = original;
       button.textContent = "Copied";
       button.classList.add("copied");
       setTimeout(() => {{
-        button.textContent = "Copy";
+        button.textContent = button.dataset.label;
         button.classList.remove("copied");
       }}, 1200);
+    }}
+
+    async function copyText(text, button, label) {{
+      try {{
+        await navigator.clipboard.writeText(text);
+      }} catch (error) {{
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.focus();
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      }}
+      flashCopied(button, label);
+    }}
+
+    function syncMarkButtons() {{
+      document.querySelectorAll("button.mark").forEach((button) => {{
+        const qid = button.dataset.qid;
+        const on = Boolean(marks[qid]);
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+        button.title = on ? "Unmark question" : "Mark question";
+        const article = button.closest(".q");
+        if (article) article.classList.toggle("is-marked", on);
+      }});
+      markedCount.textContent = String(markedIds().length);
+    }}
+
+    function renderMarkedView() {{
+      const ids = markedIds();
+      markedList.innerHTML = "";
+      markedEmpty.hidden = ids.length > 0;
+      copyMarkedBtn.disabled = ids.length === 0;
+      ids.forEach((qid) => {{
+        const source = document.querySelector(`.level-view article.q[data-qid="${{qid}}"]`);
+        if (!source) return;
+        const card = source.cloneNode(true);
+        card.querySelectorAll("[id]").forEach((el) => {{
+          el.id = `marked-${{el.id}}`;
+        }});
+        card.querySelectorAll("button.copy").forEach((button) => {{
+          button.classList.add("copy-marked-item");
+          button.removeAttribute("data-target");
+          button.dataset.qid = qid;
+          button.textContent = "Copy number & comment";
+          button.dataset.label = "Copy number & comment";
+        }});
+        const commentWrap = document.createElement("div");
+        commentWrap.className = "comment-wrap";
+        commentWrap.innerHTML = `<label for="comment-${{qid}}">Comment</label>`;
+        const comment = document.createElement("textarea");
+        comment.className = "comment";
+        comment.id = `comment-${{qid}}`;
+        comment.rows = 3;
+        comment.placeholder = "Write a note for this marked question";
+        comment.value = marks[qid].comment || "";
+        comment.addEventListener("input", () => {{
+          if (!marks[qid]) return;
+          marks[qid].comment = comment.value;
+          saveMarks(marks);
+        }});
+        commentWrap.appendChild(comment);
+        card.appendChild(commentWrap);
+        markedList.appendChild(card);
+      }});
+      syncMarkButtons();
+    }}
+
+    function showView(name) {{
+      tabs.forEach((tab) => tab.classList.toggle("active", tab.dataset.view === name));
+      views.forEach((view) => {{
+        view.hidden = view.dataset.view !== name;
+      }});
+      if (name === "marked") renderMarkedView();
+    }}
+
+    tabs.forEach((tab) => {{
+      tab.addEventListener("click", () => showView(tab.dataset.view));
     }});
+
+    document.addEventListener("click", async (event) => {{
+      const markBtn = event.target.closest("button.mark");
+      if (markBtn) {{
+        const qid = markBtn.dataset.qid;
+        if (marks[qid]) {{
+          delete marks[qid];
+        }} else {{
+          marks[qid] = {{ comment: "" }};
+        }}
+        saveMarks(marks);
+        syncMarkButtons();
+        const markedTab = document.querySelector('.tab[data-view="marked"]');
+        if (markedTab && markedTab.classList.contains("active")) {{
+          renderMarkedView();
+        }} else {{
+          markedCount.textContent = String(markedIds().length);
+        }}
+        return;
+      }}
+
+      const markedItemCopy = event.target.closest("button.copy-marked-item");
+      if (markedItemCopy) {{
+        const qid = markedItemCopy.dataset.qid;
+        const comment = ((marks[qid] && marks[qid].comment) || "").trim();
+        const text = comment ? `${{qid}}: ${{comment}}` : qid;
+        await copyText(text, markedItemCopy, "Copy number & comment");
+        return;
+      }}
+
+      const copyBtn = event.target.closest("button.copy");
+      if (copyBtn) {{
+        const target = document.getElementById(copyBtn.dataset.target);
+        if (!target) return;
+        await copyText(target.value, copyBtn, "Copy for portal");
+        return;
+      }}
+    }});
+
+    copyMarkedBtn.addEventListener("click", async () => {{
+      const ids = markedIds();
+      if (!ids.length) return;
+      const text = ids.map((qid) => {{
+        const comment = (marks[qid].comment || "").trim();
+        return comment ? `${{qid}}: ${{comment}}` : qid;
+      }}).join("\\n");
+      await copyText(text, copyMarkedBtn, "Copy numbers and comments");
+    }});
+
+    syncMarkButtons();
   </script>
 </body>
 </html>

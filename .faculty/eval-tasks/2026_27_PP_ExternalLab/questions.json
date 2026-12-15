@@ -703,8 +703,8 @@
     "topic": "Pattern generation",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that reads a positive odd integer `n` and prints a diamond of stars. Row widths in stars are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. Centre narrower rows with leading spaces. There are no trailing spaces.\n\nInput:\n5\n\nOutput:\n  *\n * *\n* * *\n * *\n  *",
-    "task": "Write a Python program that reads a positive odd integer `n` and prints a diamond of stars. Row widths in stars are `1, 2, ..., (n + 1) // 2, ..., 2, 1`. Stars on the same row are separated by a single space. Centre narrower rows with leading spaces. There are no trailing spaces.",
+    "text": "Task:\nWrite a Python program that reads a positive odd integer `n` and prints a diamond of stars.\n\nInput:\n5\n\nOutput:\n  *\n * *\n* * *\n * *\n  *",
+    "task": "Write a Python program that reads a positive odd integer `n` and prints a diamond of stars.",
     "input": "5",
     "output": "  *\n * *\n* * *\n * *\n  *"
   },
@@ -967,10 +967,10 @@
     "topic": "Functions and recursion",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines `power(base, exp=2)` to return `base ** exp`, calls `power(5)`, `power(2, 3)` and `power(base=4, exp=3)`, and prints each result on its own line.\n\nInput:\nNo standard input.\n\nOutput:\npower(5): 25\npower(2, 3): 8\npower(base=4, exp=3): 64",
-    "task": "Write a Python program that defines `power(base, exp=2)` to return `base ** exp`, calls `power(5)`, `power(2, 3)` and `power(base=4, exp=3)`, and prints each result on its own line.",
-    "input": "No standard input.",
-    "output": "power(5): 25\npower(2, 3): 8\npower(base=4, exp=3): 64"
+    "text": "Task:\nWrite a Python program that defines `discounted_price(price, discount=10)` to return the price after a percentage discount using `price * (100 - discount) / 100`. Read a floating-point `price`. Print the result with the default 10% discount, then with a second-argument discount of 25, then with the keyword argument `discount=5`.\n\nInput:\n1000\n\nOutput:\nDefault discount: 900.0\nCustom discount: 750.0\nKeyword discount: 950.0",
+    "task": "Write a Python program that defines `discounted_price(price, discount=10)` to return the price after a percentage discount using `price * (100 - discount) / 100`. Read a floating-point `price`. Print the result with the default 10% discount, then with a second-argument discount of 25, then with the keyword argument `discount=5`.",
+    "input": "1000",
+    "output": "Default discount: 900.0\nCustom discount: 750.0\nKeyword discount: 950.0"
   },
   {
     "id": "LAB-074",
