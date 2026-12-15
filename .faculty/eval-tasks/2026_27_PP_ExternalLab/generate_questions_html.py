@@ -13,16 +13,6 @@ OUT = HERE / "external_lab_questions.html"
 LEVELS = ("Easy", "Medium", "Difficult")
 
 
-def field_block(label: str, value: str, css: str) -> str:
-    return f"""
-  <div class="field {css}">
-    <div class="field-bar">
-      <strong>{html.escape(label)}</strong>
-    </div>
-    <textarea class="portal" readonly rows="{max(3, min(18, value.count(chr(10)) + 2))}">{html.escape(value)}</textarea>
-  </div>"""
-
-
 def render_question(q: dict) -> str:
     source = f'Lab {q["lab"]}' if q.get("lab") is not None else "New"
     desc = ""
@@ -32,15 +22,10 @@ def render_question(q: dict) -> str:
         combined = (
             f"Task:\n{q['task']}\n\nInput:\n{q['input']}\n\nOutput:\n{q['output']}"
         )
-        body = (
-            field_block("Task", q["task"], "task")
-            + field_block("Input", q["input"], "input")
-            + field_block("Output", q["output"], "output")
-        )
     else:
         combined = q["text"]
-        body = field_block("Question", q["text"], "task")
     copy_id = html.escape(f"{q['id']}-all")
+    rows = max(8, min(28, combined.count("\n") + 2))
     return f"""
 <article class="q" data-level="{html.escape(q['level'].lower())}">
   <header>
@@ -51,8 +36,9 @@ def render_question(q: dict) -> str:
     <button type="button" class="copy" data-target="{copy_id}">Copy</button>
   </header>
   {desc}
-  <textarea id="{copy_id}" class="combined" readonly hidden>{html.escape(combined)}</textarea>
-  {body}
+  <div class="field">
+    <textarea id="{copy_id}" class="portal" readonly rows="{rows}">{html.escape(combined)}</textarea>
+  </div>
 </article>"""
 
 
@@ -92,49 +78,66 @@ def main() -> None:
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>2026-27 PP External Lab — Question Bank</title>
   <style>
     @page {{ size: A4 portrait; margin: 16mm 14mm; }}
+    *, *::before, *::after {{ box-sizing: border-box; }}
+    html {{
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }}
     body {{
       font-family: "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
       color: #111;
       margin: 0;
-      padding: 12mm 10mm;
-      font-size: 12pt;
-      line-height: 1.45;
+      padding: 16px clamp(12px, 4vw, 40px) 32px;
+      padding-left: max(12px, env(safe-area-inset-left));
+      padding-right: max(12px, env(safe-area-inset-right));
+      padding-bottom: max(24px, env(safe-area-inset-bottom));
+      font-size: 16px;
+      line-height: 1.5;
+      max-width: 920px;
+      margin-inline: auto;
+      overflow-x: hidden;
     }}
     h1 {{
-      font-size: 14pt;
+      font-size: clamp(1.05rem, 4vw, 1.25rem);
       text-align: center;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      margin: 0 0 6pt;
+      margin: 0 0 8px;
+      line-height: 1.3;
     }}
     .sub {{
       text-align: center;
-      margin: 0 0 12pt;
+      margin: 0 0 14px;
       color: #333;
-      font-size: 10.5pt;
+      font-size: clamp(0.85rem, 3.2vw, 0.95rem);
     }}
     .tabs {{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8pt;
-      justify-content: center;
-      margin: 0 0 14pt;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin: 0 0 14px;
       position: sticky;
       top: 0;
       z-index: 5;
-      padding: 8pt 0;
+      padding: 8px 0;
+      padding-top: max(8px, env(safe-area-inset-top));
       background: #fff;
       border-bottom: 1px solid #ccc;
     }}
     .tab {{
-      font: 11pt Consolas, "Courier New", monospace;
-      padding: 5pt 14pt;
+      font: 0.95rem Consolas, "Courier New", monospace;
+      min-height: 44px;
+      padding: 8px 6px;
       border: 1px solid #888;
+      border-radius: 6px;
       background: #fff;
       cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }}
     .tab.active {{
       background: #111;
@@ -146,23 +149,24 @@ def main() -> None:
     .tab[data-view="difficult"].active {{ background: #b71c1c; border-color: #b71c1c; }}
     .view-summary {{
       text-align: center;
-      margin: 0 0 10pt;
-      font-size: 11pt;
+      margin: 0 0 12px;
+      font-size: 0.95rem;
       color: #333;
     }}
     .level-view[hidden] {{
       display: none;
     }}
     h2.unit {{
-      font-size: 12.5pt;
-      margin: 16pt 0 8pt;
-      padding-bottom: 3pt;
+      font-size: 1.05rem;
+      margin: 18px 0 10px;
+      padding-bottom: 4px;
       border-bottom: 1px solid #999;
     }}
     .q {{
-      margin: 0 0 12pt;
-      padding: 8pt 9pt;
+      margin: 0 0 14px;
+      padding: 12px;
       border: 1px solid #ccc;
+      border-radius: 8px;
       break-inside: avoid;
       page-break-inside: avoid;
     }}
@@ -170,9 +174,9 @@ def main() -> None:
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6pt 12pt;
-      margin-bottom: 6pt;
-      font-size: 9.5pt;
+      gap: 8px 10px;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
       color: #333;
     }}
     .qid {{
@@ -186,41 +190,34 @@ def main() -> None:
     .level.easy {{ color: #1b5e20; }}
     .level.medium {{ color: #0d47a1; }}
     .level.difficult {{ color: #b71c1c; }}
+    .meta {{
+      overflow-wrap: anywhere;
+    }}
     .desc {{
-      margin: 0 0 5pt;
-      font-size: 10pt;
+      margin: 0 0 8px;
+      font-size: 0.9rem;
       font-style: italic;
       color: #333;
     }}
     .field {{
-      margin-top: 7pt;
+      margin-top: 6px;
       border: 1px solid #ccc;
-      background: #fff;
-    }}
-    .field.task {{ background: #fafafa; }}
-    .field.input {{ background: #f5f8fc; }}
-    .field.output {{ background: #f8f7f2; }}
-    .field-bar {{
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8pt;
-      padding: 4pt 7pt;
-      border-bottom: 1px solid #ddd;
-      background: rgba(255,255,255,0.65);
-    }}
-    .field-bar strong {{
-      font-size: 10pt;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      border-radius: 6px;
+      background: #fafafa;
+      overflow: hidden;
     }}
     .copy {{
       margin-left: auto;
-      font: 9.5pt Consolas, "Courier New", monospace;
-      padding: 2pt 10pt;
+      font: 0.9rem Consolas, "Courier New", monospace;
+      min-height: 40px;
+      min-width: 72px;
+      padding: 6px 12px;
       border: 1px solid #888;
+      border-radius: 6px;
       background: #fff;
       cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }}
     .copy.copied {{
       border-color: #1b5e20;
@@ -229,25 +226,64 @@ def main() -> None:
     textarea.portal {{
       display: block;
       width: 100%;
-      box-sizing: border-box;
+      max-width: 100%;
       margin: 0;
-      padding: 7pt 8pt;
+      padding: 12px;
       border: 0;
       resize: vertical;
       background: transparent;
       font-family: Consolas, "Courier New", monospace;
-      font-size: 10.5pt;
-      line-height: 1.4;
+      font-size: 0.92rem;
+      line-height: 1.5;
       color: #111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      min-height: 8rem;
     }}
-    textarea.combined {{
-      display: none;
+    @media (max-width: 640px) {{
+      body {{
+        padding: 12px 10px 28px;
+        font-size: 15px;
+      }}
+      .tabs {{
+        gap: 6px;
+      }}
+      .tab {{
+        font-size: 0.8rem;
+        padding: 8px 4px;
+      }}
+      .q header {{
+        gap: 6px 8px;
+      }}
+      .copy {{
+        width: 100%;
+        margin-left: 0;
+        order: 10;
+      }}
+      textarea.portal {{
+        font-size: 0.88rem;
+        padding: 10px;
+      }}
+    }}
+    @media (max-width: 420px) {{
+      .tabs {{
+        grid-template-columns: 1fr;
+      }}
+      .tab {{
+        width: 100%;
+      }}
     }}
     @media print {{
-      body {{ padding: 0; font-size: 11pt; }}
+      body {{
+        padding: 0;
+        font-size: 11pt;
+        max-width: none;
+      }}
       .tabs {{ display: none; }}
       .level-view[hidden] {{ display: block !important; }}
       .copy {{ display: none; }}
+      .q {{ border-radius: 0; }}
       textarea.portal {{
         border: 0;
         overflow: hidden;
@@ -282,11 +318,9 @@ def main() -> None:
       try {{
         await navigator.clipboard.writeText(target.value);
       }} catch (error) {{
-        target.hidden = false;
         target.focus();
         target.select();
         document.execCommand("copy");
-        target.hidden = true;
       }}
       button.textContent = "Copied";
       button.classList.add("copied");
