@@ -242,12 +242,13 @@
     "marks": 25,
     "new": true,
     "description": "Area and circumference of a circle using pi = 3.14.",
-    "text": "Task:\nWrite a Python program that reads a floating-point `radius`, uses `pi = 3.14` to compute area and circumference, and prints both.\n\nInput:\n7\n\nOutput:\nArea: 153.86\nCircumference: 43.96",
-    "task": "Write a Python program that reads a floating-point `radius`, uses `pi = 3.14` to compute area and circumference, and prints both.",
+    "text": "Task:\nWrite a Python program that reads a floating-point `radius`, uses `pi = 3.14` to compute the area of a circle (`area = pi * radius * radius`) and the circumference of a circle (`circumference = 2 * pi * radius`), and prints both.\n\nInput:\n7\n\nOutput:\nArea: 153.86\nCircumference: 43.96",
+    "task": "Write a Python program that reads a floating-point `radius`, uses `pi = 3.14` to compute the area of a circle (`area = pi * radius * radius`) and the circumference of a circle (`circumference = 2 * pi * radius`), and prints both.",
     "input": "7",
     "output": "Area: 153.86\nCircumference: 43.96",
     "stdin_testable": true
   },
+
   {
     "id": "EASY-023",
     "unit": "I",
@@ -284,8 +285,8 @@
     "marks": 25,
     "new": true,
     "description": "Area and perimeter of a square.",
-    "text": "Task:\nWrite a Python program that reads a floating-point `side`, computes area as `side * side` and perimeter as `4 * side`, and prints both.\n\nInput:\n4\n\nOutput:\nArea: 16.0\nPerimeter: 16.0",
-    "task": "Write a Python program that reads a floating-point `side`, computes area as `side * side` and perimeter as `4 * side`, and prints both.",
+    "text": "Task:\nWrite a Python program that reads a floating-point `side`, computes the area of a square (`area = side * side`) and the perimeter of a square (`perimeter = 4 * side`), and prints both.\n\nInput:\n4\n\nOutput:\nArea: 16.0\nPerimeter: 16.0",
+    "task": "Write a Python program that reads a floating-point `side`, computes the area of a square (`area = side * side`) and the perimeter of a square (`perimeter = 4 * side`), and prints both.",
     "input": "4",
     "output": "Area: 16.0\nPerimeter: 16.0",
     "stdin_testable": true
@@ -312,8 +313,8 @@
     "marks": 25,
     "new": true,
     "description": "Logical AND, OR and NOT on two Boolean values.",
-    "text": "Task:\nWrite a Python program that reads two Boolean values `p` and `q`, evaluates `p and q`, `p or q` and `not p`, and prints all three results.\n\nInput:\nTrue\nFalse\n\nOutput:\np and q: False\np or q: True\nnot p: False",
-    "task": "Write a Python program that reads two Boolean values `p` and `q`, evaluates `p and q`, `p or q` and `not p`, and prints all three results.",
+    "text": "Task:\nWrite a Python program that reads two Boolean values `p` and `q`, evaluates the logical AND, OR and NOT results using `p and q`, `p or q` and `not p`, and prints all three results.\n\nInput:\nTrue\nFalse\n\nOutput:\np and q: False\np or q: True\nnot p: False",
+    "task": "Write a Python program that reads two Boolean values `p` and `q`, evaluates the logical AND, OR and NOT results using `p and q`, `p or q` and `not p`, and prints all three results.",
     "input": "True\nFalse",
     "output": "p and q: False\np or q: True\nnot p: False",
     "stdin_testable": true
@@ -354,8 +355,8 @@
     "marks": 25,
     "new": true,
     "description": "Volume of a cube from its side length.",
-    "text": "Task:\nWrite a Python program that reads a floating-point `side`, computes volume as `side * side * side`, and prints the volume.\n\nInput:\n3\n\nOutput:\nVolume: 27.0",
-    "task": "Write a Python program that reads a floating-point `side`, computes volume as `side * side * side`, and prints the volume.",
+    "text": "Task:\nWrite a Python program that reads a floating-point `side`, computes the volume of a cube (`volume = side * side * side`), and prints the volume.\n\nInput:\n3\n\nOutput:\nVolume: 27.0",
+    "task": "Write a Python program that reads a floating-point `side`, computes the volume of a cube (`volume = side * side * side`), and prints the volume.",
     "input": "3",
     "output": "Volume: 27.0",
     "stdin_testable": true
