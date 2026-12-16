@@ -566,9 +566,9 @@
     </button>
   </div>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · 101 active · Easy 30 · Medium 45 · Difficult 26 · Skipped 20 · Needs input 7 · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <p class="sub">2026-27 · 103 active · Easy 30 · Medium 47 · Difficult 26 · Skipped 18 · Needs input 0 · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
-    <button type="button" class="tab active" data-view="easy">Easy (30)</button><button type="button" class="tab" data-view="medium">Medium (45)</button><button type="button" class="tab" data-view="difficult">Difficult (26)</button><button type="button" class="tab tab-needs" data-view="needs-input">Needs input (7)</button><button type="button" class="tab tab-skipped" data-view="skipped">Skipped (20)</button><button type="button" class="tab tab-marked" data-view="marked"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span>Marked (<span id="marked-count">0</span>)</span></button>
+    <button type="button" class="tab active" data-view="easy">Easy (30)</button><button type="button" class="tab" data-view="medium">Medium (47)</button><button type="button" class="tab" data-view="difficult">Difficult (26)</button><button type="button" class="tab tab-needs" data-view="needs-input">Needs input (0)</button><button type="button" class="tab tab-skipped" data-view="skipped">Skipped (18)</button><button type="button" class="tab tab-marked" data-view="marked"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span>Marked (<span id="marked-count">0</span>)</span></button>
   </nav>
   
 <section class="level-view" id="view-easy" data-view="easy">
@@ -1952,7 +1952,7 @@ Absolute difference: 7</textarea>
 </article>
 </section>
 <section class="level-view" id="view-medium" data-view="medium" hidden>
-  <p class="view-summary">Medium · 45 questions</p>
+  <p class="view-summary">Medium · 47 questions</p>
   <h2 class="unit">Unit II</h2>
 <article class="q" data-qid="LAB-022" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
@@ -3288,14 +3288,14 @@ Element: 30
 Element: 40
 Element: 50</textarea>
 </article>
-<article class="q" data-qid="LAB-061" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-061" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-061" title="Mark question" aria-label="Mark LAB-061" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-061</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 61</span>
@@ -3307,15 +3307,28 @@ Element: 50</textarea>
     <button type="button" class="copy" data-target="LAB-061-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that starts with <code>numbers = [10, 20, 30]</code>, performs <code>append(40)</code>, <code>insert(1, 15)</code>, <code>remove(20)</code>, <code>sort()</code> and <code>reverse()</code> in that order, and prints the list after each operation.</div>
+    <div class="prose">Write a Python program that reads three integers, stores them in an empty list, then performs these list operations in order and prints the list after each one: <code>append(40)</code>, <code>insert(1, 15)</code>, <code>remove(20)</code>, <code>sort()</code>, <code>reverse()</code>.
+
+Hint: start with an empty list and add the input values to it, for example:
+numbers = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+numbers.append(element1)
+numbers.append(element2)
+numbers.append(element3)
+
+Assume the three input values are such that <code>20</code> is in the list before <code>remove(20)</code>.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">10
+20
+30</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3326,10 +3339,23 @@ After sort: [10, 15, 30, 40]
 After reverse: [40, 30, 15, 10]</div>
   </section></div>
   <textarea id="LAB-061-all" class="copy-source" readonly hidden>Task:
-Write a Python program that starts with `numbers = [10, 20, 30]`, performs `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()` and `reverse()` in that order, and prints the list after each operation.
+Write a Python program that reads three integers, stores them in an empty list, then performs these list operations in order and prints the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`.
+
+Hint: start with an empty list and add the input values to it, for example:
+numbers = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+numbers.append(element1)
+numbers.append(element2)
+numbers.append(element3)
+
+Assume the three input values are such that `20` is in the list before `remove(20)`.
 
 Input:
-No standard input.
+10
+20
+30
 
 Output:
 After append: [10, 20, 30, 40]
@@ -3444,14 +3470,14 @@ Input:
 Output:
 Unique: [1, 2, 3, 4]</textarea>
 </article>
-<article class="q" data-qid="LAB-065" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-065" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-065" title="Mark question" aria-label="Mark LAB-065" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-065</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 65</span>
@@ -3463,15 +3489,23 @@ Unique: [1, 2, 3, 4]</textarea>
     <button type="button" class="copy" data-target="LAB-065-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses the tuple <code>student = (&quot;Anu&quot;, 101, 8.5)</code> for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.</div>
+    <div class="prose">Write a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named <code>student</code>, prints the whole tuple, and then prints each field on its own labeled line.
+
+Hint: build the tuple from the input values, for example:
+name = input()
+roll = int(input())
+cgpa = float(input())
+student = (name, roll, cgpa)</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">Anu
+101
+8.5</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3481,10 +3515,18 @@ Roll: 101
 CGPA: 8.5</div>
   </section></div>
   <textarea id="LAB-065-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses the tuple `student = (&quot;Anu&quot;, 101, 8.5)` for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.
+Write a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named `student`, prints the whole tuple, and then prints each field on its own labeled line.
+
+Hint: build the tuple from the input values, for example:
+name = input()
+roll = int(input())
+cgpa = float(input())
+student = (name, roll, cgpa)
 
 Input:
-No standard input.
+Anu
+101
+8.5
 
 Output:
 Student: (&#x27;Anu&#x27;, 101, 8.5)
@@ -3492,14 +3534,14 @@ Name: Anu
 Roll: 101
 CGPA: 8.5</textarea>
 </article>
-<article class="q" data-qid="LAB-066" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-066" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-066" title="Mark question" aria-label="Mark LAB-066" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-066</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 66</span>
@@ -3511,15 +3553,26 @@ CGPA: 8.5</textarea>
     <button type="button" class="copy" data-target="LAB-066-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>point1 = (2, 5)</code> and <code>point2 = (7, 1)</code>, combines them into one tuple, takes the last two values, unpacks <code>point1</code> into two variables, and prints all three results.</div>
+    <div class="prose">Write a Python program that reads four integers for two points, builds <code>point1 = (x1, y1)</code> and <code>point2 = (x2, y2)</code>, combines them into one tuple, takes the last two values, unpacks <code>point1</code> into two variables, and prints all three results.
+
+Hint: create the tuples from input values, for example:
+x1 = int(input())
+y1 = int(input())
+x2 = int(input())
+y2 = int(input())
+point1 = (x1, y1)
+point2 = (x2, y2)</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">2
+5
+7
+1</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3528,10 +3581,21 @@ Last two: (7, 1)
 Unpacked: 2 5</div>
   </section></div>
   <textarea id="LAB-066-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `point1 = (2, 5)` and `point2 = (7, 1)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.
+Write a Python program that reads four integers for two points, builds `point1 = (x1, y1)` and `point2 = (x2, y2)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.
+
+Hint: create the tuples from input values, for example:
+x1 = int(input())
+y1 = int(input())
+x2 = int(input())
+y2 = int(input())
+point1 = (x1, y1)
+point2 = (x2, y2)
 
 Input:
-No standard input.
+2
+5
+7
+1
 
 Output:
 Combined: (2, 5, 7, 1)
@@ -3582,14 +3646,14 @@ Input:
 Output:
 After swap: 9 5</textarea>
 </article>
-<article class="q" data-qid="LAB-068" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-068" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-068" title="Mark question" aria-label="Mark LAB-068" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-068</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 68</span>
@@ -3601,15 +3665,30 @@ After swap: 9 5</textarea>
     <button type="button" class="copy" data-target="LAB-068-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>scores = (18, 22, 15, 25)</code>, finds the maximum and minimum values, and prints both.</div>
+    <div class="prose">Write a Python program that reads four integer scores into an empty list, converts the list to a tuple named <code>scores</code>, finds the maximum and minimum values, and prints both.
+
+Hint: start with an empty list and add the input values, for example:
+values = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+element4 = int(input())
+values.append(element1)
+values.append(element2)
+values.append(element3)
+values.append(element4)
+scores = tuple(values)</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">18
+22
+15
+25</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3617,23 +3696,38 @@ After swap: 9 5</textarea>
 Minimum: 15</div>
   </section></div>
   <textarea id="LAB-068-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `scores = (18, 22, 15, 25)`, finds the maximum and minimum values, and prints both.
+Write a Python program that reads four integer scores into an empty list, converts the list to a tuple named `scores`, finds the maximum and minimum values, and prints both.
+
+Hint: start with an empty list and add the input values, for example:
+values = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+element4 = int(input())
+values.append(element1)
+values.append(element2)
+values.append(element3)
+values.append(element4)
+scores = tuple(values)
 
 Input:
-No standard input.
+18
+22
+15
+25
 
 Output:
 Maximum: 25
 Minimum: 15</textarea>
 </article>
-<article class="q" data-qid="LAB-069" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-069" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-069" title="Mark question" aria-label="Mark LAB-069" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-069</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 69</span>
@@ -3645,15 +3739,33 @@ Minimum: 15</textarea>
     <button type="button" class="copy" data-target="LAB-069-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}</code> and <code>set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}</code>, computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three sets.</div>
+    <div class="prose">Write a Python program that reads three course codes into empty set <code>set_a</code> and three course codes into empty set <code>set_b</code>, then computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three sets.
+
+Hint: start with empty sets and add elements, for example:
+set_a = set()
+set_b = set()
+a1 = input()
+a2 = input()
+a3 = input()
+set_a.add(a1)
+set_a.add(a2)
+set_a.add(a3)
+Do the same for <code>set_b</code> with three more inputs.
+
+Print each set using Python&#x27;s default form. Set element order does not matter.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">PY101
+MA102
+CS103
+MA102
+CS103
+EN104</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3662,24 +3774,42 @@ Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
 Difference: {&#x27;PY101&#x27;}</div>
   </section></div>
   <textarea id="LAB-069-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}` and `set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}`, computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.
+Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.
+
+Hint: start with empty sets and add elements, for example:
+set_a = set()
+set_b = set()
+a1 = input()
+a2 = input()
+a3 = input()
+set_a.add(a1)
+set_a.add(a2)
+set_a.add(a3)
+Do the same for `set_b` with three more inputs.
+
+Print each set using Python&#x27;s default form. Set element order does not matter.
 
 Input:
-No standard input.
+PY101
+MA102
+CS103
+MA102
+CS103
+EN104
 
 Output:
 Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
 Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
 Difference: {&#x27;PY101&#x27;}</textarea>
 </article>
-<article class="q" data-qid="LAB-070" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-070" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-070" title="Mark question" aria-label="Mark LAB-070" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-070</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 70</span>
@@ -3691,15 +3821,31 @@ Difference: {&#x27;PY101&#x27;}</textarea>
     <button type="button" class="copy" data-target="LAB-070-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that starts with an empty set named <code>values</code>, adds <code>1</code>, <code>2</code> and <code>3</code> using <code>add</code>, removes <code>2</code> using <code>remove</code>, discards <code>9</code> using <code>discard</code> without raising an error, and then prints whether <code>3</code> is in the set and prints the final set.</div>
+    <div class="prose">Write a Python program that starts with an empty set named <code>values</code>, reads three integers and adds them with <code>add</code>, reads one integer and removes it with <code>remove</code>, reads one integer and discards it with <code>discard</code> (this must not raise an error even if the value is missing), then prints whether <code>3</code> is in the set and prints the final set.
+
+Hint: start with an empty set and add input values, for example:
+values = set()
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+values.add(element1)
+values.add(element2)
+values.add(element3)
+Then read <code>to_remove</code> and <code>to_discard</code> for <code>remove</code> and <code>discard</code>.
+
+Print <code>Contains 3: &lt;True or False&gt;</code> and <code>Values: &lt;set&gt;</code>. Set element order does not matter.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">1
+2
+3
+2
+9</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
@@ -3707,23 +3853,39 @@ Difference: {&#x27;PY101&#x27;}</textarea>
 Values: {1, 3}</div>
   </section></div>
   <textarea id="LAB-070-all" class="copy-source" readonly hidden>Task:
-Write a Python program that starts with an empty set named `values`, adds `1`, `2` and `3` using `add`, removes `2` using `remove`, discards `9` using `discard` without raising an error, and then prints whether `3` is in the set and prints the final set.
+Write a Python program that starts with an empty set named `values`, reads three integers and adds them with `add`, reads one integer and removes it with `remove`, reads one integer and discards it with `discard` (this must not raise an error even if the value is missing), then prints whether `3` is in the set and prints the final set.
+
+Hint: start with an empty set and add input values, for example:
+values = set()
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+values.add(element1)
+values.add(element2)
+values.add(element3)
+Then read `to_remove` and `to_discard` for `remove` and `discard`.
+
+Print `Contains 3: &lt;True or False&gt;` and `Values: &lt;set&gt;`. Set element order does not matter.
 
 Input:
-No standard input.
+1
+2
+3
+2
+9
 
 Output:
 Contains 3: True
 Values: {1, 3}</textarea>
 </article>
-<article class="q" data-qid="LAB-071" data-level="medium" data-stdin-testable="false" data-skipped="false">
+<article class="q" data-qid="LAB-071" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="LAB-071" title="Mark question" aria-label="Mark LAB-071" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
       <div class="q-titles">
         <div class="q-title-row">
           <span class="qid">LAB-071</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
+          <span class="badge level medium">Medium</span>
         </div>
         <div class="q-submeta">
           <span>Lab 71</span>
@@ -3735,25 +3897,59 @@ Values: {1, 3}</textarea>
     <button type="button" class="copy" data-target="LAB-071-all">Copy for portal</button>
   </header>
   
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
+  
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>rolls = [11, 12, 11, 13, 12]</code>, converts the list to a set, counts the unique roll numbers, and prints the count.</div>
+    <div class="prose">Write a Python program that reads five roll numbers into an empty list, converts the list to a set, counts the unique roll numbers, and prints the count.
+
+Hint: start with an empty list and add the input values, for example:
+rolls = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+element4 = int(input())
+element5 = int(input())
+rolls.append(element1)
+rolls.append(element2)
+rolls.append(element3)
+rolls.append(element4)
+rolls.append(element5)</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
+    <div class="sample">11
+12
+11
+13
+12</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
     <div class="sample">Unique rolls: 3</div>
   </section></div>
   <textarea id="LAB-071-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `rolls = [11, 12, 11, 13, 12]`, converts the list to a set, counts the unique roll numbers, and prints the count.
+Write a Python program that reads five roll numbers into an empty list, converts the list to a set, counts the unique roll numbers, and prints the count.
+
+Hint: start with an empty list and add the input values, for example:
+rolls = []
+element1 = int(input())
+element2 = int(input())
+element3 = int(input())
+element4 = int(input())
+element5 = int(input())
+rolls.append(element1)
+rolls.append(element2)
+rolls.append(element3)
+rolls.append(element4)
+rolls.append(element5)
 
 Input:
-No standard input.
+11
+12
+11
+13
+12
 
 Output:
 Unique rolls: 3</textarea>
@@ -3984,6 +4180,84 @@ oil
 Output:
 Payable: 280</textarea>
 </article>
+<article class="q" data-qid="LAB-081" data-level="medium" data-stdin-testable="true" data-skipped="false">
+  <header class="q-head">
+    <div class="q-head-main">
+      <button type="button" class="mark" data-qid="LAB-081" title="Mark question" aria-label="Mark LAB-081" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
+      <div class="q-titles">
+        <div class="q-title-row">
+          <span class="qid">LAB-081</span>
+          <span class="badge level medium">Medium</span>
+        </div>
+        <div class="q-submeta">
+          <span>Lab 81</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Dictionaries and comprehensions</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="copy" data-target="LAB-081-all">Copy for portal</button>
+  </header>
+  
+  
+  <div class="q-body">
+  <section class="sec task">
+    <div class="sec-label">Task</div>
+    <div class="prose">Write a Python program that starts with an empty dictionary named <code>phonebook</code>, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using <code>get</code>, remove the second name using <code>pop</code>, and print the final dictionary.
+
+Hint: start with an empty dictionary and add key-value pairs, for example:
+phonebook = {}
+name1 = input()
+number1 = input()
+name2 = input()
+number2 = input()
+phonebook[name1] = number1
+phonebook[name2] = number2
+Then read <code>new_number</code> and update with <code>phonebook[name1] = new_number</code>.</div>
+  </section>
+  <section class="sec input">
+    <div class="sec-label">Input</div>
+    <div class="sample">Anu
+9876500001
+Bala
+9876500002
+9999900001</div>
+  </section>
+  <section class="sec output">
+    <div class="sec-label">Output</div>
+    <div class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
+Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
+Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
+Bala: 9876500002
+Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</div>
+  </section></div>
+  <textarea id="LAB-081-all" class="copy-source" readonly hidden>Task:
+Write a Python program that starts with an empty dictionary named `phonebook`, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using `get`, remove the second name using `pop`, and print the final dictionary.
+
+Hint: start with an empty dictionary and add key-value pairs, for example:
+phonebook = {}
+name1 = input()
+number1 = input()
+name2 = input()
+number2 = input()
+phonebook[name1] = number1
+phonebook[name2] = number2
+Then read `new_number` and update with `phonebook[name1] = new_number`.
+
+Input:
+Anu
+9876500001
+Bala
+9876500002
+9999900001
+
+Output:
+Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
+Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
+Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
+Bala: 9876500002
+Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</textarea>
+</article>
 <article class="q" data-qid="LAB-082" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
     <div class="q-head-main">
@@ -4031,6 +4305,86 @@ to: 2
 be: 2
 or: 1
 not: 1</textarea>
+</article>
+<article class="q" data-qid="LAB-084" data-level="medium" data-stdin-testable="true" data-skipped="false">
+  <header class="q-head">
+    <div class="q-head-main">
+      <button type="button" class="mark" data-qid="LAB-084" title="Mark question" aria-label="Mark LAB-084" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
+      <div class="q-titles">
+        <div class="q-title-row">
+          <span class="qid">LAB-084</span>
+          <span class="badge level medium">Medium</span>
+        </div>
+        <div class="q-submeta">
+          <span>Lab 84</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Dictionaries and comprehensions</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="copy" data-target="LAB-084-all">Copy for portal</button>
+  </header>
+  
+  
+  <div class="q-body">
+  <section class="sec task">
+    <div class="sec-label">Task</div>
+    <div class="prose">Write a Python program that starts with an empty dictionary named <code>marks</code>, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as <code>Name: &lt;name&gt;, Marks: &lt;marks&gt;</code>.
+
+Hint: start with an empty dictionary and add elements, for example:
+marks = {}
+name1 = input()
+mark1 = int(input())
+name2 = input()
+mark2 = int(input())
+name3 = input()
+mark3 = int(input())
+marks[name1] = mark1
+marks[name2] = mark2
+marks[name3] = mark3</div>
+  </section>
+  <section class="sec input">
+    <div class="sec-label">Input</div>
+    <div class="sample">Anu
+88
+Bala
+72
+Chitra
+95</div>
+  </section>
+  <section class="sec output">
+    <div class="sec-label">Output</div>
+    <div class="sample">Name: Anu, Marks: 88
+Name: Bala, Marks: 72
+Name: Chitra, Marks: 95</div>
+  </section></div>
+  <textarea id="LAB-084-all" class="copy-source" readonly hidden>Task:
+Write a Python program that starts with an empty dictionary named `marks`, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as `Name: &lt;name&gt;, Marks: &lt;marks&gt;`.
+
+Hint: start with an empty dictionary and add elements, for example:
+marks = {}
+name1 = input()
+mark1 = int(input())
+name2 = input()
+mark2 = int(input())
+name3 = input()
+mark3 = int(input())
+marks[name1] = mark1
+marks[name2] = mark2
+marks[name3] = mark3
+
+Input:
+Anu
+88
+Bala
+72
+Chitra
+95
+
+Output:
+Name: Anu, Marks: 88
+Name: Bala, Marks: 72
+Name: Chitra, Marks: 95</textarea>
 </article>
 </section>
 <section class="level-view" id="view-difficult" data-view="difficult" hidden>
@@ -5350,331 +5704,11 @@ Area: 25</textarea>
 </article>
 </section>
 <section class="level-view" id="view-needs-input" data-view="needs-input" hidden>
-  <p class="view-summary">Needs input · 7 questions · still in bank but must be reframed for stdin tests</p>
-  <h2 class="unit">Unit III</h2>
-<article class="q" data-qid="LAB-061" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-061" title="Mark question" aria-label="Mark LAB-061" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-061</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 61</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-061-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that starts with <code>numbers = [10, 20, 30]</code>, performs <code>append(40)</code>, <code>insert(1, 15)</code>, <code>remove(20)</code>, <code>sort()</code> and <code>reverse()</code> in that order, and prints the list after each operation.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">After append: [10, 20, 30, 40]
-After insert: [10, 15, 20, 30, 40]
-After remove: [10, 15, 30, 40]
-After sort: [10, 15, 30, 40]
-After reverse: [40, 30, 15, 10]</div>
-  </section></div>
-  <textarea id="needs-LAB-061-all" class="copy-source" readonly hidden>Task:
-Write a Python program that starts with `numbers = [10, 20, 30]`, performs `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()` and `reverse()` in that order, and prints the list after each operation.
-
-Input:
-No standard input.
-
-Output:
-After append: [10, 20, 30, 40]
-After insert: [10, 15, 20, 30, 40]
-After remove: [10, 15, 30, 40]
-After sort: [10, 15, 30, 40]
-After reverse: [40, 30, 15, 10]</textarea>
-</article>
-<article class="q" data-qid="LAB-065" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-065" title="Mark question" aria-label="Mark LAB-065" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-065</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 65</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-065-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses the tuple <code>student = (&quot;Anu&quot;, 101, 8.5)</code> for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Student: (&#x27;Anu&#x27;, 101, 8.5)
-Name: Anu
-Roll: 101
-CGPA: 8.5</div>
-  </section></div>
-  <textarea id="needs-LAB-065-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses the tuple `student = (&quot;Anu&quot;, 101, 8.5)` for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.
-
-Input:
-No standard input.
-
-Output:
-Student: (&#x27;Anu&#x27;, 101, 8.5)
-Name: Anu
-Roll: 101
-CGPA: 8.5</textarea>
-</article>
-<article class="q" data-qid="LAB-066" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-066" title="Mark question" aria-label="Mark LAB-066" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-066</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 66</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-066-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>point1 = (2, 5)</code> and <code>point2 = (7, 1)</code>, combines them into one tuple, takes the last two values, unpacks <code>point1</code> into two variables, and prints all three results.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Combined: (2, 5, 7, 1)
-Last two: (7, 1)
-Unpacked: 2 5</div>
-  </section></div>
-  <textarea id="needs-LAB-066-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `point1 = (2, 5)` and `point2 = (7, 1)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.
-
-Input:
-No standard input.
-
-Output:
-Combined: (2, 5, 7, 1)
-Last two: (7, 1)
-Unpacked: 2 5</textarea>
-</article>
-<article class="q" data-qid="LAB-068" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-068" title="Mark question" aria-label="Mark LAB-068" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-068</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 68</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-068-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>scores = (18, 22, 15, 25)</code>, finds the maximum and minimum values, and prints both.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Maximum: 25
-Minimum: 15</div>
-  </section></div>
-  <textarea id="needs-LAB-068-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `scores = (18, 22, 15, 25)`, finds the maximum and minimum values, and prints both.
-
-Input:
-No standard input.
-
-Output:
-Maximum: 25
-Minimum: 15</textarea>
-</article>
-<article class="q" data-qid="LAB-069" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-069" title="Mark question" aria-label="Mark LAB-069" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-069</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 69</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-069-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}</code> and <code>set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}</code>, computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three sets.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</div>
-  </section></div>
-  <textarea id="needs-LAB-069-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `set_a = {&quot;PY101&quot;, &quot;MA102&quot;, &quot;CS103&quot;}` and `set_b = {&quot;MA102&quot;, &quot;CS103&quot;, &quot;EN104&quot;}`, computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.
-
-Input:
-No standard input.
-
-Output:
-Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</textarea>
-</article>
-<article class="q" data-qid="LAB-070" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-070" title="Mark question" aria-label="Mark LAB-070" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-070</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 70</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-070-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that starts with an empty set named <code>values</code>, adds <code>1</code>, <code>2</code> and <code>3</code> using <code>add</code>, removes <code>2</code> using <code>remove</code>, discards <code>9</code> using <code>discard</code> without raising an error, and then prints whether <code>3</code> is in the set and prints the final set.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Contains 3: True
-Values: {1, 3}</div>
-  </section></div>
-  <textarea id="needs-LAB-070-all" class="copy-source" readonly hidden>Task:
-Write a Python program that starts with an empty set named `values`, adds `1`, `2` and `3` using `add`, removes `2` using `remove`, discards `9` using `discard` without raising an error, and then prints whether `3` is in the set and prints the final set.
-
-Input:
-No standard input.
-
-Output:
-Contains 3: True
-Values: {1, 3}</textarea>
-</article>
-<article class="q" data-qid="LAB-071" data-level="medium" data-stdin-testable="false" data-skipped="false">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-071" title="Mark question" aria-label="Mark LAB-071" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-071</span>
-          <span class="badge level medium">Medium</span><span class="badge needs-input">No stdin</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 71</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Lists, tuples and sets</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="needs-LAB-071-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>rolls = [11, 12, 11, 13, 12]</code>, converts the list to a set, counts the unique roll numbers, and prints the count.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Unique rolls: 3</div>
-  </section></div>
-  <textarea id="needs-LAB-071-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `rolls = [11, 12, 11, 13, 12]`, converts the list to a set, counts the unique roll numbers, and prints the count.
-
-Input:
-No standard input.
-
-Output:
-Unique rolls: 3</textarea>
-</article>
+  <p class="view-summary">Needs input · 0 questions · still in bank but must be reframed for stdin tests</p>
+  <p class="marked-empty">No questions in this list.</p>
 </section>
 <section class="level-view" id="view-skipped" data-view="skipped" hidden>
-  <p class="view-summary">Skipped · 20 questions · excluded from the active Easy/Medium/Difficult bank</p>
+  <p class="view-summary">Skipped · 18 questions · excluded from the active Easy/Medium/Difficult bank</p>
   <h2 class="unit">Unit II</h2>
 <article class="q" data-qid="LAB-043" data-level="medium" data-stdin-testable="false" data-skipped="true">
   <header class="q-head">
@@ -5982,56 +6016,6 @@ No standard input.
 Output:
 Squares: [4, 16, 36]</textarea>
 </article><h2 class="unit">Unit IV</h2>
-<article class="q" data-qid="LAB-081" data-level="medium" data-stdin-testable="false" data-skipped="true">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-081" title="Mark question" aria-label="Mark LAB-081" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-081</span>
-          <span class="badge level medium">Medium</span><span class="badge skipped">Skipped</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 81</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Dictionaries and comprehensions</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="skipped-LAB-081-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Skipped: fixed demo with no stdin; not used for public/private input-based test cases.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>phonebook = {&quot;Anu&quot;: &quot;9876500001&quot;, &quot;Bala&quot;: &quot;9876500002&quot;}</code>, updates Anu&#x27;s number to <code>&quot;9999900001&quot;</code>, prints keys, values and items as lists, prints Bala&#x27;s number using <code>get</code>, removes <code>&quot;Bala&quot;</code> using <code>pop</code>, and then prints the dictionary.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
-Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
-Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
-Bala: 9876500002
-Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</div>
-  </section></div>
-  <textarea id="skipped-LAB-081-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `phonebook = {&quot;Anu&quot;: &quot;9876500001&quot;, &quot;Bala&quot;: &quot;9876500002&quot;}`, updates Anu&#x27;s number to `&quot;9999900001&quot;`, prints keys, values and items as lists, prints Bala&#x27;s number using `get`, removes `&quot;Bala&quot;` using `pop`, and then prints the dictionary.
-
-Input:
-No standard input.
-
-Output:
-Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
-Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
-Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
-Bala: 9876500002
-Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</textarea>
-</article>
 <article class="q" data-qid="LAB-083" data-level="medium" data-stdin-testable="false" data-skipped="true">
   <header class="q-head">
     <div class="q-head-main">
@@ -6075,52 +6059,6 @@ No standard input.
 Output:
 Name: Anu
 Science: 92</textarea>
-</article>
-<article class="q" data-qid="LAB-084" data-level="medium" data-stdin-testable="false" data-skipped="true">
-  <header class="q-head">
-    <div class="q-head-main">
-      <button type="button" class="mark" data-qid="LAB-084" title="Mark question" aria-label="Mark LAB-084" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
-      <div class="q-titles">
-        <div class="q-title-row">
-          <span class="qid">LAB-084</span>
-          <span class="badge level medium">Medium</span><span class="badge skipped">Skipped</span>
-        </div>
-        <div class="q-submeta">
-          <span>Lab 84</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>Dictionaries and comprehensions</span>
-        </div>
-      </div>
-    </div>
-    <button type="button" class="copy" data-target="skipped-LAB-084-all">Copy for portal</button>
-  </header>
-  
-  <p class="review-note">Skipped: fixed demo with no stdin; not used for public/private input-based test cases.</p>
-  <div class="q-body">
-  <section class="sec task">
-    <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that uses <code>marks = {&quot;Anu&quot;: 88, &quot;Bala&quot;: 72, &quot;Chitra&quot;: 95}</code>, iterates through the dictionary in insertion order, and prints each student name with marks.</div>
-  </section>
-  <section class="sec input">
-    <div class="sec-label">Input</div>
-    <div class="sample">No standard input.</div>
-  </section>
-  <section class="sec output">
-    <div class="sec-label">Output</div>
-    <div class="sample">Name: Anu, Marks: 88
-Name: Bala, Marks: 72
-Name: Chitra, Marks: 95</div>
-  </section></div>
-  <textarea id="skipped-LAB-084-all" class="copy-source" readonly hidden>Task:
-Write a Python program that uses `marks = {&quot;Anu&quot;: 88, &quot;Bala&quot;: 72, &quot;Chitra&quot;: 95}`, iterates through the dictionary in insertion order, and prints each student name with marks.
-
-Input:
-No standard input.
-
-Output:
-Name: Anu, Marks: 88
-Name: Bala, Marks: 72
-Name: Chitra, Marks: 95</textarea>
 </article>
 <article class="q" data-qid="LAB-085" data-level="difficult" data-stdin-testable="false" data-skipped="true">
   <header class="q-head">

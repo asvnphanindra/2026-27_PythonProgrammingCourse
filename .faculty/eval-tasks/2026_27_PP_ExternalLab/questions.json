@@ -909,12 +909,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that starts with `numbers = [10, 20, 30]`, performs `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()` and `reverse()` in that order, and prints the list after each operation.\n\nInput:\nNo standard input.\n\nOutput:\nAfter append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]",
-    "task": "Write a Python program that starts with `numbers = [10, 20, 30]`, performs `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()` and `reverse()` in that order, and prints the list after each operation.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads three integers, stores them in an empty list, then performs these list operations in order and prints the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`.\n\nHint: start with an empty list and add the input values to it, for example:\nnumbers = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nnumbers.append(element1)\nnumbers.append(element2)\nnumbers.append(element3)\n\nAssume the three input values are such that `20` is in the list before `remove(20)`.\n\nInput:\n10\n20\n30\n\nOutput:\nAfter append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]",
+    "task": "Write a Python program that reads three integers, stores them in an empty list, then performs these list operations in order and prints the list after each one: `append(40)`, `insert(1, 15)`, `remove(20)`, `sort()`, `reverse()`.\n\nHint: start with an empty list and add the input values to it, for example:\nnumbers = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nnumbers.append(element1)\nnumbers.append(element2)\nnumbers.append(element3)\n\nAssume the three input values are such that `20` is in the list before `remove(20)`.",
+    "input": "10\n20\n30",
     "output": "After append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-062",
@@ -949,12 +948,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses the tuple `student = (\"Anu\", 101, 8.5)` for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.\n\nInput:\nNo standard input.\n\nOutput:\nStudent: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5",
-    "task": "Write a Python program that uses the tuple `student = (\"Anu\", 101, 8.5)` for name, roll number and CGPA, prints the whole tuple, and then prints each field on its own labeled line.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named `student`, prints the whole tuple, and then prints each field on its own labeled line.\n\nHint: build the tuple from the input values, for example:\nname = input()\nroll = int(input())\ncgpa = float(input())\nstudent = (name, roll, cgpa)\n\nInput:\nAnu\n101\n8.5\n\nOutput:\nStudent: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5",
+    "task": "Write a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named `student`, prints the whole tuple, and then prints each field on its own labeled line.\n\nHint: build the tuple from the input values, for example:\nname = input()\nroll = int(input())\ncgpa = float(input())\nstudent = (name, roll, cgpa)",
+    "input": "Anu\n101\n8.5",
     "output": "Student: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-066",
@@ -963,12 +961,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `point1 = (2, 5)` and `point2 = (7, 1)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.\n\nInput:\nNo standard input.\n\nOutput:\nCombined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5",
-    "task": "Write a Python program that uses `point1 = (2, 5)` and `point2 = (7, 1)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads four integers for two points, builds `point1 = (x1, y1)` and `point2 = (x2, y2)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.\n\nHint: create the tuples from input values, for example:\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\npoint1 = (x1, y1)\npoint2 = (x2, y2)\n\nInput:\n2\n5\n7\n1\n\nOutput:\nCombined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5",
+    "task": "Write a Python program that reads four integers for two points, builds `point1 = (x1, y1)` and `point2 = (x2, y2)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.\n\nHint: create the tuples from input values, for example:\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\npoint1 = (x1, y1)\npoint2 = (x2, y2)",
+    "input": "2\n5\n7\n1",
     "output": "Combined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-067",
@@ -990,12 +987,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `scores = (18, 22, 15, 25)`, finds the maximum and minimum values, and prints both.\n\nInput:\nNo standard input.\n\nOutput:\nMaximum: 25\nMinimum: 15",
-    "task": "Write a Python program that uses `scores = (18, 22, 15, 25)`, finds the maximum and minimum values, and prints both.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads four integer scores into an empty list, converts the list to a tuple named `scores`, finds the maximum and minimum values, and prints both.\n\nHint: start with an empty list and add the input values, for example:\nvalues = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nvalues.append(element1)\nvalues.append(element2)\nvalues.append(element3)\nvalues.append(element4)\nscores = tuple(values)\n\nInput:\n18\n22\n15\n25\n\nOutput:\nMaximum: 25\nMinimum: 15",
+    "task": "Write a Python program that reads four integer scores into an empty list, converts the list to a tuple named `scores`, finds the maximum and minimum values, and prints both.\n\nHint: start with an empty list and add the input values, for example:\nvalues = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nvalues.append(element1)\nvalues.append(element2)\nvalues.append(element3)\nvalues.append(element4)\nscores = tuple(values)",
+    "input": "18\n22\n15\n25",
     "output": "Maximum: 25\nMinimum: 15",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-069",
@@ -1004,12 +1000,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.\n\nInput:\nNo standard input.\n\nOutput:\nUnion: {'PY101', 'MA102', 'CS103', 'EN104'}\nIntersection: {'MA102', 'CS103'}\nDifference: {'PY101'}",
-    "task": "Write a Python program that uses `set_a = {\"PY101\", \"MA102\", \"CS103\"}` and `set_b = {\"MA102\", \"CS103\", \"EN104\"}`, computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.\n\nHint: start with empty sets and add elements, for example:\nset_a = set()\nset_b = set()\na1 = input()\na2 = input()\na3 = input()\nset_a.add(a1)\nset_a.add(a2)\nset_a.add(a3)\nDo the same for `set_b` with three more inputs.\n\nPrint each set using Python's default form. Set element order does not matter.\n\nInput:\nPY101\nMA102\nCS103\nMA102\nCS103\nEN104\n\nOutput:\nUnion: {'PY101', 'MA102', 'CS103', 'EN104'}\nIntersection: {'MA102', 'CS103'}\nDifference: {'PY101'}",
+    "task": "Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.\n\nHint: start with empty sets and add elements, for example:\nset_a = set()\nset_b = set()\na1 = input()\na2 = input()\na3 = input()\nset_a.add(a1)\nset_a.add(a2)\nset_a.add(a3)\nDo the same for `set_b` with three more inputs.\n\nPrint each set using Python's default form. Set element order does not matter.",
+    "input": "PY101\nMA102\nCS103\nMA102\nCS103\nEN104",
     "output": "Union: {'PY101', 'MA102', 'CS103', 'EN104'}\nIntersection: {'MA102', 'CS103'}\nDifference: {'PY101'}",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-070",
@@ -1018,12 +1013,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that starts with an empty set named `values`, adds `1`, `2` and `3` using `add`, removes `2` using `remove`, discards `9` using `discard` without raising an error, and then prints whether `3` is in the set and prints the final set.\n\nInput:\nNo standard input.\n\nOutput:\nContains 3: True\nValues: {1, 3}",
-    "task": "Write a Python program that starts with an empty set named `values`, adds `1`, `2` and `3` using `add`, removes `2` using `remove`, discards `9` using `discard` without raising an error, and then prints whether `3` is in the set and prints the final set.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that starts with an empty set named `values`, reads three integers and adds them with `add`, reads one integer and removes it with `remove`, reads one integer and discards it with `discard` (this must not raise an error even if the value is missing), then prints whether `3` is in the set and prints the final set.\n\nHint: start with an empty set and add input values, for example:\nvalues = set()\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nvalues.add(element1)\nvalues.add(element2)\nvalues.add(element3)\nThen read `to_remove` and `to_discard` for `remove` and `discard`.\n\nPrint `Contains 3: <True or False>` and `Values: <set>`. Set element order does not matter.\n\nInput:\n1\n2\n3\n2\n9\n\nOutput:\nContains 3: True\nValues: {1, 3}",
+    "task": "Write a Python program that starts with an empty set named `values`, reads three integers and adds them with `add`, reads one integer and removes it with `remove`, reads one integer and discards it with `discard` (this must not raise an error even if the value is missing), then prints whether `3` is in the set and prints the final set.\n\nHint: start with an empty set and add input values, for example:\nvalues = set()\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nvalues.add(element1)\nvalues.add(element2)\nvalues.add(element3)\nThen read `to_remove` and `to_discard` for `remove` and `discard`.\n\nPrint `Contains 3: <True or False>` and `Values: <set>`. Set element order does not matter.",
+    "input": "1\n2\n3\n2\n9",
     "output": "Contains 3: True\nValues: {1, 3}",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-071",
@@ -1032,12 +1026,11 @@
     "topic": "Lists, tuples and sets",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `rolls = [11, 12, 11, 13, 12]`, converts the list to a set, counts the unique roll numbers, and prints the count.\n\nInput:\nNo standard input.\n\nOutput:\nUnique rolls: 3",
-    "task": "Write a Python program that uses `rolls = [11, 12, 11, 13, 12]`, converts the list to a set, counts the unique roll numbers, and prints the count.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that reads five roll numbers into an empty list, converts the list to a set, counts the unique roll numbers, and prints the count.\n\nHint: start with an empty list and add the input values, for example:\nrolls = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nelement5 = int(input())\nrolls.append(element1)\nrolls.append(element2)\nrolls.append(element3)\nrolls.append(element4)\nrolls.append(element5)\n\nInput:\n11\n12\n11\n13\n12\n\nOutput:\nUnique rolls: 3",
+    "task": "Write a Python program that reads five roll numbers into an empty list, converts the list to a set, counts the unique roll numbers, and prints the count.\n\nHint: start with an empty list and add the input values, for example:\nrolls = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nelement5 = int(input())\nrolls.append(element1)\nrolls.append(element2)\nrolls.append(element3)\nrolls.append(element4)\nrolls.append(element5)",
+    "input": "11\n12\n11\n13\n12",
     "output": "Unique rolls: 3",
-    "stdin_testable": false,
-    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-072",
@@ -1169,13 +1162,11 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, updates Anu's number to `\"9999900001\"`, prints keys, values and items as lists, prints Bala's number using `get`, removes `\"Bala\"` using `pop`, and then prints the dictionary.\n\nInput:\nNo standard input.\n\nOutput:\nKeys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}",
-    "task": "Write a Python program that uses `phonebook = {\"Anu\": \"9876500001\", \"Bala\": \"9876500002\"}`, updates Anu's number to `\"9999900001\"`, prints keys, values and items as lists, prints Bala's number using `get`, removes `\"Bala\"` using `pop`, and then prints the dictionary.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that starts with an empty dictionary named `phonebook`, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name's number using `get`, remove the second name using `pop`, and print the final dictionary.\n\nHint: start with an empty dictionary and add key-value pairs, for example:\nphonebook = {}\nname1 = input()\nnumber1 = input()\nname2 = input()\nnumber2 = input()\nphonebook[name1] = number1\nphonebook[name2] = number2\nThen read `new_number` and update with `phonebook[name1] = new_number`.\n\nInput:\nAnu\n9876500001\nBala\n9876500002\n9999900001\n\nOutput:\nKeys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}",
+    "task": "Write a Python program that starts with an empty dictionary named `phonebook`, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name's number using `get`, remove the second name using `pop`, and print the final dictionary.\n\nHint: start with an empty dictionary and add key-value pairs, for example:\nphonebook = {}\nname1 = input()\nnumber1 = input()\nname2 = input()\nnumber2 = input()\nphonebook[name1] = number1\nphonebook[name2] = number2\nThen read `new_number` and update with `phonebook[name1] = new_number`.",
+    "input": "Anu\n9876500001\nBala\n9876500002\n9999900001",
     "output": "Keys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}",
-    "stdin_testable": false,
-    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
-    "skipped": true
+    "stdin_testable": true
   },
   {
     "id": "LAB-082",
@@ -1212,13 +1203,11 @@
     "topic": "Dictionaries and comprehensions",
     "level": "Medium",
     "marks": 35,
-    "text": "Task:\nWrite a Python program that uses `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, iterates through the dictionary in insertion order, and prints each student name with marks.\n\nInput:\nNo standard input.\n\nOutput:\nName: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95",
-    "task": "Write a Python program that uses `marks = {\"Anu\": 88, \"Bala\": 72, \"Chitra\": 95}`, iterates through the dictionary in insertion order, and prints each student name with marks.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that starts with an empty dictionary named `marks`, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as `Name: <name>, Marks: <marks>`.\n\nHint: start with an empty dictionary and add elements, for example:\nmarks = {}\nname1 = input()\nmark1 = int(input())\nname2 = input()\nmark2 = int(input())\nname3 = input()\nmark3 = int(input())\nmarks[name1] = mark1\nmarks[name2] = mark2\nmarks[name3] = mark3\n\nInput:\nAnu\n88\nBala\n72\nChitra\n95\n\nOutput:\nName: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95",
+    "task": "Write a Python program that starts with an empty dictionary named `marks`, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as `Name: <name>, Marks: <marks>`.\n\nHint: start with an empty dictionary and add elements, for example:\nmarks = {}\nname1 = input()\nmark1 = int(input())\nname2 = input()\nmark2 = int(input())\nname3 = input()\nmark3 = int(input())\nmarks[name1] = mark1\nmarks[name2] = mark2\nmarks[name3] = mark3",
+    "input": "Anu\n88\nBala\n72\nChitra\n95",
     "output": "Name: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95",
-    "stdin_testable": false,
-    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
-    "skipped": true
+    "stdin_testable": true
   },
   {
     "id": "LAB-085",
