@@ -311,11 +311,11 @@
     "level": "Easy",
     "marks": 25,
     "new": true,
-    "description": "Logical AND, OR and NOT on two Boolean values.",
-    "text": "Task:\nWrite a Python program that reads two Boolean values `p` and `q`, evaluates the logical AND, OR and NOT results using `p and q`, `p or q` and `not p`, and prints all three results.\n\nInput:\nTrue\nFalse\n\nOutput:\np and q: False\np or q: True\nnot p: False",
-    "task": "Write a Python program that reads two Boolean values `p` and `q`, evaluates the logical AND, OR and NOT results using `p and q`, `p or q` and `not p`, and prints all three results.",
-    "input": "True\nFalse",
-    "output": "p and q: False\np or q: True\nnot p: False",
+    "description": "Area of a triangle from base and height.",
+    "text": "Task:\nWrite a Python program that reads floating-point `base` and `height`, computes the area of a triangle (`area = 0.5 * base * height`), and prints the area.\n\nInput:\n10\n5\n\nOutput:\nArea: 25.0",
+    "task": "Write a Python program that reads floating-point `base` and `height`, computes the area of a triangle (`area = 0.5 * base * height`), and prints the area.",
+    "input": "10\n5",
+    "output": "Area: 25.0",
     "stdin_testable": true
   },
   {

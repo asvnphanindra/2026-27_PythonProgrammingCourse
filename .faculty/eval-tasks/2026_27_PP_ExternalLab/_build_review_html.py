@@ -172,20 +172,10 @@ Perimeter: 16.0""",
         "justification": "Simple conversion; Easy.",
     },
     "EASY-027": {
-        "status": "needs_modification",
-        "issues": "Completeness/clarity — reading Booleans via `bool(input())` makes `bool(\"False\")` → `True`. How to parse `True`/`False` text is unspecified.",
-        "revised": """Task:
-Write a Python program that reads two lines containing the text `True` or `False`. Convert each line to a Boolean by treating the line as True only when it equals `True` (for example, `p = input() == "True"`). Then evaluate `p and q`, `p or q` and `not p`, and print all three results.
-
-Input:
-True
-False
-
-Output:
-p and q: False
-p or q: True
-not p: False""",
-        "justification": "Fixes a common Easy-level trap without changing intent.",
+        "status": "approved",
+        "issues": "None. Replaced Boolean-input task with triangle area; formula and float I/O are clear.",
+        "revised": None,
+        "justification": "Technically correct; Easy; Unit I; sample `0.5 * 10 * 5 = 25.0` matches; objectively assessable.",
     },
     "EASY-028": {
         "status": "approved",

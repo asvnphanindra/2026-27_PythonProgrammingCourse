@@ -193,8 +193,8 @@
   <p class="sub">2026-27 · 101 active questions reviewed · Skipped questions excluded · Criteria: technical correctness, clarity, completeness, syllabus alignment, difficulty, feasibility, assessment</p>
 
   <div class="summary-cards">
-    <div class="card approved"><div class="n">83</div><div class="l">Approved</div></div>
-    <div class="card needs"><div class="n">18</div><div class="l">Needs Modification</div></div>
+    <div class="card approved"><div class="n">84</div><div class="l">Approved</div></div>
+    <div class="card needs"><div class="n">17</div><div class="l">Needs Modification</div></div>
     <div class="card rejected"><div class="n">0</div><div class="l">Rejected</div></div>
   </div>
 
@@ -202,8 +202,8 @@
     <button type="button" class="tab active" data-view="easy">Easy (30)</button>
     <button type="button" class="tab" data-view="medium">Medium (40)</button>
     <button type="button" class="tab" data-view="difficult">Difficult (31)</button>
-    <button type="button" class="tab" data-view="needs">Needs Modification (18)</button>
-    <button type="button" class="tab" data-view="approved">Approved (83)</button>
+    <button type="button" class="tab" data-view="needs">Needs Modification (17)</button>
+    <button type="button" class="tab" data-view="approved">Approved (84)</button>
   </nav>
 
   
@@ -1258,14 +1258,14 @@ Perimeter: 16.0</pre>
 </article>
 
 
-<article class="q" data-qid="EASY-027" data-level="easy" data-status="needs_modification" data-unit="I">
+<article class="q" data-qid="EASY-027" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#24</span>
         <span class="qid">EASY-027</span>
         <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit I</span>
@@ -1277,41 +1277,25 @@ Perimeter: 16.0</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two Boolean values p and q, evaluates the logical AND, OR and NOT results using p and q, p or q and not p, and prints all three results.</div>
+      <div class="prose">Write a Python program that reads floating-point base and height, computes the area of a triangle (area = 0.5 * base * height), and prints the area.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
-      <pre class="sample">True
-False</pre>
+      <pre class="sample">10
+5</pre>
     </section>
     <section class="sec output">
       <div class="sec-label">Output</div>
-      <pre class="sample">p and q: False
-p or q: True
-not p: False</pre>
+      <pre class="sample">Area: 25.0</pre>
     </section>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Completeness/clarity — reading Booleans via <code>bool(input())</code> makes <code>bool(&quot;False&quot;)</code> → <code>True</code>. How to parse <code>True</code>/<code>False</code> text is unspecified.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Fixes a common Easy-level trap without changing intent.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Replaced Boolean-input task with triangle area; formula and float I/O are clear.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Technically correct; Easy; Unit I; sample <code>0.5 * 10 * 5 = 25.0</code> matches; objectively assessable.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads two lines containing the text `True` or `False`. Convert each line to a Boolean by treating the line as True only when it equals `True` (for example, `p = input() == &quot;True&quot;`). Then evaluate `p and q`, `p or q` and `not p`, and print all three results.
-
-Input:
-True
-False
-
-Output:
-p and q: False
-p or q: True
-not p: False</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -4852,7 +4836,7 @@ Area: 28.26
 </section>
 
 <section class="level-view" id="view-needs" data-view="needs" hidden>
-  <p class="view-summary">Needs Modification · 18 questions</p>
+  <p class="view-summary">Needs Modification · 17 questions</p>
   
 <article class="q" data-qid="LAB-005" data-level="easy" data-status="needs_modification" data-unit="I">
   <header class="q-head">
@@ -4966,65 +4950,6 @@ Input:
 Output:
 Area: 15.0
 Perimeter: 16.0</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="EASY-027" data-level="easy" data-status="needs_modification" data-unit="I">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#24</span>
-        <span class="qid">EASY-027</span>
-        <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit I</span>
-        <span class="dot">·</span>
-        <span>Python fundamentals</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two Boolean values p and q, evaluates the logical AND, OR and NOT results using p and q, p or q and not p, and prints all three results.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">True
-False</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">p and q: False
-p or q: True
-not p: False</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Completeness/clarity — reading Booleans via <code>bool(input())</code> makes <code>bool(&quot;False&quot;)</code> → <code>True</code>. How to parse <code>True</code>/<code>False</code> text is unspecified.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Fixes a common Easy-level trap without changing intent.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads two lines containing the text `True` or `False`. Convert each line to a Boolean by treating the line as True only when it equals `True` (for example, `p = input() == &quot;True&quot;`). Then evaluate `p and q`, `p or q` and `not p`, and print all three results.
-
-Input:
-True
-False
-
-Output:
-p and q: False
-p or q: True
-not p: False</pre>
     </section>
     </section>
   </div>
@@ -5813,7 +5738,7 @@ Area: 28.26
 </section>
 
 <section class="level-view" id="view-approved" data-view="approved" hidden>
-  <p class="view-summary">Approved · 83 questions</p>
+  <p class="view-summary">Approved · 84 questions</p>
   
 <article class="q" data-qid="LAB-004" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
@@ -6738,6 +6663,49 @@ Perimeter: 16.0</pre>
         <div><strong>Status</strong><div class="rev-val">Approved</div></div>
         <div><strong>Identified issues</strong><div class="rev-val">None.</div></div>
         <div><strong>Justification</strong><div class="rev-val">Simple conversion; Easy.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="EASY-027" data-level="easy" data-status="approved" data-unit="I">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#24</span>
+        <span class="qid">EASY-027</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit I</span>
+        <span class="dot">·</span>
+        <span>Python fundamentals</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads floating-point base and height, computes the area of a triangle (area = 0.5 * base * height), and prints the area.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">10
+5</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Area: 25.0</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Replaced Boolean-input task with triangle area; formula and float I/O are clear.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Technically correct; Easy; Unit I; sample <code>0.5 * 10 * 5 = 25.0</code> matches; objectively assessable.</div></div>
       </div>
       
     </section>
