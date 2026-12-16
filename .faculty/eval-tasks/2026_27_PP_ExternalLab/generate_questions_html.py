@@ -71,10 +71,13 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
     level = html.escape(q["level"].lower())
     stdin_ok = "true" if q.get("stdin_testable", True) else "false"
     badges = f'<span class="badge level {level}">{html.escape(q["level"])}</span>'
-    if q.get("stdin_testable") is False:
+    if q.get("skipped"):
+        badges += '<span class="badge skipped">Skipped</span>'
+    elif q.get("stdin_testable") is False:
         badges += '<span class="badge needs-input">No stdin</span>'
+    skipped_attr = "true" if q.get("skipped") else "false"
     return f"""
-<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}">
+<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}" data-skipped="{skipped_attr}">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {qid}" aria-pressed="false">{MARK_ICON}</button>
@@ -115,41 +118,75 @@ def render_level_view(level: str, questions: list[dict], active: bool) -> str:
 </section>"""
 
 
-def render_needs_input_view(questions: list[dict]) -> str:
-    by_unit: dict[str, list[dict]] = defaultdict(list)
-    for q in questions:
-        by_unit[q["unit"]].append(q)
-    blocks = []
-    for unit, items in by_unit.items():
-        blocks.append(f'<h2 class="unit">Unit {html.escape(unit)}</h2>')
-        blocks.extend(render_question(q, id_prefix="needs-") for q in items)
+def render_extra_view(
+    view_id: str,
+    title: str,
+    summary: str,
+    questions: list[dict],
+    *,
+    id_prefix: str,
+) -> str:
+    if not questions:
+        body = f'<p class="marked-empty">No questions in this list.</p>'
+    else:
+        by_unit: dict[str, list[dict]] = defaultdict(list)
+        for q in questions:
+            by_unit[q["unit"]].append(q)
+        blocks = []
+        for unit, items in by_unit.items():
+            blocks.append(f'<h2 class="unit">Unit {html.escape(unit)}</h2>')
+            blocks.extend(render_question(q, id_prefix=id_prefix) for q in items)
+        body = "".join(blocks)
     return f"""
-<section class="level-view" id="view-needs-input" data-view="needs-input" hidden>
-  <p class="view-summary">Needs input · {len(questions)} questions · fixed demos that cannot use different stdin test cases until reframed</p>
-  {"".join(blocks)}
+<section class="level-view" id="view-{view_id}" data-view="{view_id}" hidden>
+  <p class="view-summary">{html.escape(summary)}</p>
+  {body}
 </section>"""
 
 
 def main() -> None:
     questions = json.loads(SRC.read_text(encoding="utf-8"))
-    counts = Counter(q["level"] for q in questions)
-    needs_input = [q for q in questions if q.get("stdin_testable") is False]
-    by_level = {level: [q for q in questions if q["level"] == level] for level in LEVELS}
+    active = [q for q in questions if not q.get("skipped")]
+    skipped = [q for q in questions if q.get("skipped")]
+    counts = Counter(q["level"] for q in active)
+    needs_input = [q for q in active if q.get("stdin_testable") is False]
+    by_level = {level: [q for q in active if q["level"] == level] for level in LEVELS}
     views = [
         render_level_view(level, by_level[level], active=(level == "Easy"))
         for level in LEVELS
     ]
-    views.append(render_needs_input_view(needs_input))
+    views.append(
+        render_extra_view(
+            "needs-input",
+            "Needs input",
+            f"Needs input · {len(needs_input)} questions · still in bank but must be reframed for stdin tests",
+            needs_input,
+            id_prefix="needs-",
+        )
+    )
+    views.append(
+        render_extra_view(
+            "skipped",
+            "Skipped",
+            f"Skipped · {len(skipped)} questions · excluded from the active Easy/Medium/Difficult bank",
+            skipped,
+            id_prefix="skipped-",
+        )
+    )
     tabs = []
     for level in LEVELS:
-        active = " active" if level == "Easy" else ""
+        active_cls = " active" if level == "Easy" else ""
         tabs.append(
-            f'<button type="button" class="tab{active}" data-view="{level.lower()}">'
+            f'<button type="button" class="tab{active_cls}" data-view="{level.lower()}">'
             f"{html.escape(level)} ({counts[level]})</button>"
         )
     tabs.append(
         f'<button type="button" class="tab tab-needs" data-view="needs-input">'
         f"Needs input ({len(needs_input)})</button>"
+    )
+    tabs.append(
+        f'<button type="button" class="tab tab-skipped" data-view="skipped">'
+        f"Skipped ({len(skipped)})</button>"
     )
     tabs.append(
         '<button type="button" class="tab tab-marked" data-view="marked">'
@@ -313,7 +350,7 @@ def main() -> None:
     }}
     .tabs {{
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
       position: sticky;
       top: 0;
@@ -353,6 +390,7 @@ def main() -> None:
     .tab[data-view="medium"].active {{ background: #0d47a1; }}
     .tab[data-view="difficult"].active {{ background: #b71c1c; }}
     .tab[data-view="needs-input"].active {{ background: #ef6c00; }}
+    .tab[data-view="skipped"].active {{ background: #546e7a; }}
     .tab[data-view="marked"].active {{ background: #e65100; }}
     .view-summary {{
       margin: 0 0 14px;
@@ -428,16 +466,27 @@ def main() -> None:
     .badge.level.easy {{ background: var(--easy-bg); color: var(--easy-fg); }}
     .badge.level.medium {{ background: var(--medium-bg); color: var(--medium-fg); }}
     .badge.level.difficult {{ background: var(--difficult-bg); color: var(--difficult-fg); }}
-    .badge.needs-input {{
+    .badge.needs-input,
+    .badge.skipped {{
       display: inline-flex;
       align-items: center;
       padding: 2px 8px;
       border-radius: 999px;
-      background: var(--needs-bg);
-      color: var(--needs-fg);
       font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
       letter-spacing: 0.03em;
       text-transform: uppercase;
+    }}
+    .badge.needs-input {{
+      background: var(--needs-bg);
+      color: var(--needs-fg);
+    }}
+    .badge.skipped {{
+      background: #eceff1;
+      color: #455a64;
+    }}
+    html[data-theme="dark"] .badge.skipped {{
+      background: #37474f;
+      color: #cfd8dc;
     }}
     .review-note {{
       margin: 0;
@@ -712,7 +761,7 @@ def main() -> None:
     </button>
   </div>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · {len(questions)} questions · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <p class="sub">2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped {len(skipped)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
     {"".join(tabs)}
   </nav>
@@ -822,7 +871,9 @@ def main() -> None:
       markedEmpty.hidden = ids.length > 0;
       copyMarkedBtn.disabled = ids.length === 0;
       ids.forEach((qid) => {{
-        const source = document.querySelector(`.level-view article.q[data-qid="${{qid}}"]`);
+        const source = document.querySelector(
+          `.level-view[data-view="easy"] article.q[data-qid="${{qid}}"], .level-view[data-view="medium"] article.q[data-qid="${{qid}}"], .level-view[data-view="difficult"] article.q[data-qid="${{qid}}"], .level-view[data-view="needs-input"] article.q[data-qid="${{qid}}"], .level-view[data-view="skipped"] article.q[data-qid="${{qid}}"]`
+        );
         if (!source) return;
         const card = source.cloneNode(true);
         card.querySelectorAll("[id]").forEach((el) => {{

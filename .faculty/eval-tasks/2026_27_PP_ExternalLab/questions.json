@@ -687,7 +687,8 @@
     "input": "No standard input.",
     "output": "Number: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 5\nNumber: 6\nNumber: 7",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-044",
@@ -701,7 +702,8 @@
     "input": "No standard input.",
     "output": "Number: 1\nNumber: 2\nNumber: 4\nNumber: 5\nNumber: 7\nNumber: 8\nNumber: 10\nNumber: 11\nNumber: 13\nNumber: 14\nNumber: 16\nNumber: 17\nNumber: 19\nNumber: 20",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-045",
@@ -715,7 +717,8 @@
     "input": "No standard input.",
     "output": "Number: 1\nNumber: 2\nNumber: 3\nNumber: 4\nNumber: 6\nNumber: 7",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-046",
@@ -911,7 +914,7 @@
     "input": "No standard input.",
     "output": "After append: [10, 20, 30, 40]\nAfter insert: [10, 15, 20, 30, 40]\nAfter remove: [10, 15, 30, 40]\nAfter sort: [10, 15, 30, 40]\nAfter reverse: [40, 30, 15, 10]",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-062",
@@ -951,7 +954,7 @@
     "input": "No standard input.",
     "output": "Student: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-066",
@@ -965,7 +968,7 @@
     "input": "No standard input.",
     "output": "Combined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-067",
@@ -992,7 +995,7 @@
     "input": "No standard input.",
     "output": "Maximum: 25\nMinimum: 15",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-069",
@@ -1006,7 +1009,7 @@
     "input": "No standard input.",
     "output": "Union: {'PY101', 'MA102', 'CS103', 'EN104'}\nIntersection: {'MA102', 'CS103'}\nDifference: {'PY101'}",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-070",
@@ -1020,7 +1023,7 @@
     "input": "No standard input.",
     "output": "Contains 3: True\nValues: {1, 3}",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-071",
@@ -1034,7 +1037,7 @@
     "input": "No standard input.",
     "output": "Unique rolls: 3",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Needs reframing: no stdin. Rewrite so the program reads input and prints output, then public/private tests can use different inputs."
   },
   {
     "id": "LAB-072",
@@ -1074,7 +1077,8 @@
     "input": "No standard input.",
     "output": "name = Anu\nage = 20\nSum: 10",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-075",
@@ -1088,7 +1092,8 @@
     "input": "No standard input.",
     "output": "Inside: 20\nOutside: 10",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-076",
@@ -1141,7 +1146,8 @@
     "input": "No standard input.",
     "output": "Squares: [4, 16, 36]",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-080",
@@ -1168,7 +1174,8 @@
     "input": "No standard input.",
     "output": "Keys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-082",
@@ -1195,7 +1202,8 @@
     "input": "No standard input.",
     "output": "Name: Anu\nScience: 92",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-084",
@@ -1209,7 +1217,8 @@
     "input": "No standard input.",
     "output": "Name: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-085",
@@ -1223,7 +1232,8 @@
     "input": "No standard input.",
     "output": "Squares: [1, 4, 9, 16, 25, 36]\nEven: [2, 4, 6]",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-086",
@@ -1237,7 +1247,8 @@
     "input": "No standard input.",
     "output": "Lengths: {'hi': 2, 'python': 6, 'lab': 3, 'code': 4}",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-087",
@@ -1251,7 +1262,8 @@
     "input": "No standard input.",
     "output": "Merged: {'a': 1, 'b': 3, 'c': 4}",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-088",
@@ -1278,7 +1290,8 @@
     "input": "No standard input.",
     "output": "Sorted: [{'name': 'Bala', 'marks': 72}, {'name': 'Anu', 'marks': 88}, {'name': 'Chitra', 'marks': 95}]",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-090",
@@ -1292,7 +1305,8 @@
     "input": "No standard input.",
     "output": "Line: Python\nLine: File handling\nLine: Lab task",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-091",
@@ -1306,7 +1320,8 @@
     "input": "No standard input.",
     "output": "Status: Written",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-092",
@@ -1320,7 +1335,8 @@
     "input": "No standard input.",
     "output": "Line: Python is easy\nLine: File handling lab\nLine: Count words lines\nLines: 3\nWords: 9\nCharacters: 51",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-093",
@@ -1334,7 +1350,8 @@
     "input": "No standard input.",
     "output": "Status: Copy complete",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-094",
@@ -1348,7 +1365,8 @@
     "input": "No standard input.",
     "output": "Original: I learn Python. Python is useful.\nUpdated: I learn Java. Java is useful.",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "review_note": "Skipped: fixed demo with no stdin; not used for public/private input-based test cases.",
+    "skipped": true
   },
   {
     "id": "LAB-095",
@@ -1448,12 +1466,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines a class `Student` with instance attributes `name` and `marks` and an instance method `display()` that prints `Name: <name>, Marks: <marks>`, creates one `Student` object with `name = \"Anu\"` and `marks = 90`, prints the attributes, and then calls `display()`.\n\nInput:\nNo standard input.\n\nOutput:\nName: Anu\nMarks: 90\nName: Anu, Marks: 90",
-    "task": "Write a Python program that defines a class `Student` with instance attributes `name` and `marks` and an instance method `display()` that prints `Name: <name>, Marks: <marks>`, creates one `Student` object with `name = \"Anu\"` and `marks = 90`, prints the attributes, and then calls `display()`.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that defines a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Read the values, create one object, print the attributes, then call `display()`.\n\nname = input()\nmarks = int(input())\nobj = Student()\nobj.name = name\nobj.marks = marks\n\nInput:\nAnu\n90\n\nOutput:\nName: Anu\nMarks: 90\nName: Anu, Marks: 90",
+    "task": "Write a Python program that defines a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Read the values, create one object, print the attributes, then call `display()`.\n\nname = input()\nmarks = int(input())\nobj = Student()\nobj.name = name\nobj.marks = marks",
+    "input": "Anu\n90",
     "output": "Name: Anu\nMarks: 90\nName: Anu, Marks: 90",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-103",
@@ -1462,12 +1479,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines a class `Student` whose constructor (`__init__`) sets `name` and `marks`, creates `Student(\"Anu\", 90)`, and prints both fields.\n\nInput:\nNo standard input.\n\nOutput:\nName: Anu, Marks: 90",
-    "task": "Write a Python program that defines a class `Student` whose constructor (`__init__`) sets `name` and `marks`, creates `Student(\"Anu\", 90)`, and prints both fields.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that defines a class `Student` whose constructor (`__init__`) sets `name` and `marks`. Read the values, create the object, and print both fields as `Name: <name>, Marks: <marks>`.\n\nname = input()\nmarks = int(input())\nobj = Student(name, marks)\n\nInput:\nAnu\n90\n\nOutput:\nName: Anu, Marks: 90",
+    "task": "Write a Python program that defines a class `Student` whose constructor (`__init__`) sets `name` and `marks`. Read the values, create the object, and print both fields as `Name: <name>, Marks: <marks>`.\n\nname = input()\nmarks = int(input())\nobj = Student(name, marks)",
+    "input": "Anu\n90",
     "output": "Name: Anu, Marks: 90",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-104",
@@ -1476,12 +1492,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`, creates one `Demo` object, and prints the three returned strings in that order.\n\nInput:\nNo standard input.\n\nOutput:\nInstance method: instance\nClass method: class\nStatic method: static",
-    "task": "Write a Python program that defines a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`, creates one `Demo` object, and prints the three returned strings in that order.",
-    "input": "No standard input.",
-    "output": "Instance method: instance\nClass method: class\nStatic method: static",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "text": "Task:\nWrite a Python program that defines a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Read a tag string, create one `Demo` object, and print the tag plus the three returned strings.\n\ntag = input()\nobj = Demo()\n\nInput:\nLab\n\nOutput:\nTag: Lab\nInstance method: instance\nClass method: class\nStatic method: static",
+    "task": "Write a Python program that defines a class `Demo` with an instance method `instance_hi(self)` returning `instance`, a class method `class_hi(cls)` returning `class`, and a static method `static_hi()` returning `static`. Read a tag string, create one `Demo` object, and print the tag plus the three returned strings.\n\ntag = input()\nobj = Demo()",
+    "input": "Lab",
+    "output": "Tag: Lab\nInstance method: instance\nClass method: class\nStatic method: static",
+    "stdin_testable": true
   },
   {
     "id": "LAB-105",
@@ -1490,12 +1505,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code` and private attribute `__salary`, sets all three in the constructor, provides `get_salary()` to return the private salary, creates `Person(\"Anu\", \"E01\", 50000)`, and prints the three values.\n\nInput:\nNo standard input.\n\nOutput:\nName: Anu, Code: E01, Salary: 50000",
-    "task": "Write a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code` and private attribute `__salary`, sets all three in the constructor, provides `get_salary()` to return the private salary, creates `Person(\"Anu\", \"E01\", 50000)`, and prints the three values.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets all three. Provide `get_salary()` to return the private salary. Read the values, create the object, and print the three values.\n\nname = input()\ncode = input()\nsalary = int(input())\nobj = Person(name, code, salary)\n\nInput:\nAnu\nE01\n50000\n\nOutput:\nName: Anu, Code: E01, Salary: 50000",
+    "task": "Write a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets all three. Provide `get_salary()` to return the private salary. Read the values, create the object, and print the three values.\n\nname = input()\ncode = input()\nsalary = int(input())\nobj = Person(name, code, salary)",
+    "input": "Anu\nE01\n50000",
     "output": "Name: Anu, Code: E01, Salary: 50000",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-106",
@@ -1504,12 +1518,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that defines a class `Student` with private attribute `__marks` starting at `0`, provides `get_marks()` and `set_marks(value)`, rejects a negative value by printing `Error: Invalid marks` and leaving `__marks` unchanged, creates one object, calls `set_marks(85)`, prints the value from `get_marks()`, and then calls `set_marks(-1)`.\n\nInput:\nNo standard input.\n\nOutput:\nMarks: 85\nError: Invalid marks",
-    "task": "Write a Python program that defines a class `Student` with private attribute `__marks` starting at `0`, provides `get_marks()` and `set_marks(value)`, rejects a negative value by printing `Error: Invalid marks` and leaving `__marks` unchanged, creates one object, calls `set_marks(85)`, prints the value from `get_marks()`, and then calls `set_marks(-1)`.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that defines a class `Student` with private attribute `__marks` starting at `0`, and methods `get_marks()` and `set_marks(value)`. If `value` is negative, print exactly `Error: Invalid marks` and leave `__marks` unchanged. Read two integers: first a valid marks value, then an invalid marks value. Create one object, call `set_marks` with the valid value, print `Marks: <value>` from `get_marks()`, then call `set_marks` with the invalid value.\n\nvalid_marks = int(input())\ninvalid_marks = int(input())\nobj = Student()\n\nInput:\n85\n-1\n\nOutput:\nMarks: 85\nError: Invalid marks",
+    "task": "Write a Python program that defines a class `Student` with private attribute `__marks` starting at `0`, and methods `get_marks()` and `set_marks(value)`. If `value` is negative, print exactly `Error: Invalid marks` and leave `__marks` unchanged. Read two integers: first a valid marks value, then an invalid marks value. Create one object, call `set_marks` with the valid value, print `Marks: <value>` from `get_marks()`, then call `set_marks` with the invalid value.\n\nvalid_marks = int(input())\ninvalid_marks = int(input())\nobj = Student()",
+    "input": "85\n-1",
     "output": "Marks: 85\nError: Invalid marks",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-107",
@@ -1518,12 +1531,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates single inheritance: define class `Person` with attribute `name`, define subclass `Student` that also stores `roll`, create `Student(\"Anu\", 101)`, and print both fields.\n\nInput:\nNo standard input.\n\nOutput:\nName: Anu, Roll: 101",
-    "task": "Write a Python program that demonstrates single inheritance: define class `Person` with attribute `name`, define subclass `Student` that also stores `roll`, create `Student(\"Anu\", 101)`, and print both fields.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that demonstrates single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Read the values, create the object, and print both fields.\n\nname = input()\nroll = int(input())\nobj = Student(name, roll)\n\nInput:\nAnu\n101\n\nOutput:\nName: Anu, Roll: 101",
+    "task": "Write a Python program that demonstrates single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Read the values, create the object, and print both fields.\n\nname = input()\nroll = int(input())\nobj = Student(name, roll)",
+    "input": "Anu\n101",
     "output": "Name: Anu, Roll: 101",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-108",
@@ -1532,12 +1544,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates multiple and multilevel inheritance: define class `A` with `show_a()` printing `From A: A`, define class `B` with `show_b()` printing `From B: B`, define class `C` that inherits from both `A` and `B`, create a `C` object and call `show_a()` then `show_b()`. Separately define class `D` inheriting from `A` and class `E` inheriting from `D`, create an `E` object and call `show_a()`.\n\nInput:\nNo standard input.\n\nOutput:\nFrom A: A\nFrom B: B\nFrom A: A",
-    "task": "Write a Python program that demonstrates multiple and multilevel inheritance: define class `A` with `show_a()` printing `From A: A`, define class `B` with `show_b()` printing `From B: B`, define class `C` that inherits from both `A` and `B`, create a `C` object and call `show_a()` then `show_b()`. Separately define class `D` inheriting from `A` and class `E` inheriting from `D`, create an `E` object and call `show_a()`.",
-    "input": "No standard input.",
-    "output": "From A: A\nFrom B: B\nFrom A: A",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "text": "Task:\nWrite a Python program that demonstrates multiple and multilevel inheritance. Define class `A` with `show_a()` that prints `From A: A`, and class `B` with `show_b()` that prints `From B: B`. Define class `C` that inherits from both `A` and `B`. Separately define class `D` inheriting from `A` and class `E` inheriting from `D`. Read a label string. Create a `C` object and call `show_a()` then `show_b()`. Create an `E` object and call `show_a()`. Finally print `Label: <label>`.\n\nlabel = input()\nobj_c = C()\nobj_e = E()\n\nInput:\nDemo\n\nOutput:\nFrom A: A\nFrom B: B\nFrom A: A\nLabel: Demo",
+    "task": "Write a Python program that demonstrates multiple and multilevel inheritance. Define class `A` with `show_a()` that prints `From A: A`, and class `B` with `show_b()` that prints `From B: B`. Define class `C` that inherits from both `A` and `B`. Separately define class `D` inheriting from `A` and class `E` inheriting from `D`. Read a label string. Create a `C` object and call `show_a()` then `show_b()`. Create an `E` object and call `show_a()`. Finally print `Label: <label>`.\n\nlabel = input()\nobj_c = C()\nobj_e = E()",
+    "input": "Demo",
+    "output": "From A: A\nFrom B: B\nFrom A: A\nLabel: Demo",
+    "stdin_testable": true
   },
   {
     "id": "LAB-109",
@@ -1546,12 +1557,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates method overriding: define class `Parent` with `greet()` printing `Parent: Hello from Parent`, define subclass `Child` that overrides `greet()` to print `Child: Hello from Child`, create one `Parent` and one `Child`, and call `greet()` on the parent first, then on the child.\n\nInput:\nNo standard input.\n\nOutput:\nParent: Hello from Parent\nChild: Hello from Child",
-    "task": "Write a Python program that demonstrates method overriding: define class `Parent` with `greet()` printing `Parent: Hello from Parent`, define subclass `Child` that overrides `greet()` to print `Child: Hello from Child`, create one `Parent` and one `Child`, and call `greet()` on the parent first, then on the child.",
-    "input": "No standard input.",
-    "output": "Parent: Hello from Parent\nChild: Hello from Child",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "text": "Task:\nWrite a Python program that demonstrates method overriding. Define class `Parent` with `greet()` that prints `Parent: Hello from Parent`. Define subclass `Child` that overrides `greet()` to print `Child: Hello from Child`. Read a label string. Create one `Parent` and one `Child`, call `greet()` on the parent first then on the child, and finally print `Label: <label>`.\n\nlabel = input()\np = Parent()\nc = Child()\n\nInput:\nOverride\n\nOutput:\nParent: Hello from Parent\nChild: Hello from Child\nLabel: Override",
+    "task": "Write a Python program that demonstrates method overriding. Define class `Parent` with `greet()` that prints `Parent: Hello from Parent`. Define subclass `Child` that overrides `greet()` to print `Child: Hello from Child`. Read a label string. Create one `Parent` and one `Child`, call `greet()` on the parent first then on the child, and finally print `Label: <label>`.\n\nlabel = input()\np = Parent()\nc = Child()",
+    "input": "Override",
+    "output": "Parent: Hello from Parent\nChild: Hello from Child\nLabel: Override",
+    "stdin_testable": true
   },
   {
     "id": "LAB-110",
@@ -1560,12 +1570,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates polymorphism with method overriding: define class `Shape` with `area()` returning `0`, define `Square` with side `4` whose `area()` returns side times side, define `Circle` with radius `3` whose `area()` returns `3.14 * radius * radius`, place one `Square` and one `Circle` in a list in that order, and print each object's area.\n\nInput:\nNo standard input.\n\nOutput:\nArea: 16\nArea: 28.26",
-    "task": "Write a Python program that demonstrates polymorphism with method overriding: define class `Shape` with `area()` returning `0`, define `Square` with side `4` whose `area()` returns side times side, define `Circle` with radius `3` whose `area()` returns `3.14 * radius * radius`, place one `Square` and one `Circle` in a list in that order, and print each object's area.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that demonstrates polymorphism with method overriding. Define class `Shape` with `area()` returning `0`. Define `Square` with a side whose `area()` returns side times side. Define `Circle` with a radius whose `area()` returns `3.14 * radius * radius`. Read the side and radius, create one `Square` and one `Circle`, put them in a list in that order, and print each object's area as `Area: <value>`.\n\nside = int(input())\nradius = int(input())\nshapes = [Square(side), Circle(radius)]\n\nInput:\n4\n3\n\nOutput:\nArea: 16\nArea: 28.26",
+    "task": "Write a Python program that demonstrates polymorphism with method overriding. Define class `Shape` with `area()` returning `0`. Define `Square` with a side whose `area()` returns side times side. Define `Circle` with a radius whose `area()` returns `3.14 * radius * radius`. Read the side and radius, create one `Square` and one `Circle`, put them in a list in that order, and print each object's area as `Area: <value>`.\n\nside = int(input())\nradius = int(input())\nshapes = [Square(side), Circle(radius)]",
+    "input": "4\n3",
     "output": "Area: 16\nArea: 28.26",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-111",
@@ -1574,12 +1583,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates operator overloading: define class `Point` with attributes `x` and `y`, overload `+` so that `Point + Point` returns a new `Point` with summed coordinates, overload `__str__` so that printing a point shows `(x, y)` with a comma and one space, create `Point(1, 2)` and `Point(3, 4)`, and print their sum.\n\nInput:\nNo standard input.\n\nOutput:\nSum: (4, 6)",
-    "task": "Write a Python program that demonstrates operator overloading: define class `Point` with attributes `x` and `y`, overload `+` so that `Point + Point` returns a new `Point` with summed coordinates, overload `__str__` so that printing a point shows `(x, y)` with a comma and one space, create `Point(1, 2)` and `Point(3, 4)`, and print their sum.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that demonstrates operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` with summed coordinates. Overload `__str__` so that printing a point shows `(x, y)` with a comma and one space. Read four integers for two points, create the points, and print their sum as `Sum: <point>`.\n\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\np1 = Point(x1, y1)\np2 = Point(x2, y2)\n\nInput:\n1\n2\n3\n4\n\nOutput:\nSum: (4, 6)",
+    "task": "Write a Python program that demonstrates operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` with summed coordinates. Overload `__str__` so that printing a point shows `(x, y)` with a comma and one space. Read four integers for two points, create the points, and print their sum as `Sum: <point>`.\n\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\np1 = Point(x1, y1)\np2 = Point(x2, y2)",
+    "input": "1\n2\n3\n4",
     "output": "Sum: (4, 6)",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-112",
@@ -1588,12 +1596,11 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that demonstrates abstraction with the `abc` module: define abstract class `Shape` with abstract method `area()`, define concrete subclass `Square` with side `5` that implements `area()` as side times side, create `Square(5)`, and print its area. Do not instantiate `Shape`.\n\nInput:\nNo standard input.\n\nOutput:\nArea: 25",
-    "task": "Write a Python program that demonstrates abstraction with the `abc` module: define abstract class `Shape` with abstract method `area()`, define concrete subclass `Square` with side `5` that implements `area()` as side times side, create `Square(5)`, and print its area. Do not instantiate `Shape`.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that demonstrates abstraction with the `abc` module. Define abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` that stores a side and implements `area()` as side times side. Read the side, create `Square(side)`, and print `Area: <value>`. Do not instantiate `Shape`.\n\nside = int(input())\nobj = Square(side)\n\nInput:\n5\n\nOutput:\nArea: 25",
+    "task": "Write a Python program that demonstrates abstraction with the `abc` module. Define abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` that stores a side and implements `area()` as side times side. Read the side, create `Square(side)`, and print `Area: <value>`. Do not instantiate `Shape`.\n\nside = int(input())\nobj = Square(side)",
+    "input": "5",
     "output": "Area: 25",
-    "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "stdin_testable": true
   },
   {
     "id": "LAB-113",
@@ -1602,12 +1609,13 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that creates a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`.\n\nInput:\nNo standard input.\n\nOutput:\nHello, Madhav!",
-    "task": "Write a Python program that creates a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings` and call `greetings.say_hello(\"Madhav\")`.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that creates a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings`, read a name, and call `greetings.say_hello(name)`.\n\nname = input()\ngreetings.say_hello(name)\n\nInput:\nMadhav\n\nOutput:\nHello, Madhav!",
+    "task": "Write a Python program that creates a file named `mymodule.py` containing exactly:\n\ndef say_hello(name):\n    print(f\"Hello, {name}!\")\n\nIn a second file named `main.py`, import the module as `greetings`, read a name, and call `greetings.say_hello(name)`.\n\nname = input()\ngreetings.say_hello(name)",
+    "input": "Madhav",
     "output": "Hello, Madhav!",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "skipped": true,
+    "review_note": "Skipped: module/package demo; not used in the active input-based bank."
   },
   {
     "id": "LAB-114",
@@ -1616,11 +1624,12 @@
     "topic": "Object-oriented programming",
     "level": "Difficult",
     "marks": 40,
-    "text": "Task:\nWrite a Python program that creates a custom package named `mypackage` with `__init__.py`, module `math_utils.py` containing `add(a, b)` that returns `a + b`, and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, print `add(2, 3)` as `Sum: <value>`, and print `shout(\"hi\")` as `Shout: <value>`.\n\nInput:\nNo standard input.\n\nOutput:\nSum: 5\nShout: HI",
-    "task": "Write a Python program that creates a custom package named `mypackage` with `__init__.py`, module `math_utils.py` containing `add(a, b)` that returns `a + b`, and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, print `add(2, 3)` as `Sum: <value>`, and print `shout(\"hi\")` as `Shout: <value>`.",
-    "input": "No standard input.",
+    "text": "Task:\nWrite a Python program that creates a custom package named `mypackage` with `__init__.py`, module `math_utils.py` containing `add(a, b)` that returns `a + b`, and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, read two integers and one string, then print `Sum: <add(a, b)>` and `Shout: <shout(text)>`.\n\na = int(input())\nb = int(input())\ntext = input()\n\nInput:\n2\n3\nhi\n\nOutput:\nSum: 5\nShout: HI",
+    "task": "Write a Python program that creates a custom package named `mypackage` with `__init__.py`, module `math_utils.py` containing `add(a, b)` that returns `a + b`, and module `string_utils.py` containing `shout(text)` that returns `text.upper()`. In a main program, import both functions, read two integers and one string, then print `Sum: <add(a, b)>` and `Shout: <shout(text)>`.\n\na = int(input())\nb = int(input())\ntext = input()",
+    "input": "2\n3\nhi",
     "output": "Sum: 5\nShout: HI",
     "stdin_testable": false,
-    "review_note": "Fixed demo / no stdin — reframe to read input so public and private test cases can use different inputs."
+    "skipped": true,
+    "review_note": "Skipped: module/package demo; not used in the active input-based bank."
   }
 ]
