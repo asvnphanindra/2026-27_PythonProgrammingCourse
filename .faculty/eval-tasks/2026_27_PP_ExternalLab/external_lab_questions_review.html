@@ -193,22 +193,22 @@
   <p class="sub">2026-27 · 101 active questions reviewed · Skipped questions excluded · Criteria: technical correctness, clarity, completeness, syllabus alignment, difficulty, feasibility, assessment</p>
 
   <div class="summary-cards">
-    <div class="card approved"><div class="n">88</div><div class="l">Approved</div></div>
-    <div class="card needs"><div class="n">14</div><div class="l">Needs Modification</div></div>
+    <div class="card approved"><div class="n">102</div><div class="l">Approved</div></div>
+    <div class="card needs"><div class="n">0</div><div class="l">Needs Modification</div></div>
     <div class="card rejected"><div class="n">0</div><div class="l">Rejected</div></div>
   </div>
 
   <nav class="tabs" aria-label="Review views">
-    <button type="button" class="tab active" data-view="easy">Easy (30)</button>
-    <button type="button" class="tab" data-view="medium">Medium (40)</button>
-    <button type="button" class="tab" data-view="difficult">Difficult (32)</button>
-    <button type="button" class="tab" data-view="needs">Needs Modification (14)</button>
-    <button type="button" class="tab" data-view="approved">Approved (88)</button>
+    <button type="button" class="tab active" data-view="easy">Easy (35)</button>
+    <button type="button" class="tab" data-view="medium">Medium (39)</button>
+    <button type="button" class="tab" data-view="difficult">Difficult (28)</button>
+    <button type="button" class="tab" data-view="needs">Needs Modification (0)</button>
+    <button type="button" class="tab" data-view="approved">Approved (102)</button>
   </nav>
 
   
 <section class="level-view" id="view-easy" data-view="easy">
-  <p class="view-summary">Easy · 30 questions</p>
+  <p class="view-summary">Easy · 35 questions</p>
   
 <article class="q" data-qid="LAB-004" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
@@ -256,14 +256,14 @@ Birth year: 2006</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-005" data-level="easy" data-status="needs_modification" data-unit="I">
+<article class="q" data-qid="LAB-005" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#2</span>
         <span class="qid">LAB-005</span>
         <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit I</span>
@@ -275,7 +275,7 @@ Birth year: 2006</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two floating-point numbers a and b, computes sum, difference, product and average, and prints the results.</div>
+      <div class="prose">Write a Python program that reads two floating-point numbers a and b, computes sum (a + b), difference (a - b), product (a * b) and average ((a + b) / 2), and prints the results.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -292,26 +292,11 @@ Average: 10.0</pre>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">“Difference” not defined as <code>a - b</code> (vs absolute difference). Ambiguous if <code>a &lt; b</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Preserves intent; removes ambiguity for assessment.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Difference now specified as <code>a - b</code>.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Ambiguity resolved; Easy; objectively assessable.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads two floating-point numbers `a` and `b`, computes sum (`a + b`), difference (`a - b`), product (`a * b`) and average (`(a + b) / 2`), and prints the results.
-
-Input:
-12.5
-7.5
-
-Output:
-Sum: 20.0
-Difference: 5.0
-Product: 93.75
-Average: 10.0</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -448,14 +433,14 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-009" data-level="easy" data-status="needs_modification" data-unit="I">
+<article class="q" data-qid="LAB-009" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#6</span>
         <span class="qid">LAB-009</span>
         <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit I</span>
@@ -467,7 +452,7 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads length and breadth, computes area as length * breadth and perimeter as 2 * (length + breadth), and prints both.</div>
+      <div class="prose">Write a Python program that reads floating-point length and breadth, computes area as length * breadth and perimeter as 2 * (length + breadth), and prints both.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -482,24 +467,11 @@ Perimeter: 16.0</pre>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Task does not state floating-point inputs, but sample expects <code>15.0</code> / <code>16.0</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Completeness for matching float output.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Floating-point inputs now stated.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness fixed; Easy; assessable.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads floating-point `length` and `breadth`, computes area as `length * breadth` and perimeter as `2 * (length + breadth)`, and prints both.
-
-Input:
-5
-3
-
-Output:
-Area: 15.0
-Perimeter: 16.0</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -1553,19 +1525,15 @@ Perimeter: 16.0</pre>
   </div>
 </article>
 
-</section>
 
-<section class="level-view" id="view-medium" data-view="medium">
-  <p class="view-summary">Medium · 40 questions</p>
-  
-<article class="q" data-qid="LAB-022" data-level="medium" data-status="needs_modification" data-unit="II">
+<article class="q" data-qid="LAB-022" data-level="easy" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#31</span>
         <span class="qid">LAB-022</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit II</span>
@@ -1590,25 +1558,196 @@ Perimeter: 16.0</pre>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — positive/negative/zero is Easy, not Medium.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same concept appears as early Unit II; overstated difficulty.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording and sample unchanged.</pre>
-    </section>
     </section>
   </div>
 </article>
 
 
-<article class="q" data-qid="LAB-023" data-level="medium" data-status="approved" data-unit="II">
+<article class="q" data-qid="LAB-026" data-level="easy" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#32</span>
+        <span class="qid">LAB-026</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>Conditional statements</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads an integer age, checks whether the person is eligible to vote (age &gt;= 18), and prints the result.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">20</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Result: Eligible to vote</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-030" data-level="easy" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#33</span>
+        <span class="qid">LAB-030</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>Iterative statements</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads a positive integer N, uses a for loop to print every integer from 1 to N inclusive, and prints one labeled line per number.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">3</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Number: 1
+Number: 2
+Number: 3</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-055" data-level="easy" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#34</span>
+        <span class="qid">LAB-055</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>String manipulation</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads a string, reverses it, and prints the reversed text.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Python</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Reverse: nohtyP</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-067" data-level="easy" data-status="approved" data-unit="III">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#35</span>
+        <span class="qid">LAB-067</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit III</span>
+        <span class="dot">·</span>
+        <span>Lists, tuples and sets</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads two integers a and b, swaps them using a, b = b, a, and prints the values after the swap.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">5
+9</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">After swap: 9 5</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+</section>
+
+<section class="level-view" id="view-medium" data-view="medium">
+  <p class="view-summary">Medium · 39 questions</p>
+  
+<article class="q" data-qid="LAB-023" data-level="medium" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#36</span>
         <span class="qid">LAB-023</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1652,7 +1791,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#33</span>
+        <span class="qnum">#37</span>
         <span class="qid">LAB-024</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1696,7 +1835,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#34</span>
+        <span class="qnum">#38</span>
         <span class="qid">LAB-025</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1734,57 +1873,11 @@ Perimeter: 16.0</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-026" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#35</span>
-        <span class="qid">LAB-026</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>Conditional statements</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads an integer age, checks whether the person is eligible to vote (age &gt;= 18), and prints the result.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">20</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Result: Eligible to vote</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — single <code>if</code> voting check is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Too light for Medium band.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-027" data-level="medium" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#36</span>
+        <span class="qnum">#39</span>
         <span class="qid">LAB-027</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1826,7 +1919,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#37</span>
+        <span class="qnum">#40</span>
         <span class="qid">LAB-028</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1868,7 +1961,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#38</span>
+        <span class="qnum">#41</span>
         <span class="qid">LAB-029</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -1908,59 +2001,11 @@ Perimeter: 16.0</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-030" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#39</span>
-        <span class="qid">LAB-030</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>Iterative statements</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a positive integer N, uses a for loop to print every integer from 1 to N inclusive, and prints one labeled line per number.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">3</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Number: 1
-Number: 2
-Number: 3</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — print 1..N with labels is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated for Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-031" data-level="medium" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#40</span>
+        <span class="qnum">#42</span>
         <span class="qid">LAB-031</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2002,7 +2047,7 @@ Number: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#41</span>
+        <span class="qnum">#43</span>
         <span class="qid">LAB-032</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2044,7 +2089,7 @@ Number: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#42</span>
+        <span class="qnum">#44</span>
         <span class="qid">LAB-033</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2095,7 +2140,7 @@ Number: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#43</span>
+        <span class="qnum">#45</span>
         <span class="qid">LAB-034</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2137,7 +2182,7 @@ Number: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#44</span>
+        <span class="qnum">#46</span>
         <span class="qid">LAB-035</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2182,7 +2227,7 @@ Prime: 7</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#45</span>
+        <span class="qnum">#47</span>
         <span class="qid">LAB-036</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2228,7 +2273,7 @@ Prime: 7</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#46</span>
+        <span class="qnum">#48</span>
         <span class="qid">LAB-037</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2274,7 +2319,7 @@ Average: 20.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#47</span>
+        <span class="qnum">#49</span>
         <span class="qid">LAB-038</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2320,7 +2365,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#48</span>
+        <span class="qnum">#50</span>
         <span class="qid">LAB-039</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2362,7 +2407,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#49</span>
+        <span class="qnum">#51</span>
         <span class="qid">LAB-040</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2404,7 +2449,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#50</span>
+        <span class="qnum">#52</span>
         <span class="qid">LAB-041</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2455,7 +2500,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#51</span>
+        <span class="qnum">#53</span>
         <span class="qid">LAB-042</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2497,7 +2542,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#52</span>
+        <span class="qnum">#54</span>
         <span class="qid">LAB-052</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2542,7 +2587,7 @@ Prefix: Sha</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#53</span>
+        <span class="qnum">#55</span>
         <span class="qid">LAB-053</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2588,7 +2633,7 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#54</span>
+        <span class="qnum">#56</span>
         <span class="qid">LAB-054</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2626,57 +2671,11 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-055" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#55</span>
-        <span class="qid">LAB-055</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>String manipulation</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a string, reverses it, and prints the reversed text.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Python</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Reverse: nohtyP</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — string reverse is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated for Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-056" data-level="medium" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#56</span>
+        <span class="qnum">#57</span>
         <span class="qid">LAB-056</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2714,14 +2713,14 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-058" data-level="medium" data-status="needs_modification" data-unit="II">
+<article class="q" data-qid="LAB-058" data-level="medium" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#57</span>
+        <span class="qnum">#58</span>
         <span class="qid">LAB-058</span>
         <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit II</span>
@@ -2733,7 +2732,7 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a string, counts how many times each character appears while ignoring the space character &#x27; &#x27;, and prints the frequency dictionary. Counting is case-sensitive. Store characters in first-occurrence order.</div>
+      <div class="prose">Write a Python program that reads a string, counts how many times each character appears while ignoring the space character &#x27; &#x27;, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as &lt;character&gt;:&lt;count&gt;.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -2741,26 +2740,7 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
     </section>
     <section class="sec output">
       <div class="sec-label">Output</div>
-      <pre class="sample">Frequency: {&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 3, &#x27;o&#x27;: 2, &#x27;w&#x27;: 1, &#x27;r&#x27;: 1, &#x27;d&#x27;: 1}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Syllabus alignment — Unit II string topic, but required output is a dictionary repr (Unit IV). Also couples assessment to dict formatting.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same intent; stays in Unit II string manipulation; clearer marking.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads a string, counts how many times each character appears while ignoring the space character `&#x27; &#x27;`, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as `&lt;character&gt;:&lt;count&gt;`.
-
-Input:
-hello world
-
-Output:
-h:1
+      <pre class="sample">h:1
 e:1
 l:3
 o:2
@@ -2768,6 +2748,14 @@ w:1
 r:1
 d:1</pre>
     </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Character counts printed line-by-line without dictionary repr.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Unit II alignment and assessment fixed.</div></div>
+      </div>
+      
     </section>
   </div>
 </article>
@@ -2777,7 +2765,7 @@ d:1</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#58</span>
+        <span class="qnum">#59</span>
         <span class="qid">LAB-059</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2820,7 +2808,7 @@ Silent</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#59</span>
+        <span class="qnum">#60</span>
         <span class="qid">LAB-060</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2871,7 +2859,7 @@ Element: 50</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#60</span>
+        <span class="qnum">#61</span>
         <span class="qid">LAB-061</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2919,7 +2907,7 @@ After reverse(): [40, 30, 15, 10]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#61</span>
+        <span class="qnum">#62</span>
         <span class="qid">LAB-062</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -2966,7 +2954,7 @@ Smallest: 5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#62</span>
+        <span class="qnum">#63</span>
         <span class="qid">LAB-063</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -3014,7 +3002,7 @@ Smallest: 5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#63</span>
+        <span class="qnum">#64</span>
         <span class="qid">LAB-065</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -3061,7 +3049,7 @@ CGPA: 8.5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#64</span>
+        <span class="qnum">#65</span>
         <span class="qid">LAB-066</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -3099,53 +3087,6 @@ Unpacked: 2 5</pre>
         <div><strong>Justification</strong><div class="rev-val">Concat/slice/unpack; Medium OK.</div></div>
       </div>
       
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-067" data-level="medium" data-status="needs_modification" data-unit="III">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#65</span>
-        <span class="qid">LAB-067</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit III</span>
-        <span class="dot">·</span>
-        <span>Lists, tuples and sets</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two integers a and b, swaps them using a, b = b, a, and prints the values after the swap.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">5
-9</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">After swap: 9 5</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — unpacking swap is Easy; overlaps Unit I swap.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -3339,14 +3280,14 @@ Values: [1, 3]</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-072" data-level="medium" data-status="needs_modification" data-unit="III">
+<article class="q" data-qid="LAB-072" data-level="medium" data-status="approved" data-unit="III">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#70</span>
         <span class="qid">LAB-072</span>
         <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit III</span>
@@ -3358,7 +3299,7 @@ Values: [1, 3]</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that defines rectangle_area_perimeter(length, breadth) to return area and perimeter, reads length and breadth, calls the function, and prints both results. Area is length * breadth. Perimeter is 2 * (length + breadth).</div>
+      <div class="prose">Write a Python program that defines rectangle_area_perimeter(length, breadth) to return area and perimeter, reads floating-point length and breadth, calls the function, and prints both results. Area is length * breadth. Perimeter is 2 * (length + breadth).</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -3373,15 +3314,195 @@ Perimeter: 16.0</pre>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Completeness — sample shows float outputs; task should state floating-point <code>length</code>/<code>breadth</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Matches expected <code>15.0</code> / <code>16.0</code>.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Floating-point <code>length</code>/<code>breadth</code> now stated.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness fixed; Medium OK.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Add “reads floating-point `length` and `breadth`” to the task; keep formula and sample.</pre>
     </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-080" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#71</span>
+        <span class="qid">LAB-080</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that uses grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly Item not found. The payable amount is price times quantity.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">oil
+2</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Payable: 280</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Exact <code>Item not found</code> message; reclassified Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness and difficulty fixed.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-081" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#72</span>
+        <span class="qid">LAB-081</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that starts with an empty dictionary named phonebook, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using get, remove the second name using pop, and print the final dictionary.  Hint: start with an empty dictionary and add key-value pairs, for example: phonebook = {} name1 = input() number1 = input() name2 = input() number2 = input() phonebook[name1] = number1 phonebook[name2] = number2 Then read new_number and update with phonebook[name1] = new_number.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Anu
+9876500001
+Bala
+9876500002
+9999900001</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
+Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
+Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
+Bala: 9876500002
+Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-084" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#73</span>
+        <span class="qid">LAB-084</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that starts with an empty dictionary named marks, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as Name: &lt;name&gt;, Marks: &lt;marks&gt;.  Hint: start with an empty dictionary and add elements, for example: marks = {} name1 = input() mark1 = int(input()) name2 = input() mark2 = int(input()) name3 = input() mark3 = int(input()) marks[name1] = mark1 marks[name2] = mark2 marks[name3] = mark3</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Anu
+88
+Bala
+72
+Chitra
+95</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Name: Anu, Marks: 88
+Name: Bala, Marks: 72
+Name: Chitra, Marks: 95</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-088" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#74</span>
+        <span class="qid">LAB-088</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that creates this nested dictionary named records:  records = {   101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},   102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},   103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;} }  Read one integer roll number. If that roll number is a key in records, print Student: &lt;inner dictionary&gt;; otherwise print exactly Student: Not found.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">102</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified Medium; full Records dump removed.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty and assessment fixed.</div></div>
+      </div>
+      
     </section>
   </div>
 </article>
@@ -3389,13 +3510,13 @@ Perimeter: 16.0</pre>
 </section>
 
 <section class="level-view" id="view-difficult" data-view="difficult">
-  <p class="view-summary">Difficult · 32 questions</p>
+  <p class="view-summary">Difficult · 28 questions</p>
   
 <article class="q" data-qid="LAB-046" data-level="difficult" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#71</span>
+        <span class="qnum">#75</span>
         <span class="qid">LAB-046</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3440,7 +3561,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#72</span>
+        <span class="qnum">#76</span>
         <span class="qid">LAB-047</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3485,7 +3606,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#73</span>
+        <span class="qnum">#77</span>
         <span class="qid">LAB-048</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3530,7 +3651,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#74</span>
+        <span class="qnum">#78</span>
         <span class="qid">LAB-050</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3576,7 +3697,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#75</span>
+        <span class="qnum">#79</span>
         <span class="qid">LAB-051</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3621,7 +3742,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#76</span>
+        <span class="qnum">#80</span>
         <span class="qid">LAB-073</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3665,7 +3786,7 @@ Keyword discount: 950.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#77</span>
+        <span class="qnum">#81</span>
         <span class="qid">LAB-076</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3707,7 +3828,7 @@ Keyword discount: 950.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#78</span>
+        <span class="qnum">#82</span>
         <span class="qid">LAB-077</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3753,7 +3874,7 @@ Term 4: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#79</span>
+        <span class="qnum">#83</span>
         <span class="qid">LAB-078</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3792,122 +3913,11 @@ Term 4: 3</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-080" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#80</span>
-        <span class="qid">LAB-080</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that uses grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}, reads an item name and a quantity, and prints the payable amount if the item exists, or prints that the item was not found. The payable amount is price times quantity.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">oil
-2</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Payable: 280</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">(1) Difficulty — dictionary lookup is Medium. (2) Completeness — exact “not found” message unspecified.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Completeness + fair difficulty.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that uses `grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}`, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly `Item not found`. The payable amount is price times quantity.
-
-Input:
-oil
-2
-
-Output:
-Payable: 280
-
-(Also reclassify as Medium.)</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-081" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#81</span>
-        <span class="qid">LAB-081</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that starts with an empty dictionary named phonebook, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using get, remove the second name using pop, and print the final dictionary.  Hint: start with an empty dictionary and add key-value pairs, for example: phonebook = {} name1 = input() number1 = input() name2 = input() number2 = input() phonebook[name1] = number1 phonebook[name2] = number2 Then read new_number and update with phonebook[name1] = new_number.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Anu
-9876500001
-Bala
-9876500002
-9999900001</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
-Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
-Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
-Bala: 9876500002
-Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — dictionary methods walkthrough is Medium, not Difficult.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Aligns difficulty with content.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Keep wording/sample.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-082" data-level="difficult" data-status="approved" data-unit="IV">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#82</span>
+        <span class="qnum">#84</span>
         <span class="qid">LAB-082</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -3943,106 +3953,6 @@ not: 1</pre>
         <div><strong>Justification</strong><div class="rev-val">Word frequency; Difficult OK.</div></div>
       </div>
       
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-084" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#83</span>
-        <span class="qid">LAB-084</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that starts with an empty dictionary named marks, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as Name: &lt;name&gt;, Marks: &lt;marks&gt;.  Hint: start with an empty dictionary and add elements, for example: marks = {} name1 = input() mark1 = int(input()) name2 = input() mark2 = int(input()) name3 = input() mark3 = int(input()) marks[name1] = mark1 marks[name2] = mark2 marks[name3] = mark3</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Anu
-88
-Bala
-72
-Chitra
-95</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Name: Anu, Marks: 88
-Name: Bala, Marks: 72
-Name: Chitra, Marks: 95</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — create and iterate a 3-entry dict is Medium.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Difficulty mismatch.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Keep wording/sample.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-088" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#84</span>
-        <span class="qid">LAB-088</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that creates this nested dictionary named records:  records = {   101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},   102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},   103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;} }  Read one integer roll number. First print Records: &lt;records&gt;. Then, if that roll number is a key in records, print Student: &lt;inner dictionary&gt;; otherwise print exactly Student: Not found.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">102</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Records: {101: {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88, &#x27;grade&#x27;: &#x27;A&#x27;}, 102: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}, 103: {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95, &#x27;grade&#x27;: &#x27;A&#x27;}}
-Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">(1) Difficulty — nested-dict lookup is Medium. (2) Assessment — full nested <code>dict</code> repr is brittle (spacing/quotes).</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same nested-dict intent; fairer marking.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Prefer printing lookup only (or fixed fields); keep `Student: ...` / `Student: Not found`, and drop or simplify the full `Records:` dump if portal auto-matches stdout.</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -4701,14 +4611,14 @@ Department: Srinivas manages CSE</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-110" data-level="difficult" data-status="needs_modification" data-unit="V">
+<article class="q" data-qid="LAB-110" data-level="difficult" data-status="approved" data-unit="V">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#100</span>
         <span class="qid">LAB-110</span>
         <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit V</span>
@@ -4720,7 +4630,7 @@ Department: Srinivas manages CSE</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that demonstrates polymorphism with method overriding. Define class Shape with area() returning 0. Define Square with a side whose area() returns side times side. Define Circle with a radius whose area() returns 3.14 * radius * radius. Read the side and radius, create one Square and one Circle, put them in a list in that order, and print each object&#x27;s area as Area: &lt;value&gt;.  side = int(input()) radius = int(input()) shapes = [Square(side), Circle(radius)]</div>
+      <div class="prose">Write a Python program that demonstrates polymorphism with method overriding. Define class Shape with area() returning 0. Define Square with a side whose area() returns side times side. Define Circle with a radius whose area() returns round(3.14 * radius * radius, 2). Read the side and radius, create one Square and one Circle, put them in a list in that order, and print each object&#x27;s area as Area: &lt;value&gt;.  side = int(input()) radius = int(input()) shapes = [Square(side), Circle(radius)]</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -4735,23 +4645,11 @@ Area: 28.26</pre>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Technical correctness / assessment — <code>3.14 * 3 * 3</code> is <code>28.259999999999998</code> in Python, but sample shows <code>28.26</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Sample must match real Python evaluation.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Circle area uses <code>round(..., 2)</code> to match sample <code>28.26</code>.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Float sample now matches Python evaluation.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Prefer requiring rounded area for Circle:
-
-... Circle ... area() returns round(3.14 * radius * radius, 2). ...
-
-Output:
-Area: 16
-Area: 28.26
-
-(Alternatively change the sample to Area: 28.259999999999998.)</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -4846,736 +4744,12 @@ Area: 28.26
 </section>
 
 <section class="level-view" id="view-needs" data-view="needs" hidden>
-  <p class="view-summary">Needs Modification · 14 questions</p>
+  <p class="view-summary">Needs Modification · 0 questions</p>
   
-<article class="q" data-qid="LAB-005" data-level="easy" data-status="needs_modification" data-unit="I">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#2</span>
-        <span class="qid">LAB-005</span>
-        <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit I</span>
-        <span class="dot">·</span>
-        <span>Python fundamentals</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two floating-point numbers a and b, computes sum, difference, product and average, and prints the results.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">12.5
-7.5</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Sum: 20.0
-Difference: 5.0
-Product: 93.75
-Average: 10.0</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">“Difference” not defined as <code>a - b</code> (vs absolute difference). Ambiguous if <code>a &lt; b</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Preserves intent; removes ambiguity for assessment.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads two floating-point numbers `a` and `b`, computes sum (`a + b`), difference (`a - b`), product (`a * b`) and average (`(a + b) / 2`), and prints the results.
-
-Input:
-12.5
-7.5
-
-Output:
-Sum: 20.0
-Difference: 5.0
-Product: 93.75
-Average: 10.0</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-009" data-level="easy" data-status="needs_modification" data-unit="I">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#6</span>
-        <span class="qid">LAB-009</span>
-        <span class="badge level easy">Easy</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit I</span>
-        <span class="dot">·</span>
-        <span>Python fundamentals</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads length and breadth, computes area as length * breadth and perimeter as 2 * (length + breadth), and prints both.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">5
-3</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Area: 15.0
-Perimeter: 16.0</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Task does not state floating-point inputs, but sample expects <code>15.0</code> / <code>16.0</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Completeness for matching float output.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads floating-point `length` and `breadth`, computes area as `length * breadth` and perimeter as `2 * (length + breadth)`, and prints both.
-
-Input:
-5
-3
-
-Output:
-Area: 15.0
-Perimeter: 16.0</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-022" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#31</span>
-        <span class="qid">LAB-022</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>Conditional statements</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads an integer n, classifies it as positive, negative or zero, and prints The number &lt;n&gt; is positive., The number &lt;n&gt; is negative., or The number &lt;n&gt; is zero.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">7</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">The number 7 is positive.</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — positive/negative/zero is Easy, not Medium.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same concept appears as early Unit II; overstated difficulty.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording and sample unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-026" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#35</span>
-        <span class="qid">LAB-026</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>Conditional statements</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads an integer age, checks whether the person is eligible to vote (age &gt;= 18), and prints the result.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">20</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Result: Eligible to vote</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — single <code>if</code> voting check is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Too light for Medium band.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-030" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#39</span>
-        <span class="qid">LAB-030</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>Iterative statements</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a positive integer N, uses a for loop to print every integer from 1 to N inclusive, and prints one labeled line per number.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">3</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Number: 1
-Number: 2
-Number: 3</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — print 1..N with labels is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated for Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-055" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#55</span>
-        <span class="qid">LAB-055</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>String manipulation</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a string, reverses it, and prints the reversed text.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Python</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Reverse: nohtyP</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — string reverse is Easy.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated for Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-058" data-level="medium" data-status="needs_modification" data-unit="II">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#57</span>
-        <span class="qid">LAB-058</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit II</span>
-        <span class="dot">·</span>
-        <span>String manipulation</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads a string, counts how many times each character appears while ignoring the space character &#x27; &#x27;, and prints the frequency dictionary. Counting is case-sensitive. Store characters in first-occurrence order.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">hello world</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Frequency: {&#x27;h&#x27;: 1, &#x27;e&#x27;: 1, &#x27;l&#x27;: 3, &#x27;o&#x27;: 2, &#x27;w&#x27;: 1, &#x27;r&#x27;: 1, &#x27;d&#x27;: 1}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Syllabus alignment — Unit II string topic, but required output is a dictionary repr (Unit IV). Also couples assessment to dict formatting.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same intent; stays in Unit II string manipulation; clearer marking.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads a string, counts how many times each character appears while ignoring the space character `&#x27; &#x27;`, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as `&lt;character&gt;:&lt;count&gt;`.
-
-Input:
-hello world
-
-Output:
-h:1
-e:1
-l:3
-o:2
-w:1
-r:1
-d:1</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-067" data-level="medium" data-status="needs_modification" data-unit="III">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#65</span>
-        <span class="qid">LAB-067</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit III</span>
-        <span class="dot">·</span>
-        <span>Lists, tuples and sets</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads two integers a and b, swaps them using a, b = b, a, and prints the values after the swap.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">5
-9</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">After swap: 9 5</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — unpacking swap is Easy; overlaps Unit I swap.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Overstated Medium.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Easy. Keep wording unchanged.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-072" data-level="medium" data-status="needs_modification" data-unit="III">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#70</span>
-        <span class="qid">LAB-072</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit III</span>
-        <span class="dot">·</span>
-        <span>Functions and recursion</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that defines rectangle_area_perimeter(length, breadth) to return area and perimeter, reads length and breadth, calls the function, and prints both results. Area is length * breadth. Perimeter is 2 * (length + breadth).</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">5
-3</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Area: 15.0
-Perimeter: 16.0</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Completeness — sample shows float outputs; task should state floating-point <code>length</code>/<code>breadth</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Matches expected <code>15.0</code> / <code>16.0</code>.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Add “reads floating-point `length` and `breadth`” to the task; keep formula and sample.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-080" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#80</span>
-        <span class="qid">LAB-080</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that uses grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}, reads an item name and a quantity, and prints the payable amount if the item exists, or prints that the item was not found. The payable amount is price times quantity.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">oil
-2</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Payable: 280</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">(1) Difficulty — dictionary lookup is Medium. (2) Completeness — exact “not found” message unspecified.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Completeness + fair difficulty.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that uses `grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}`, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly `Item not found`. The payable amount is price times quantity.
-
-Input:
-oil
-2
-
-Output:
-Payable: 280
-
-(Also reclassify as Medium.)</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-081" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#81</span>
-        <span class="qid">LAB-081</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that starts with an empty dictionary named phonebook, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using get, remove the second name using pop, and print the final dictionary.  Hint: start with an empty dictionary and add key-value pairs, for example: phonebook = {} name1 = input() number1 = input() name2 = input() number2 = input() phonebook[name1] = number1 phonebook[name2] = number2 Then read new_number and update with phonebook[name1] = new_number.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Anu
-9876500001
-Bala
-9876500002
-9999900001</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
-Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
-Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
-Bala: 9876500002
-Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — dictionary methods walkthrough is Medium, not Difficult.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Aligns difficulty with content.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Keep wording/sample.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-084" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#83</span>
-        <span class="qid">LAB-084</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that starts with an empty dictionary named marks, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as Name: &lt;name&gt;, Marks: &lt;marks&gt;.  Hint: start with an empty dictionary and add elements, for example: marks = {} name1 = input() mark1 = int(input()) name2 = input() mark2 = int(input()) name3 = input() mark3 = int(input()) marks[name1] = mark1 marks[name2] = mark2 marks[name3] = mark3</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Anu
-88
-Bala
-72
-Chitra
-95</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Name: Anu, Marks: 88
-Name: Bala, Marks: 72
-Name: Chitra, Marks: 95</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Difficulty — create and iterate a 3-entry dict is Medium.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Difficulty mismatch.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Keep wording/sample.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-088" data-level="difficult" data-status="needs_modification" data-unit="IV">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#84</span>
-        <span class="qid">LAB-088</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit IV</span>
-        <span class="dot">·</span>
-        <span>Dictionaries and comprehensions</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that creates this nested dictionary named records:  records = {   101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},   102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},   103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;} }  Read one integer roll number. First print Records: &lt;records&gt;. Then, if that roll number is a key in records, print Student: &lt;inner dictionary&gt;; otherwise print exactly Student: Not found.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">102</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Records: {101: {&#x27;name&#x27;: &#x27;Anu&#x27;, &#x27;marks&#x27;: 88, &#x27;grade&#x27;: &#x27;A&#x27;}, 102: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}, 103: {&#x27;name&#x27;: &#x27;Chitra&#x27;, &#x27;marks&#x27;: 95, &#x27;grade&#x27;: &#x27;A&#x27;}}
-Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">(1) Difficulty — nested-dict lookup is Medium. (2) Assessment — full nested <code>dict</code> repr is brittle (spacing/quotes).</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same nested-dict intent; fairer marking.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Reclassify as Medium. Prefer printing lookup only (or fixed fields); keep `Student: ...` / `Student: Not found`, and drop or simplify the full `Records:` dump if portal auto-matches stdout.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-110" data-level="difficult" data-status="needs_modification" data-unit="V">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#100</span>
-        <span class="qid">LAB-110</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit V</span>
-        <span class="dot">·</span>
-        <span>Object-oriented programming</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that demonstrates polymorphism with method overriding. Define class Shape with area() returning 0. Define Square with a side whose area() returns side times side. Define Circle with a radius whose area() returns 3.14 * radius * radius. Read the side and radius, create one Square and one Circle, put them in a list in that order, and print each object&#x27;s area as Area: &lt;value&gt;.  side = int(input()) radius = int(input()) shapes = [Square(side), Circle(radius)]</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">4
-3</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Area: 16
-Area: 28.26</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Technical correctness / assessment — <code>3.14 * 3 * 3</code> is <code>28.259999999999998</code> in Python, but sample shows <code>28.26</code>.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Sample must match real Python evaluation.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Prefer requiring rounded area for Circle:
-
-... Circle ... area() returns round(3.14 * radius * radius, 2). ...
-
-Output:
-Area: 16
-Area: 28.26
-
-(Alternatively change the sample to Area: 28.259999999999998.)</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
 </section>
 
 <section class="level-view" id="view-approved" data-view="approved" hidden>
-  <p class="view-summary">Approved · 88 questions</p>
+  <p class="view-summary">Approved · 102 questions</p>
   
 <article class="q" data-qid="LAB-004" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
@@ -5616,6 +4790,52 @@ Birth year: 2006</pre>
         <div><strong>Status</strong><div class="rev-val">Approved</div></div>
         <div><strong>Identified issues</strong><div class="rev-val">None material.</div></div>
         <div><strong>Justification</strong><div class="rev-val">Clear I/O; Unit I; Easy; objectively checkable.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-005" data-level="easy" data-status="approved" data-unit="I">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#2</span>
+        <span class="qid">LAB-005</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit I</span>
+        <span class="dot">·</span>
+        <span>Python fundamentals</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads two floating-point numbers a and b, computes sum (a + b), difference (a - b), product (a * b) and average ((a + b) / 2), and prints the results.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">12.5
+7.5</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Sum: 20.0
+Difference: 5.0
+Product: 93.75
+Average: 10.0</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Difference now specified as <code>a - b</code>.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Ambiguity resolved; Easy; objectively assessable.</div></div>
       </div>
       
     </section>
@@ -5747,6 +4967,50 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
         <div><strong>Status</strong><div class="rev-val">Approved</div></div>
         <div><strong>Identified issues</strong><div class="rev-val">None.</div></div>
         <div><strong>Justification</strong><div class="rev-val">Classic Unit I swap; sample I/O sufficient.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-009" data-level="easy" data-status="approved" data-unit="I">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#6</span>
+        <span class="qid">LAB-009</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit I</span>
+        <span class="dot">·</span>
+        <span>Python fundamentals</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads floating-point length and breadth, computes area as length * breadth and perimeter as 2 * (length + breadth), and prints both.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">5
+3</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Area: 15.0
+Perimeter: 16.0</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Floating-point inputs now stated.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness fixed; Easy; assessable.</div></div>
       </div>
       
     </section>
@@ -6803,11 +6067,224 @@ Perimeter: 16.0</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-023" data-level="medium" data-status="approved" data-unit="II">
+<article class="q" data-qid="LAB-022" data-level="easy" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#31</span>
+        <span class="qid">LAB-022</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>Conditional statements</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads an integer n, classifies it as positive, negative or zero, and prints The number &lt;n&gt; is positive., The number &lt;n&gt; is negative., or The number &lt;n&gt; is zero.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">7</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">The number 7 is positive.</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-026" data-level="easy" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#32</span>
+        <span class="qid">LAB-026</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>Conditional statements</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads an integer age, checks whether the person is eligible to vote (age &gt;= 18), and prints the result.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">20</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Result: Eligible to vote</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-030" data-level="easy" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#33</span>
+        <span class="qid">LAB-030</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>Iterative statements</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads a positive integer N, uses a for loop to print every integer from 1 to N inclusive, and prints one labeled line per number.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">3</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Number: 1
+Number: 2
+Number: 3</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-055" data-level="easy" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#34</span>
+        <span class="qid">LAB-055</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>String manipulation</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads a string, reverses it, and prints the reversed text.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Python</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Reverse: nohtyP</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-067" data-level="easy" data-status="approved" data-unit="III">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#35</span>
+        <span class="qid">LAB-067</span>
+        <span class="badge level easy">Easy</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit III</span>
+        <span class="dot">·</span>
+        <span>Lists, tuples and sets</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads two integers a and b, swaps them using a, b = b, a, and prints the values after the swap.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">5
+9</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">After swap: 9 5</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Easy.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-023" data-level="medium" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#36</span>
         <span class="qid">LAB-023</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -6851,7 +6328,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#33</span>
+        <span class="qnum">#37</span>
         <span class="qid">LAB-024</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -6895,7 +6372,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#34</span>
+        <span class="qnum">#38</span>
         <span class="qid">LAB-025</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -6937,7 +6414,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#36</span>
+        <span class="qnum">#39</span>
         <span class="qid">LAB-027</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -6979,7 +6456,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#37</span>
+        <span class="qnum">#40</span>
         <span class="qid">LAB-028</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7021,7 +6498,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#38</span>
+        <span class="qnum">#41</span>
         <span class="qid">LAB-029</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7065,7 +6542,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#40</span>
+        <span class="qnum">#42</span>
         <span class="qid">LAB-031</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7107,7 +6584,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#41</span>
+        <span class="qnum">#43</span>
         <span class="qid">LAB-032</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7149,7 +6626,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#42</span>
+        <span class="qnum">#44</span>
         <span class="qid">LAB-033</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7200,7 +6677,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#43</span>
+        <span class="qnum">#45</span>
         <span class="qid">LAB-034</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7242,7 +6719,7 @@ Perimeter: 16.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#44</span>
+        <span class="qnum">#46</span>
         <span class="qid">LAB-035</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7287,7 +6764,7 @@ Prime: 7</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#45</span>
+        <span class="qnum">#47</span>
         <span class="qid">LAB-036</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7333,7 +6810,7 @@ Prime: 7</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#46</span>
+        <span class="qnum">#48</span>
         <span class="qid">LAB-037</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7379,7 +6856,7 @@ Average: 20.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#47</span>
+        <span class="qnum">#49</span>
         <span class="qid">LAB-038</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7425,7 +6902,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#48</span>
+        <span class="qnum">#50</span>
         <span class="qid">LAB-039</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7467,7 +6944,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#49</span>
+        <span class="qnum">#51</span>
         <span class="qid">LAB-040</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7509,7 +6986,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#50</span>
+        <span class="qnum">#52</span>
         <span class="qid">LAB-041</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7560,7 +7037,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#51</span>
+        <span class="qnum">#53</span>
         <span class="qid">LAB-042</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7602,7 +7079,7 @@ Term 5: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#52</span>
+        <span class="qnum">#54</span>
         <span class="qid">LAB-052</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7647,7 +7124,7 @@ Prefix: Sha</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#53</span>
+        <span class="qnum">#55</span>
         <span class="qid">LAB-053</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7693,7 +7170,7 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#54</span>
+        <span class="qnum">#56</span>
         <span class="qid">LAB-054</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7735,7 +7212,7 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#56</span>
+        <span class="qnum">#57</span>
         <span class="qid">LAB-056</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7773,11 +7250,59 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-059" data-level="medium" data-status="approved" data-unit="II">
+<article class="q" data-qid="LAB-058" data-level="medium" data-status="approved" data-unit="II">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#58</span>
+        <span class="qid">LAB-058</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit II</span>
+        <span class="dot">·</span>
+        <span>String manipulation</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads a string, counts how many times each character appears while ignoring the space character &#x27; &#x27;, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as &lt;character&gt;:&lt;count&gt;.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">hello world</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">h:1
+e:1
+l:3
+o:2
+w:1
+r:1
+d:1</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Character counts printed line-by-line without dictionary repr.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Unit II alignment and assessment fixed.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-059" data-level="medium" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#59</span>
         <span class="qid">LAB-059</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7820,7 +7345,7 @@ Silent</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#59</span>
+        <span class="qnum">#60</span>
         <span class="qid">LAB-060</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7871,7 +7396,7 @@ Element: 50</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#60</span>
+        <span class="qnum">#61</span>
         <span class="qid">LAB-061</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7919,7 +7444,7 @@ After reverse(): [40, 30, 15, 10]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#61</span>
+        <span class="qnum">#62</span>
         <span class="qid">LAB-062</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -7966,7 +7491,7 @@ Smallest: 5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#62</span>
+        <span class="qnum">#63</span>
         <span class="qid">LAB-063</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -8014,7 +7539,7 @@ Smallest: 5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#63</span>
+        <span class="qnum">#64</span>
         <span class="qid">LAB-065</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -8061,7 +7586,7 @@ CGPA: 8.5</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#64</span>
+        <span class="qnum">#65</span>
         <span class="qid">LAB-066</span>
         <span class="badge level medium">Medium</span>
         <span class="badge status approved">Approved</span>
@@ -8292,11 +7817,239 @@ Values: [1, 3]</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-046" data-level="difficult" data-status="approved" data-unit="II">
+<article class="q" data-qid="LAB-072" data-level="medium" data-status="approved" data-unit="III">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#70</span>
+        <span class="qid">LAB-072</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit III</span>
+        <span class="dot">·</span>
+        <span>Functions and recursion</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that defines rectangle_area_perimeter(length, breadth) to return area and perimeter, reads floating-point length and breadth, calls the function, and prints both results. Area is length * breadth. Perimeter is 2 * (length + breadth).</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">5
+3</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Area: 15.0
+Perimeter: 16.0</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Floating-point <code>length</code>/<code>breadth</code> now stated.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness fixed; Medium OK.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-080" data-level="medium" data-status="approved" data-unit="IV">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#71</span>
+        <span class="qid">LAB-080</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that uses grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly Item not found. The payable amount is price times quantity.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">oil
+2</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Payable: 280</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Exact <code>Item not found</code> message; reclassified Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Completeness and difficulty fixed.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-081" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#72</span>
+        <span class="qid">LAB-081</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that starts with an empty dictionary named phonebook, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name&#x27;s number using get, remove the second name using pop, and print the final dictionary.  Hint: start with an empty dictionary and add key-value pairs, for example: phonebook = {} name1 = input() number1 = input() name2 = input() number2 = input() phonebook[name1] = number1 phonebook[name2] = number2 Then read new_number and update with phonebook[name1] = new_number.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Anu
+9876500001
+Bala
+9876500002
+9999900001</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Keys: [&#x27;Anu&#x27;, &#x27;Bala&#x27;]
+Values: [&#x27;9999900001&#x27;, &#x27;9876500002&#x27;]
+Items: [(&#x27;Anu&#x27;, &#x27;9999900001&#x27;), (&#x27;Bala&#x27;, &#x27;9876500002&#x27;)]
+Bala: 9876500002
+Phonebook: {&#x27;Anu&#x27;: &#x27;9999900001&#x27;}</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-084" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#73</span>
+        <span class="qid">LAB-084</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that starts with an empty dictionary named marks, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as Name: &lt;name&gt;, Marks: &lt;marks&gt;.  Hint: start with an empty dictionary and add elements, for example: marks = {} name1 = input() mark1 = int(input()) name2 = input() mark2 = int(input()) name3 = input() mark3 = int(input()) marks[name1] = mark1 marks[name2] = mark2 marks[name3] = mark3</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Anu
+88
+Bala
+72
+Chitra
+95</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Name: Anu, Marks: 88
+Name: Bala, Marks: 72
+Name: Chitra, Marks: 95</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified as Medium.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty now appropriate.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-088" data-level="medium" data-status="approved" data-unit="IV">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#74</span>
+        <span class="qid">LAB-088</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit IV</span>
+        <span class="dot">·</span>
+        <span>Dictionaries and comprehensions</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that creates this nested dictionary named records:  records = {   101: {&quot;name&quot;: &quot;Anu&quot;, &quot;marks&quot;: 88, &quot;grade&quot;: &quot;A&quot;},   102: {&quot;name&quot;: &quot;Bala&quot;, &quot;marks&quot;: 72, &quot;grade&quot;: &quot;B&quot;},   103: {&quot;name&quot;: &quot;Chitra&quot;, &quot;marks&quot;: 95, &quot;grade&quot;: &quot;A&quot;} }  Read one integer roll number. If that roll number is a key in records, print Student: &lt;inner dictionary&gt;; otherwise print exactly Student: Not found.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">102</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Reclassified Medium; full Records dump removed.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Difficulty and assessment fixed.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-046" data-level="difficult" data-status="approved" data-unit="II">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#75</span>
         <span class="qid">LAB-046</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8341,7 +8094,7 @@ Values: [1, 3]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#72</span>
+        <span class="qnum">#76</span>
         <span class="qid">LAB-047</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8386,7 +8139,7 @@ Values: [1, 3]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#73</span>
+        <span class="qnum">#77</span>
         <span class="qid">LAB-048</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8431,7 +8184,7 @@ Values: [1, 3]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#74</span>
+        <span class="qnum">#78</span>
         <span class="qid">LAB-050</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8477,7 +8230,7 @@ Values: [1, 3]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#75</span>
+        <span class="qnum">#79</span>
         <span class="qid">LAB-051</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8522,7 +8275,7 @@ Values: [1, 3]</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#76</span>
+        <span class="qnum">#80</span>
         <span class="qid">LAB-073</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8566,7 +8319,7 @@ Keyword discount: 950.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#77</span>
+        <span class="qnum">#81</span>
         <span class="qid">LAB-076</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8608,7 +8361,7 @@ Keyword discount: 950.0</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#78</span>
+        <span class="qnum">#82</span>
         <span class="qid">LAB-077</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8654,7 +8407,7 @@ Term 4: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#79</span>
+        <span class="qnum">#83</span>
         <span class="qid">LAB-078</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -8697,7 +8450,7 @@ Term 4: 3</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#82</span>
+        <span class="qnum">#84</span>
         <span class="qid">LAB-082</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -9384,6 +9137,50 @@ Department: Srinivas manages CSE</pre>
         <div><strong>Status</strong><div class="rev-val">Approved</div></div>
         <div><strong>Identified issues</strong><div class="rev-val">None. Multilevel inheritance as a separate question.</div></div>
         <div><strong>Justification</strong><div class="rev-val">Single concept; Difficult OK; feasible and objectively assessable.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-110" data-level="difficult" data-status="approved" data-unit="V">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#100</span>
+        <span class="qid">LAB-110</span>
+        <span class="badge level difficult">Difficult</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit V</span>
+        <span class="dot">·</span>
+        <span>Object-oriented programming</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that demonstrates polymorphism with method overriding. Define class Shape with area() returning 0. Define Square with a side whose area() returns side times side. Define Circle with a radius whose area() returns round(3.14 * radius * radius, 2). Read the side and radius, create one Square and one Circle, put them in a list in that order, and print each object&#x27;s area as Area: &lt;value&gt;.  side = int(input()) radius = int(input()) shapes = [Square(side), Circle(radius)]</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">4
+3</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Area: 16
+Area: 28.26</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Circle area uses <code>round(..., 2)</code> to match sample <code>28.26</code>.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Float sample now matches Python evaluation.</div></div>
       </div>
       
     </section>

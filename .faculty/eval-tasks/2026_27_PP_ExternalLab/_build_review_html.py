@@ -20,21 +20,10 @@ REVIEWS = {
         "justification": "Clear I/O; Unit I; Easy; objectively checkable.",
     },
     "LAB-005": {
-        "status": "needs_modification",
-        "issues": "“Difference” not defined as `a - b` (vs absolute difference). Ambiguous if `a < b`.",
-        "revised": """Task:
-Write a Python program that reads two floating-point numbers `a` and `b`, computes sum (`a + b`), difference (`a - b`), product (`a * b`) and average (`(a + b) / 2`), and prints the results.
-
-Input:
-12.5
-7.5
-
-Output:
-Sum: 20.0
-Difference: 5.0
-Product: 93.75
-Average: 10.0""",
-        "justification": "Preserves intent; removes ambiguity for assessment.",
+        "status": "approved",
+        "issues": "None. Difference now specified as `a - b`.",
+        "revised": None,
+        "justification": "Ambiguity resolved; Easy; objectively assessable.",
     },
     "LAB-006": {
         "status": "approved",
@@ -55,19 +44,10 @@ Average: 10.0""",
         "justification": "Classic Unit I swap; sample I/O sufficient.",
     },
     "LAB-009": {
-        "status": "needs_modification",
-        "issues": "Task does not state floating-point inputs, but sample expects `15.0` / `16.0`.",
-        "revised": """Task:
-Write a Python program that reads floating-point `length` and `breadth`, computes area as `length * breadth` and perimeter as `2 * (length + breadth)`, and prints both.
-
-Input:
-5
-3
-
-Output:
-Area: 15.0
-Perimeter: 16.0""",
-        "justification": "Completeness for matching float output.",
+        "status": "approved",
+        "issues": "None. Floating-point inputs now stated.",
+        "revised": None,
+        "justification": "Completeness fixed; Easy; assessable.",
     },
     "LAB-010": {
         "status": "approved",
@@ -214,10 +194,10 @@ Perimeter: 16.0""",
         "justification": "Absolute difference; Easy.",
     },
     "LAB-022": {
-        "status": "needs_modification",
-        "issues": "Difficulty — positive/negative/zero is Easy, not Medium.",
-        "revised": "Reclassify as Easy. Keep wording and sample unchanged.",
-        "justification": "Same concept appears as early Unit II; overstated difficulty.",
+        "status": "approved",
+        "issues": "None. Reclassified as Easy.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-023": {
         "status": "approved",
@@ -238,10 +218,10 @@ Perimeter: 16.0""",
         "justification": "Leap-year rule fully stated; Medium OK.",
     },
     "LAB-026": {
-        "status": "needs_modification",
-        "issues": "Difficulty — single `if` voting check is Easy.",
-        "revised": "Reclassify as Easy. Keep wording unchanged.",
-        "justification": "Too light for Medium band.",
+        "status": "approved",
+        "issues": "None. Reclassified as Easy.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-027": {
         "status": "approved",
@@ -262,10 +242,10 @@ Perimeter: 16.0""",
         "justification": "Validity rule complete; Medium OK.",
     },
     "LAB-030": {
-        "status": "needs_modification",
-        "issues": "Difficulty — print 1..N with labels is Easy.",
-        "revised": "Reclassify as Easy. Keep wording unchanged.",
-        "justification": "Overstated for Medium.",
+        "status": "approved",
+        "issues": "None. Reclassified as Easy.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-031": {
         "status": "approved",
@@ -358,10 +338,10 @@ Perimeter: 16.0""",
         "justification": "String palindrome; Medium OK.",
     },
     "LAB-055": {
-        "status": "needs_modification",
-        "issues": "Difficulty — string reverse is Easy.",
-        "revised": "Reclassify as Easy. Keep wording unchanged.",
-        "justification": "Overstated for Medium.",
+        "status": "approved",
+        "issues": "None. Reclassified as Easy.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-056": {
         "status": "approved",
@@ -370,23 +350,10 @@ Perimeter: 16.0""",
         "justification": "Counts match sample; Medium OK.",
     },
     "LAB-058": {
-        "status": "needs_modification",
-        "issues": "Syllabus alignment — Unit II string topic, but required output is a dictionary repr (Unit IV). Also couples assessment to dict formatting.",
-        "revised": """Task:
-Write a Python program that reads a string, counts how many times each character appears while ignoring the space character `' '`, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as `<character>:<count>`.
-
-Input:
-hello world
-
-Output:
-h:1
-e:1
-l:3
-o:2
-w:1
-r:1
-d:1""",
-        "justification": "Same intent; stays in Unit II string manipulation; clearer marking.",
+        "status": "approved",
+        "issues": "None. Character counts printed line-by-line without dictionary repr.",
+        "revised": None,
+        "justification": "Unit II alignment and assessment fixed.",
     },
     "LAB-059": {
         "status": "approved",
@@ -431,10 +398,10 @@ d:1""",
         "justification": "Concat/slice/unpack; Medium OK.",
     },
     "LAB-067": {
-        "status": "needs_modification",
-        "issues": "Difficulty — unpacking swap is Easy; overlaps Unit I swap.",
-        "revised": "Reclassify as Easy. Keep wording unchanged.",
-        "justification": "Overstated Medium.",
+        "status": "approved",
+        "issues": "None. Reclassified as Easy.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-068": {
         "status": "approved",
@@ -461,10 +428,10 @@ d:1""",
         "justification": "Unique via set; Medium OK.",
     },
     "LAB-072": {
-        "status": "needs_modification",
-        "issues": "Completeness — sample shows float outputs; task should state floating-point `length`/`breadth`.",
-        "revised": "Add “reads floating-point `length` and `breadth`” to the task; keep formula and sample.",
-        "justification": "Matches expected `15.0` / `16.0`.",
+        "status": "approved",
+        "issues": "None. Floating-point `length`/`breadth` now stated.",
+        "revised": None,
+        "justification": "Completeness fixed; Medium OK.",
     },
     "LAB-046": {
         "status": "approved",
@@ -521,26 +488,16 @@ d:1""",
         "justification": "Recursive GCD; Difficult OK.",
     },
     "LAB-080": {
-        "status": "needs_modification",
-        "issues": "(1) Difficulty — dictionary lookup is Medium. (2) Completeness — exact “not found” message unspecified.",
-        "revised": """Task:
-Write a Python program that uses `grocery = {"rice": 60, "oil": 140, "sugar": 45}`, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly `Item not found`. The payable amount is price times quantity.
-
-Input:
-oil
-2
-
-Output:
-Payable: 280
-
-(Also reclassify as Medium.)""",
-        "justification": "Completeness + fair difficulty.",
+        "status": "approved",
+        "issues": "None. Exact `Item not found` message; reclassified Medium.",
+        "revised": None,
+        "justification": "Completeness and difficulty fixed.",
     },
     "LAB-081": {
-        "status": "needs_modification",
-        "issues": "Difficulty — dictionary methods walkthrough is Medium, not Difficult.",
-        "revised": "Reclassify as Medium. Keep wording/sample.",
-        "justification": "Aligns difficulty with content.",
+        "status": "approved",
+        "issues": "None. Reclassified as Medium.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-082": {
         "status": "approved",
@@ -549,16 +506,16 @@ Payable: 280
         "justification": "Word frequency; Difficult OK.",
     },
     "LAB-084": {
-        "status": "needs_modification",
-        "issues": "Difficulty — create and iterate a 3-entry dict is Medium.",
-        "revised": "Reclassify as Medium. Keep wording/sample.",
-        "justification": "Difficulty mismatch.",
+        "status": "approved",
+        "issues": "None. Reclassified as Medium.",
+        "revised": None,
+        "justification": "Difficulty now appropriate.",
     },
     "LAB-088": {
-        "status": "needs_modification",
-        "issues": "(1) Difficulty — nested-dict lookup is Medium. (2) Assessment — full nested `dict` repr is brittle (spacing/quotes).",
-        "revised": "Reclassify as Medium. Prefer printing lookup only (or fixed fields); keep `Student: ...` / `Student: Not found`, and drop or simplify the full `Records:` dump if portal auto-matches stdout.",
-        "justification": "Same nested-dict intent; fairer marking.",
+        "status": "approved",
+        "issues": "None. Reclassified Medium; full Records dump removed.",
+        "revised": None,
+        "justification": "Difficulty and assessment fixed.",
     },
     "LAB-095": {
         "status": "approved",
@@ -651,18 +608,10 @@ Payable: 280
         "justification": "Single concept; Difficult OK; feasible and objectively assessable.",
     },
     "LAB-110": {
-        "status": "needs_modification",
-        "issues": "Technical correctness / assessment — `3.14 * 3 * 3` is `28.259999999999998` in Python, but sample shows `28.26`.",
-        "revised": """Prefer requiring rounded area for Circle:
-
-... Circle ... area() returns round(3.14 * radius * radius, 2). ...
-
-Output:
-Area: 16
-Area: 28.26
-
-(Alternatively change the sample to Area: 28.259999999999998.)""",
-        "justification": "Sample must match real Python evaluation.",
+        "status": "approved",
+        "issues": "None. Circle area uses `round(..., 2)` to match sample `28.26`.",
+        "revised": None,
+        "justification": "Float sample now matches Python evaluation.",
     },
     "LAB-111": {
         "status": "approved",
