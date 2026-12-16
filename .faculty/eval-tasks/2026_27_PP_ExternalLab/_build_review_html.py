@@ -443,34 +443,16 @@ d:1""",
         "justification": "List→tuple then max/min; Medium OK.",
     },
     "LAB-069": {
-        "status": "needs_modification",
-        "issues": "Assessment — sample shows one set order, but set display order is not stable; “order does not matter” conflicts with exact sample matching.",
-        "revised": """Task:
-Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`. Print each result as a sorted list of elements.
-
-Input:
-PY101
-MA102
-CS103
-MA102
-CS103
-EN104
-
-Output:
-Union: ['CS103', 'EN104', 'MA102', 'PY101']
-Intersection: ['CS103', 'MA102']
-Difference: ['PY101']""",
-        "justification": "Objective marking without changing set concepts.",
+        "status": "approved",
+        "issues": "None. Output now uses sorted lists with an explicit conversion hint.",
+        "revised": None,
+        "justification": "Set operations unchanged; sorted-list printing makes assessment objective.",
     },
     "LAB-070": {
-        "status": "needs_modification",
-        "issues": "Assessment — `Values: {1, 3}` order can vary.",
-        "revised": """Keep the same set operations. Change the final print to a sorted list:
-
-Values: [1, 3]
-
-(Keep `Contains 3: True` unchanged.)""",
-        "justification": "Same set operations; objective output.",
+        "status": "approved",
+        "issues": "None. Final values printed via sorted list with an explicit conversion hint.",
+        "revised": None,
+        "justification": "Same set operations; stable printable output for marking.",
     },
     "LAB-071": {
         "status": "approved",
@@ -657,10 +639,16 @@ Payable: 280
         "justification": "Single inheritance; Difficult OK.",
     },
     "LAB-108": {
-        "status": "needs_modification",
-        "issues": "Practical feasibility — two full inheritance demos (multiple + multilevel) in one question is heavy for typical lab exam time.",
-        "revised": "Keep one of the two demos (multiple inheritance or multilevel), with the same I/O style for the chosen part. If both concepts must be tested, split into two questions.",
-        "justification": "Preserves OOP inheritance intent; improves time feasibility and clearer marking.",
+        "status": "approved",
+        "issues": "None. Now covers multiple inheritance only (split from former combined question).",
+        "revised": None,
+        "justification": "Single concept; Difficult OK; feasible and objectively assessable.",
+    },
+    "LAB-108B": {
+        "status": "approved",
+        "issues": "None. Multilevel inheritance as a separate question.",
+        "revised": None,
+        "justification": "Single concept; Difficult OK; feasible and objectively assessable.",
     },
     "LAB-110": {
         "status": "needs_modification",

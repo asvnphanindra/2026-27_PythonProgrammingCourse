@@ -566,9 +566,9 @@
     </button>
   </div>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · 101 active · Easy 30 · Medium 40 · Difficult 31 · Skipped 20 · Needs input 0 · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <p class="sub">2026-27 · 102 active · Easy 30 · Medium 40 · Difficult 32 · Skipped 20 · Needs input 0 · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
-    <button type="button" class="tab active" data-view="easy">Easy (30)</button><button type="button" class="tab" data-view="medium">Medium (40)</button><button type="button" class="tab" data-view="difficult">Difficult (31)</button><button type="button" class="tab tab-needs" data-view="needs-input">Needs input (0)</button><button type="button" class="tab tab-skipped" data-view="skipped">Skipped (20)</button><button type="button" class="tab tab-marked" data-view="marked"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span>Marked (<span id="marked-count">0</span>)</span></button>
+    <button type="button" class="tab active" data-view="easy">Easy (30)</button><button type="button" class="tab" data-view="medium">Medium (40)</button><button type="button" class="tab" data-view="difficult">Difficult (32)</button><button type="button" class="tab tab-needs" data-view="needs-input">Needs input (0)</button><button type="button" class="tab tab-skipped" data-view="skipped">Skipped (20)</button><button type="button" class="tab tab-marked" data-view="marked"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span>Marked (<span id="marked-count">0</span>)</span></button>
   </nav>
   
 <section class="level-view" id="view-easy" data-view="easy">
@@ -3751,7 +3751,7 @@ Minimum: 15</textarea>
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that reads three course codes into empty set <code>set_a</code> and three course codes into empty set <code>set_b</code>, then computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three sets.
+    <div class="prose">Write a Python program that reads three course codes into empty set <code>set_a</code> and three course codes into empty set <code>set_b</code>, then computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three results.
 
 Hint: start with empty sets and add elements, for example:
 set_a = set()
@@ -3764,7 +3764,7 @@ set_a.add(a2)
 set_a.add(a3)
 Do the same for <code>set_b</code> with three more inputs.
 
-Print each set using Python&#x27;s default form. Set element order does not matter.</div>
+Hint for output: convert each result to a sorted list before printing, for example <code>print(f&quot;Union: {sorted(set_a | set_b)}&quot;)</code>, so the order is fixed.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
@@ -3777,12 +3777,12 @@ EN104</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
-    <div class="sample">Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</div>
+    <div class="sample">Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
+Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
+Difference: [&#x27;PY101&#x27;]</div>
   </section></div>
   <textarea id="LAB-069-all" class="copy-source" readonly hidden>Task:
-Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three sets.
+Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three results.
 
 Hint: start with empty sets and add elements, for example:
 set_a = set()
@@ -3795,7 +3795,7 @@ set_a.add(a2)
 set_a.add(a3)
 Do the same for `set_b` with three more inputs.
 
-Print each set using Python&#x27;s default form. Set element order does not matter.
+Hint for output: convert each result to a sorted list before printing, for example `print(f&quot;Union: {sorted(set_a | set_b)}&quot;)`, so the order is fixed.
 
 Input:
 PY101
@@ -3806,9 +3806,9 @@ CS103
 EN104
 
 Output:
-Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</textarea>
+Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
+Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
+Difference: [&#x27;PY101&#x27;]</textarea>
 </article>
 <article class="q" data-qid="LAB-070" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
@@ -3840,7 +3840,7 @@ Difference: {&#x27;PY101&#x27;}</textarea>
 3. Read one integer <code>to_remove</code>. Call <code>values.remove(to_remove)</code>. Assume this value is already in the set.
 4. Read one integer <code>to_discard</code>. Call <code>values.discard(to_discard)</code>. This must not raise an error if the value is missing.
 5. Print whether <code>3</code> is in the set as <code>Contains 3: &lt;True or False&gt;</code>.
-6. Print the final set as <code>Values: &lt;set&gt;</code>. Set element order does not matter.
+6. Print the final set as <code>Values: &lt;list&gt;</code>.
 
 Hint example for steps 1–2:
 values = set()
@@ -3849,7 +3849,9 @@ element2 = int(input())
 element3 = int(input())
 values.add(element1)
 values.add(element2)
-values.add(element3)</div>
+values.add(element3)
+
+Hint for output: convert the set to a sorted list before printing, for example <code>print(f&quot;Values: {sorted(values)}&quot;)</code>, so the order is fixed.</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
@@ -3862,7 +3864,7 @@ values.add(element3)</div>
   <section class="sec output">
     <div class="sec-label">Output</div>
     <div class="sample">Contains 3: True
-Values: {1, 3}</div>
+Values: [1, 3]</div>
   </section></div>
   <textarea id="LAB-070-all" class="copy-source" readonly hidden>Task:
 Write a Python program that builds a set named `values` and then changes it step by step.
@@ -3872,7 +3874,7 @@ Write a Python program that builds a set named `values` and then changes it step
 3. Read one integer `to_remove`. Call `values.remove(to_remove)`. Assume this value is already in the set.
 4. Read one integer `to_discard`. Call `values.discard(to_discard)`. This must not raise an error if the value is missing.
 5. Print whether `3` is in the set as `Contains 3: &lt;True or False&gt;`.
-6. Print the final set as `Values: &lt;set&gt;`. Set element order does not matter.
+6. Print the final set as `Values: &lt;list&gt;`.
 
 Hint example for steps 1–2:
 values = set()
@@ -3883,6 +3885,8 @@ values.add(element1)
 values.add(element2)
 values.add(element3)
 
+Hint for output: convert the set to a sorted list before printing, for example `print(f&quot;Values: {sorted(values)}&quot;)`, so the order is fixed.
+
 Input:
 1
 2
@@ -3892,7 +3896,7 @@ Input:
 
 Output:
 Contains 3: True
-Values: {1, 3}</textarea>
+Values: [1, 3]</textarea>
 </article>
 <article class="q" data-qid="LAB-071" data-level="medium" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
@@ -4018,7 +4022,7 @@ Perimeter: 16.0</textarea>
 </article>
 </section>
 <section class="level-view" id="view-difficult" data-view="difficult" hidden>
-  <p class="view-summary">Difficult · 31 questions</p>
+  <p class="view-summary">Difficult · 32 questions</p>
   <h2 class="unit">Unit II</h2>
 <article class="q" data-qid="LAB-046" data-level="difficult" data-stdin-testable="true" data-skipped="false">
   <header class="q-head">
@@ -5427,70 +5431,102 @@ Name: Anu, Roll: 101</textarea>
   <div class="q-body">
   <section class="sec task">
     <div class="sec-label">Task</div>
-    <div class="prose">Write a Python program that demonstrates multiple inheritance and multilevel inheritance.
-
-Multiple inheritance:
+    <div class="prose">Write a Python program that demonstrates multiple inheritance.
 - class <code>Person</code> stores <code>name</code>
 - class <code>Job</code> stores <code>salary</code>
 - class <code>Employee(Person, Job)</code> has a constructor that sets both, and a method <code>details()</code> that prints <code>Employee: &lt;name&gt;, Salary: &lt;salary&gt;</code>
 Read <code>name</code> and <code>salary</code>, create one <code>Employee</code>, and call <code>details()</code>.
 
-Multilevel inheritance:
+name = input()
+salary = int(input())
+emp = Employee(name, salary)</div>
+  </section>
+  <section class="sec input">
+    <div class="sec-label">Input</div>
+    <div class="sample">Srinivas
+50000</div>
+  </section>
+  <section class="sec output">
+    <div class="sec-label">Output</div>
+    <div class="sample">Employee: Srinivas, Salary: 50000</div>
+  </section></div>
+  <textarea id="LAB-108-all" class="copy-source" readonly hidden>Task:
+Write a Python program that demonstrates multiple inheritance.
+- class `Person` stores `name`
+- class `Job` stores `salary`
+- class `Employee(Person, Job)` has a constructor that sets both, and a method `details()` that prints `Employee: &lt;name&gt;, Salary: &lt;salary&gt;`
+Read `name` and `salary`, create one `Employee`, and call `details()`.
+
+name = input()
+salary = int(input())
+emp = Employee(name, salary)
+
+Input:
+Srinivas
+50000
+
+Output:
+Employee: Srinivas, Salary: 50000</textarea>
+</article>
+<article class="q" data-qid="LAB-108B" data-level="difficult" data-stdin-testable="true" data-skipped="false">
+  <header class="q-head">
+    <div class="q-head-main">
+      <button type="button" class="mark" data-qid="LAB-108B" title="Mark question" aria-label="Mark LAB-108B" aria-pressed="false"><svg class="mark-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg></button>
+      <div class="q-titles">
+        <div class="q-title-row">
+          <span class="qid">LAB-108B</span>
+          <span class="badge level difficult">Difficult</span>
+        </div>
+        <div class="q-submeta">
+          <span>Lab 108</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Object-oriented programming</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="copy" data-target="LAB-108B-all">Copy for portal</button>
+  </header>
+  <p class="desc">Multilevel inheritance with Worker → Staff → Manager.</p>
+  
+  <div class="q-body">
+  <section class="sec task">
+    <div class="sec-label">Task</div>
+    <div class="prose">Write a Python program that demonstrates multilevel inheritance.
 - class <code>Worker</code> stores <code>name</code>
 - class <code>Staff(Worker)</code> has <code>show_role()</code> that prints <code>Role: &lt;name&gt; is an employee</code>
 - class <code>Manager(Staff)</code> has <code>show_department(dept)</code> that prints <code>Department: &lt;name&gt; manages &lt;dept&gt;</code>
 Read <code>name</code> and <code>dept</code>, create one <code>Manager</code>, call <code>show_role()</code>, then call <code>show_department(dept)</code>.
 
 name = input()
-salary = int(input())
-emp = Employee(name, salary)
-name2 = input()
 dept = input()
-mgr = Manager(name2)</div>
+mgr = Manager(name)</div>
   </section>
   <section class="sec input">
     <div class="sec-label">Input</div>
     <div class="sample">Srinivas
-50000
-Srinivas
 CSE</div>
   </section>
   <section class="sec output">
     <div class="sec-label">Output</div>
-    <div class="sample">Employee: Srinivas, Salary: 50000
-Role: Srinivas is an employee
+    <div class="sample">Role: Srinivas is an employee
 Department: Srinivas manages CSE</div>
   </section></div>
-  <textarea id="LAB-108-all" class="copy-source" readonly hidden>Task:
-Write a Python program that demonstrates multiple inheritance and multilevel inheritance.
-
-Multiple inheritance:
-- class `Person` stores `name`
-- class `Job` stores `salary`
-- class `Employee(Person, Job)` has a constructor that sets both, and a method `details()` that prints `Employee: &lt;name&gt;, Salary: &lt;salary&gt;`
-Read `name` and `salary`, create one `Employee`, and call `details()`.
-
-Multilevel inheritance:
+  <textarea id="LAB-108B-all" class="copy-source" readonly hidden>Task:
+Write a Python program that demonstrates multilevel inheritance.
 - class `Worker` stores `name`
 - class `Staff(Worker)` has `show_role()` that prints `Role: &lt;name&gt; is an employee`
 - class `Manager(Staff)` has `show_department(dept)` that prints `Department: &lt;name&gt; manages &lt;dept&gt;`
 Read `name` and `dept`, create one `Manager`, call `show_role()`, then call `show_department(dept)`.
 
 name = input()
-salary = int(input())
-emp = Employee(name, salary)
-name2 = input()
 dept = input()
-mgr = Manager(name2)
+mgr = Manager(name)
 
 Input:
-Srinivas
-50000
 Srinivas
 CSE
 
 Output:
-Employee: Srinivas, Salary: 50000
 Role: Srinivas is an employee
 Department: Srinivas manages CSE</textarea>
 </article>

@@ -193,17 +193,17 @@
   <p class="sub">2026-27 · 101 active questions reviewed · Skipped questions excluded · Criteria: technical correctness, clarity, completeness, syllabus alignment, difficulty, feasibility, assessment</p>
 
   <div class="summary-cards">
-    <div class="card approved"><div class="n">84</div><div class="l">Approved</div></div>
-    <div class="card needs"><div class="n">17</div><div class="l">Needs Modification</div></div>
+    <div class="card approved"><div class="n">88</div><div class="l">Approved</div></div>
+    <div class="card needs"><div class="n">14</div><div class="l">Needs Modification</div></div>
     <div class="card rejected"><div class="n">0</div><div class="l">Rejected</div></div>
   </div>
 
   <nav class="tabs" aria-label="Review views">
     <button type="button" class="tab active" data-view="easy">Easy (30)</button>
     <button type="button" class="tab" data-view="medium">Medium (40)</button>
-    <button type="button" class="tab" data-view="difficult">Difficult (31)</button>
-    <button type="button" class="tab" data-view="needs">Needs Modification (17)</button>
-    <button type="button" class="tab" data-view="approved">Approved (84)</button>
+    <button type="button" class="tab" data-view="difficult">Difficult (32)</button>
+    <button type="button" class="tab" data-view="needs">Needs Modification (14)</button>
+    <button type="button" class="tab" data-view="approved">Approved (88)</button>
   </nav>
 
   
@@ -3197,14 +3197,14 @@ Minimum: 15</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-069" data-level="medium" data-status="needs_modification" data-unit="III">
+<article class="q" data-qid="LAB-069" data-level="medium" data-status="approved" data-unit="III">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#67</span>
         <span class="qid">LAB-069</span>
         <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit III</span>
@@ -3216,7 +3216,7 @@ Minimum: 15</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads three course codes into empty set set_a and three course codes into empty set set_b, then computes the union, the intersection and the difference set_a - set_b, and prints all three sets.  Hint: start with empty sets and add elements, for example: set_a = set() set_b = set() a1 = input() a2 = input() a3 = input() set_a.add(a1) set_a.add(a2) set_a.add(a3) Do the same for set_b with three more inputs.  Print each set using Python&#x27;s default form. Set element order does not matter.</div>
+      <div class="prose">Write a Python program that reads three course codes into empty set set_a and three course codes into empty set set_b, then computes the union, the intersection and the difference set_a - set_b, and prints all three results.  Hint: start with empty sets and add elements, for example: set_a = set() set_b = set() a1 = input() a2 = input() a3 = input() set_a.add(a1) set_a.add(a2) set_a.add(a3) Do the same for set_b with three more inputs.  Hint for output: convert each result to a sorted list before printing, for example print(f&quot;Union: {sorted(set_a | set_b)}&quot;), so the order is fixed.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -3229,49 +3229,31 @@ EN104</pre>
     </section>
     <section class="sec output">
       <div class="sec-label">Output</div>
-      <pre class="sample">Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</pre>
+      <pre class="sample">Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
+Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
+Difference: [&#x27;PY101&#x27;]</pre>
     </section>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Assessment — sample shows one set order, but set display order is not stable; “order does not matter” conflicts with exact sample matching.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Objective marking without changing set concepts.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Output now uses sorted lists with an explicit conversion hint.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Set operations unchanged; sorted-list printing makes assessment objective.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`. Print each result as a sorted list of elements.
-
-Input:
-PY101
-MA102
-CS103
-MA102
-CS103
-EN104
-
-Output:
-Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
-Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
-Difference: [&#x27;PY101&#x27;]</pre>
-    </section>
     </section>
   </div>
 </article>
 
 
-<article class="q" data-qid="LAB-070" data-level="medium" data-status="needs_modification" data-unit="III">
+<article class="q" data-qid="LAB-070" data-level="medium" data-status="approved" data-unit="III">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#68</span>
         <span class="qid">LAB-070</span>
         <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit III</span>
@@ -3283,7 +3265,7 @@ Difference: [&#x27;PY101&#x27;]</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that builds a set named values and then changes it step by step.  1. Start with values = set(). 2. Read three integers. Add each one with values.add(...). 3. Read one integer to_remove. Call values.remove(to_remove). Assume this value is already in the set. 4. Read one integer to_discard. Call values.discard(to_discard). This must not raise an error if the value is missing. 5. Print whether 3 is in the set as Contains 3: &lt;True or False&gt;. 6. Print the final set as Values: &lt;set&gt;. Set element order does not matter.  Hint example for steps 1–2: values = set() element1 = int(input()) element2 = int(input()) element3 = int(input()) values.add(element1) values.add(element2) values.add(element3)</div>
+      <div class="prose">Write a Python program that builds a set named values and then changes it step by step.  1. Start with values = set(). 2. Read three integers. Add each one with values.add(...). 3. Read one integer to_remove. Call values.remove(to_remove). Assume this value is already in the set. 4. Read one integer to_discard. Call values.discard(to_discard). This must not raise an error if the value is missing. 5. Print whether 3 is in the set as Contains 3: &lt;True or False&gt;. 6. Print the final set as Values: &lt;list&gt;.  Hint example for steps 1–2: values = set() element1 = int(input()) element2 = int(input()) element3 = int(input()) values.add(element1) values.add(element2) values.add(element3)  Hint for output: convert the set to a sorted list before printing, for example print(f&quot;Values: {sorted(values)}&quot;), so the order is fixed.</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
@@ -3296,24 +3278,16 @@ Difference: [&#x27;PY101&#x27;]</pre>
     <section class="sec output">
       <div class="sec-label">Output</div>
       <pre class="sample">Contains 3: True
-Values: {1, 3}</pre>
+Values: [1, 3]</pre>
     </section>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Assessment — <code>Values: {1, 3}</code> order can vary.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same set operations; objective output.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Final values printed via sorted list with an explicit conversion hint.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Same set operations; stable printable output for marking.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Keep the same set operations. Change the final print to a sorted list:
-
-Values: [1, 3]
-
-(Keep `Contains 3: True` unchanged.)</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -3415,7 +3389,7 @@ Perimeter: 16.0</pre>
 </section>
 
 <section class="level-view" id="view-difficult" data-view="difficult">
-  <p class="view-summary">Difficult · 31 questions</p>
+  <p class="view-summary">Difficult · 32 questions</p>
   
 <article class="q" data-qid="LAB-046" data-level="difficult" data-status="approved" data-unit="II">
   <header class="q-head">
@@ -4640,14 +4614,14 @@ Error: Invalid marks</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-108" data-level="difficult" data-status="needs_modification" data-unit="V">
+<article class="q" data-qid="LAB-108" data-level="difficult" data-status="approved" data-unit="V">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
         <span class="qnum">#98</span>
         <span class="qid">LAB-108</span>
         <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
+        <span class="badge status approved">Approved</span>
       </div>
       <div class="q-submeta">
         <span>Unit V</span>
@@ -4659,33 +4633,69 @@ Error: Invalid marks</pre>
   <div class="q-body">
     <section class="sec task">
       <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that demonstrates multiple inheritance and multilevel inheritance.  Multiple inheritance: - class Person stores name - class Job stores salary - class Employee(Person, Job) has a constructor that sets both, and a method details() that prints Employee: &lt;name&gt;, Salary: &lt;salary&gt; Read name and salary, create one Employee, and call details().  Multilevel inheritance: - class Worker stores name - class Staff(Worker) has show_role() that prints Role: &lt;name&gt; is an employee - class Manager(Staff) has show_department(dept) that prints Department: &lt;name&gt; manages &lt;dept&gt; Read name and dept, create one Manager, call show_role(), then call show_department(dept).  name = input() salary = int(input()) emp = Employee(name, salary) name2 = input() dept = input() mgr = Manager(name2)</div>
+      <div class="prose">Write a Python program that demonstrates multiple inheritance. - class Person stores name - class Job stores salary - class Employee(Person, Job) has a constructor that sets both, and a method details() that prints Employee: &lt;name&gt;, Salary: &lt;salary&gt; Read name and salary, create one Employee, and call details().  name = input() salary = int(input()) emp = Employee(name, salary)</div>
     </section>
     <section class="sec input">
       <div class="sec-label">Input</div>
       <pre class="sample">Srinivas
-50000
-Srinivas
+50000</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Employee: Srinivas, Salary: 50000</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Now covers multiple inheritance only (split from former combined question).</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Single concept; Difficult OK; feasible and objectively assessable.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-108B" data-level="difficult" data-status="approved" data-unit="V">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#99</span>
+        <span class="qid">LAB-108B</span>
+        <span class="badge level difficult">Difficult</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit V</span>
+        <span class="dot">·</span>
+        <span>Object-oriented programming</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that demonstrates multilevel inheritance. - class Worker stores name - class Staff(Worker) has show_role() that prints Role: &lt;name&gt; is an employee - class Manager(Staff) has show_department(dept) that prints Department: &lt;name&gt; manages &lt;dept&gt; Read name and dept, create one Manager, call show_role(), then call show_department(dept).  name = input() dept = input() mgr = Manager(name)</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Srinivas
 CSE</pre>
     </section>
     <section class="sec output">
       <div class="sec-label">Output</div>
-      <pre class="sample">Employee: Srinivas, Salary: 50000
-Role: Srinivas is an employee
+      <pre class="sample">Role: Srinivas is an employee
 Department: Srinivas manages CSE</pre>
     </section>
     <section class="rev-panel">
       <div class="sec-label">Examiner review</div>
       <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Practical feasibility — two full inheritance demos (multiple + multilevel) in one question is heavy for typical lab exam time.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Preserves OOP inheritance intent; improves time feasibility and clearer marking.</div></div>
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Multilevel inheritance as a separate question.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Single concept; Difficult OK; feasible and objectively assessable.</div></div>
       </div>
       
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Keep one of the two demos (multiple inheritance or multilevel), with the same I/O style for the chosen part. If both concepts must be tested, split into two questions.</pre>
-    </section>
     </section>
   </div>
 </article>
@@ -4695,7 +4705,7 @@ Department: Srinivas manages CSE</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#99</span>
+        <span class="qnum">#100</span>
         <span class="qid">LAB-110</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status needs_modification">Needs Modification</span>
@@ -4751,7 +4761,7 @@ Area: 28.26
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#100</span>
+        <span class="qnum">#101</span>
         <span class="qid">LAB-111</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -4796,7 +4806,7 @@ Area: 28.26
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#101</span>
+        <span class="qnum">#102</span>
         <span class="qid">LAB-112</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -4836,7 +4846,7 @@ Area: 28.26
 </section>
 
 <section class="level-view" id="view-needs" data-view="needs" hidden>
-  <p class="view-summary">Needs Modification · 17 questions</p>
+  <p class="view-summary">Needs Modification · 14 questions</p>
   
 <article class="q" data-qid="LAB-005" data-level="easy" data-status="needs_modification" data-unit="I">
   <header class="q-head">
@@ -5248,128 +5258,6 @@ d:1</pre>
 </article>
 
 
-<article class="q" data-qid="LAB-069" data-level="medium" data-status="needs_modification" data-unit="III">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#67</span>
-        <span class="qid">LAB-069</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit III</span>
-        <span class="dot">·</span>
-        <span>Lists, tuples and sets</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that reads three course codes into empty set set_a and three course codes into empty set set_b, then computes the union, the intersection and the difference set_a - set_b, and prints all three sets.  Hint: start with empty sets and add elements, for example: set_a = set() set_b = set() a1 = input() a2 = input() a3 = input() set_a.add(a1) set_a.add(a2) set_a.add(a3) Do the same for set_b with three more inputs.  Print each set using Python&#x27;s default form. Set element order does not matter.</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">PY101
-MA102
-CS103
-MA102
-CS103
-EN104</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Union: {&#x27;PY101&#x27;, &#x27;MA102&#x27;, &#x27;CS103&#x27;, &#x27;EN104&#x27;}
-Intersection: {&#x27;MA102&#x27;, &#x27;CS103&#x27;}
-Difference: {&#x27;PY101&#x27;}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Assessment — sample shows one set order, but set display order is not stable; “order does not matter” conflicts with exact sample matching.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Objective marking without changing set concepts.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Task:
-Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`. Print each result as a sorted list of elements.
-
-Input:
-PY101
-MA102
-CS103
-MA102
-CS103
-EN104
-
-Output:
-Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
-Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
-Difference: [&#x27;PY101&#x27;]</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
-<article class="q" data-qid="LAB-070" data-level="medium" data-status="needs_modification" data-unit="III">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#68</span>
-        <span class="qid">LAB-070</span>
-        <span class="badge level medium">Medium</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit III</span>
-        <span class="dot">·</span>
-        <span>Lists, tuples and sets</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that builds a set named values and then changes it step by step.  1. Start with values = set(). 2. Read three integers. Add each one with values.add(...). 3. Read one integer to_remove. Call values.remove(to_remove). Assume this value is already in the set. 4. Read one integer to_discard. Call values.discard(to_discard). This must not raise an error if the value is missing. 5. Print whether 3 is in the set as Contains 3: &lt;True or False&gt;. 6. Print the final set as Values: &lt;set&gt;. Set element order does not matter.  Hint example for steps 1–2: values = set() element1 = int(input()) element2 = int(input()) element3 = int(input()) values.add(element1) values.add(element2) values.add(element3)</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">1
-2
-3
-2
-9</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Contains 3: True
-Values: {1, 3}</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Assessment — <code>Values: {1, 3}</code> order can vary.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Same set operations; objective output.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Keep the same set operations. Change the final print to a sorted list:
-
-Values: [1, 3]
-
-(Keep `Contains 3: True` unchanged.)</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-072" data-level="medium" data-status="needs_modification" data-unit="III">
   <header class="q-head">
     <div class="q-titles">
@@ -5629,62 +5517,11 @@ Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade
 </article>
 
 
-<article class="q" data-qid="LAB-108" data-level="difficult" data-status="needs_modification" data-unit="V">
-  <header class="q-head">
-    <div class="q-titles">
-      <div class="q-title-row">
-        <span class="qnum">#98</span>
-        <span class="qid">LAB-108</span>
-        <span class="badge level difficult">Difficult</span>
-        <span class="badge status needs_modification">Needs Modification</span>
-      </div>
-      <div class="q-submeta">
-        <span>Unit V</span>
-        <span class="dot">·</span>
-        <span>Object-oriented programming</span>
-      </div>
-    </div>
-  </header>
-  <div class="q-body">
-    <section class="sec task">
-      <div class="sec-label">Task</div>
-      <div class="prose">Write a Python program that demonstrates multiple inheritance and multilevel inheritance.  Multiple inheritance: - class Person stores name - class Job stores salary - class Employee(Person, Job) has a constructor that sets both, and a method details() that prints Employee: &lt;name&gt;, Salary: &lt;salary&gt; Read name and salary, create one Employee, and call details().  Multilevel inheritance: - class Worker stores name - class Staff(Worker) has show_role() that prints Role: &lt;name&gt; is an employee - class Manager(Staff) has show_department(dept) that prints Department: &lt;name&gt; manages &lt;dept&gt; Read name and dept, create one Manager, call show_role(), then call show_department(dept).  name = input() salary = int(input()) emp = Employee(name, salary) name2 = input() dept = input() mgr = Manager(name2)</div>
-    </section>
-    <section class="sec input">
-      <div class="sec-label">Input</div>
-      <pre class="sample">Srinivas
-50000
-Srinivas
-CSE</pre>
-    </section>
-    <section class="sec output">
-      <div class="sec-label">Output</div>
-      <pre class="sample">Employee: Srinivas, Salary: 50000
-Role: Srinivas is an employee
-Department: Srinivas manages CSE</pre>
-    </section>
-    <section class="rev-panel">
-      <div class="sec-label">Examiner review</div>
-      <div class="rev-grid">
-        <div><strong>Status</strong><div class="rev-val">Needs Modification</div></div>
-        <div><strong>Identified issues</strong><div class="rev-val">Practical feasibility — two full inheritance demos (multiple + multilevel) in one question is heavy for typical lab exam time.</div></div>
-        <div><strong>Justification</strong><div class="rev-val">Preserves OOP inheritance intent; improves time feasibility and clearer marking.</div></div>
-      </div>
-      
-    <section class="rev-block revised">
-      <div class="sec-label">Suggested revision</div>
-      <pre class="sample">Keep one of the two demos (multiple inheritance or multilevel), with the same I/O style for the chosen part. If both concepts must be tested, split into two questions.</pre>
-    </section>
-    </section>
-  </div>
-</article>
-
-
 <article class="q" data-qid="LAB-110" data-level="difficult" data-status="needs_modification" data-unit="V">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#99</span>
+        <span class="qnum">#100</span>
         <span class="qid">LAB-110</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status needs_modification">Needs Modification</span>
@@ -5738,7 +5575,7 @@ Area: 28.26
 </section>
 
 <section class="level-view" id="view-approved" data-view="approved" hidden>
-  <p class="view-summary">Approved · 84 questions</p>
+  <p class="view-summary">Approved · 88 questions</p>
   
 <article class="q" data-qid="LAB-004" data-level="easy" data-status="approved" data-unit="I">
   <header class="q-head">
@@ -8313,6 +8150,102 @@ Minimum: 15</pre>
 </article>
 
 
+<article class="q" data-qid="LAB-069" data-level="medium" data-status="approved" data-unit="III">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#67</span>
+        <span class="qid">LAB-069</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit III</span>
+        <span class="dot">·</span>
+        <span>Lists, tuples and sets</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that reads three course codes into empty set set_a and three course codes into empty set set_b, then computes the union, the intersection and the difference set_a - set_b, and prints all three results.  Hint: start with empty sets and add elements, for example: set_a = set() set_b = set() a1 = input() a2 = input() a3 = input() set_a.add(a1) set_a.add(a2) set_a.add(a3) Do the same for set_b with three more inputs.  Hint for output: convert each result to a sorted list before printing, for example print(f&quot;Union: {sorted(set_a | set_b)}&quot;), so the order is fixed.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">PY101
+MA102
+CS103
+MA102
+CS103
+EN104</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Union: [&#x27;CS103&#x27;, &#x27;EN104&#x27;, &#x27;MA102&#x27;, &#x27;PY101&#x27;]
+Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
+Difference: [&#x27;PY101&#x27;]</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Output now uses sorted lists with an explicit conversion hint.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Set operations unchanged; sorted-list printing makes assessment objective.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-070" data-level="medium" data-status="approved" data-unit="III">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#68</span>
+        <span class="qid">LAB-070</span>
+        <span class="badge level medium">Medium</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit III</span>
+        <span class="dot">·</span>
+        <span>Lists, tuples and sets</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that builds a set named values and then changes it step by step.  1. Start with values = set(). 2. Read three integers. Add each one with values.add(...). 3. Read one integer to_remove. Call values.remove(to_remove). Assume this value is already in the set. 4. Read one integer to_discard. Call values.discard(to_discard). This must not raise an error if the value is missing. 5. Print whether 3 is in the set as Contains 3: &lt;True or False&gt;. 6. Print the final set as Values: &lt;list&gt;.  Hint example for steps 1–2: values = set() element1 = int(input()) element2 = int(input()) element3 = int(input()) values.add(element1) values.add(element2) values.add(element3)  Hint for output: convert the set to a sorted list before printing, for example print(f&quot;Values: {sorted(values)}&quot;), so the order is fixed.</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">1
+2
+3
+2
+9</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Contains 3: True
+Values: [1, 3]</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Final values printed via sorted list with an explicit conversion hint.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Same set operations; stable printable output for marking.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
 <article class="q" data-qid="LAB-071" data-level="medium" data-status="approved" data-unit="III">
   <header class="q-head">
     <div class="q-titles">
@@ -9371,11 +9304,98 @@ Error: Invalid marks</pre>
 </article>
 
 
+<article class="q" data-qid="LAB-108" data-level="difficult" data-status="approved" data-unit="V">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#98</span>
+        <span class="qid">LAB-108</span>
+        <span class="badge level difficult">Difficult</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit V</span>
+        <span class="dot">·</span>
+        <span>Object-oriented programming</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that demonstrates multiple inheritance. - class Person stores name - class Job stores salary - class Employee(Person, Job) has a constructor that sets both, and a method details() that prints Employee: &lt;name&gt;, Salary: &lt;salary&gt; Read name and salary, create one Employee, and call details().  name = input() salary = int(input()) emp = Employee(name, salary)</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Srinivas
+50000</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Employee: Srinivas, Salary: 50000</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Now covers multiple inheritance only (split from former combined question).</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Single concept; Difficult OK; feasible and objectively assessable.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
+<article class="q" data-qid="LAB-108B" data-level="difficult" data-status="approved" data-unit="V">
+  <header class="q-head">
+    <div class="q-titles">
+      <div class="q-title-row">
+        <span class="qnum">#99</span>
+        <span class="qid">LAB-108B</span>
+        <span class="badge level difficult">Difficult</span>
+        <span class="badge status approved">Approved</span>
+      </div>
+      <div class="q-submeta">
+        <span>Unit V</span>
+        <span class="dot">·</span>
+        <span>Object-oriented programming</span>
+      </div>
+    </div>
+  </header>
+  <div class="q-body">
+    <section class="sec task">
+      <div class="sec-label">Task</div>
+      <div class="prose">Write a Python program that demonstrates multilevel inheritance. - class Worker stores name - class Staff(Worker) has show_role() that prints Role: &lt;name&gt; is an employee - class Manager(Staff) has show_department(dept) that prints Department: &lt;name&gt; manages &lt;dept&gt; Read name and dept, create one Manager, call show_role(), then call show_department(dept).  name = input() dept = input() mgr = Manager(name)</div>
+    </section>
+    <section class="sec input">
+      <div class="sec-label">Input</div>
+      <pre class="sample">Srinivas
+CSE</pre>
+    </section>
+    <section class="sec output">
+      <div class="sec-label">Output</div>
+      <pre class="sample">Role: Srinivas is an employee
+Department: Srinivas manages CSE</pre>
+    </section>
+    <section class="rev-panel">
+      <div class="sec-label">Examiner review</div>
+      <div class="rev-grid">
+        <div><strong>Status</strong><div class="rev-val">Approved</div></div>
+        <div><strong>Identified issues</strong><div class="rev-val">None. Multilevel inheritance as a separate question.</div></div>
+        <div><strong>Justification</strong><div class="rev-val">Single concept; Difficult OK; feasible and objectively assessable.</div></div>
+      </div>
+      
+    </section>
+  </div>
+</article>
+
+
 <article class="q" data-qid="LAB-111" data-level="difficult" data-status="approved" data-unit="V">
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#100</span>
+        <span class="qnum">#101</span>
         <span class="qid">LAB-111</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
@@ -9420,7 +9440,7 @@ Error: Invalid marks</pre>
   <header class="q-head">
     <div class="q-titles">
       <div class="q-title-row">
-        <span class="qnum">#101</span>
+        <span class="qnum">#102</span>
         <span class="qid">LAB-112</span>
         <span class="badge level difficult">Difficult</span>
         <span class="badge status approved">Approved</span>
