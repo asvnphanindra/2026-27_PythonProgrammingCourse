@@ -5,11 +5,16 @@ import html
 import json
 import re
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SRC = HERE / "questions.json"
 OUT = HERE / "external_lab_questions.html"
+
+# Bump BANK_VERSION when the active question bank or Export wording changes meaningfully.
+BANK_VERSION = "0.1"
+IST = timezone(timedelta(hours=5, minutes=30))
 
 LEVELS = ("Easy", "Medium", "Difficult")
 VIEWS = ("Easy", "Medium", "Difficult", "Needs input")
@@ -30,6 +35,11 @@ def format_inline(text: str) -> str:
         else:
             parts.append(f"<code>{html.escape(chunk)}</code>")
     return "".join(parts)
+
+
+def copy_plain(text: str) -> str:
+    """Plain text for portal paste: drop markdown backticks, keep real newlines."""
+    return text.replace("`", "")
 
 
 def section_block(label: str, content: str, css: str) -> str:
@@ -110,7 +120,7 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
   {desc}
   {note}
   <div class="q-body">{body}</div>
-  <textarea id="{copy_id}" class="copy-source" readonly hidden>{html.escape(combined)}</textarea>
+  <textarea id="{copy_id}" class="copy-source" readonly hidden>{html.escape(copy_plain(combined))}</textarea>
 </article>"""
 
 
@@ -160,13 +170,21 @@ def render_export_question(q: dict, *, level: str, show_level: bool) -> str:
 </article>"""
 
 
-def build_export_body(by_level: dict[str, list[dict]]) -> str:
+def build_export_body(
+    by_level: dict[str, list[dict]],
+    *,
+    version: str,
+    updated: str,
+) -> str:
+    ver = html.escape(version)
+    upd = html.escape(updated)
     parts: list[str] = [
-        """
+        f"""
 <header class="sheet-header">
   <p class="subject">Python Programming</p>
   <p class="paper-title">External Lab Questions</p>
   <p class="paper-meta">Academic Year 2026–27 · Semester 1</p>
+  <p class="paper-meta">Version {ver} · Last updated {upd}</p>
 </header>
 <section class="instructions">
   <h2>Instructions</h2>
@@ -220,6 +238,7 @@ def render_extra_view(
 
 def main() -> None:
     questions = json.loads(SRC.read_text(encoding="utf-8"))
+    updated = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
     # Active bank excludes validation skips and quota holds.
     active = [q for q in questions if not q.get("skipped") and not q.get("held")]
     skipped = [q for q in questions if q.get("skipped")]
@@ -282,13 +301,18 @@ def main() -> None:
         f"{MARK_ICON}<span>Marked (<span id=\"marked-count\">0</span>)</span></button>"
     )
 
-    export_body = build_export_body(by_level)
+    export_body = build_export_body(
+        by_level, version=BANK_VERSION, updated=updated
+    )
 
     doc = f"""<!DOCTYPE html>
+<!-- External Lab Questions · version {html.escape(BANK_VERSION)} · last updated {html.escape(updated)} -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="external-lab-version" content="{html.escape(BANK_VERSION)}">
+  <meta name="external-lab-updated" content="{html.escape(updated)}">
   <title>2026-27 PP External Lab — Questions</title>
   <style>
     @page {{ size: A4 portrait; margin: 14mm; }}
@@ -869,7 +893,7 @@ def main() -> None:
     </button>
   </div>
   <h1>Python Programming — External Lab Questions</h1>
-  <p class="sub">2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped (validation) {len(skipped)} · Held (quota) {len(held)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <p class="sub">Version {html.escape(BANK_VERSION)} · Last updated {html.escape(updated)} · 2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped (validation) {len(skipped)} · Held (quota) {len(held)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
     {"".join(tabs)}
   </nav>
