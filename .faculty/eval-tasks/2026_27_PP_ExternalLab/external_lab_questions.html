@@ -6769,9 +6769,15 @@ Error: Invalid input, try again
 Integer: 7</textarea>
 </article>
 </section>
-  <template id="export-template"><h2>Easy</h2>
+  <template id="export-template">
+<header class="sheet-header">
+  <p class="subject">Python Programming</p>
+  <p class="paper-title">External Lab Question Bank</p>
+</header>
+
 <article class="eq">
-  <h3>E1 <span class="eid">LAB-004</span></h3>
+  <p class="elevel">Easy</p>
+  <h3 class="eq-heading">E1 <span class="eid">LAB-004</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a name and an age, computes <code>age_next_year = age + 1</code> and <code>birth_year = 2026 - age</code>, and prints the results.</div>
   <div class="elabel">Input</div>
@@ -6784,7 +6790,8 @@ Age next year: 21
 Birth year: 2006</pre>
 </article>
 <article class="eq">
-  <h3>E2 <span class="eid">LAB-005</span></h3>
+  
+  <h3 class="eq-heading">E2 <span class="eid">LAB-005</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two floating-point numbers <code>a</code> and <code>b</code>, computes sum (<code>a + b</code>), difference (<code>a - b</code>), product (<code>a * b</code>) and average (<code>(a + b) / 2</code>), and prints the results.</div>
   <div class="elabel">Input</div>
@@ -6797,7 +6804,8 @@ Product: 93.75
 Average: 10.0</pre>
 </article>
 <article class="eq">
-  <h3>E3 <span class="eid">LAB-006</span></h3>
+  
+  <h3 class="eq-heading">E3 <span class="eid">LAB-006</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer <code>quantity</code> and a floating-point <code>price</code>, computes <code>total = quantity * price</code>, and prints the total together with the types of <code>quantity</code>, <code>price</code> and <code>total</code>.</div>
   <div class="elabel">Input</div>
@@ -6810,7 +6818,8 @@ Type of price: &lt;class &#x27;float&#x27;&gt;
 Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
 </article>
 <article class="eq">
-  <h3>E4 <span class="eid">LAB-007</span></h3>
+  
+  <h3 class="eq-heading">E4 <span class="eid">LAB-007</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a Celsius temperature, converts it with <code>fahrenheit = (celsius * 9 / 5) + 32</code>, and prints the Fahrenheit value.</div>
   <div class="elabel">Input</div>
@@ -6819,7 +6828,8 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
   <pre class="esample">Fahrenheit: 77.0</pre>
 </article>
 <article class="eq">
-  <h3>E5 <span class="eid">LAB-008</span></h3>
+  
+  <h3 class="eq-heading">E5 <span class="eid">LAB-008</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two integers <code>a</code> and <code>b</code>, swaps them without a third named variable, and prints the values after the swap.</div>
   <div class="elabel">Input</div>
@@ -6829,7 +6839,8 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
   <pre class="esample">After swap: 20 10</pre>
 </article>
 <article class="eq">
-  <h3>E6 <span class="eid">LAB-009</span></h3>
+  
+  <h3 class="eq-heading">E6 <span class="eid">LAB-009</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads floating-point <code>length</code> and <code>breadth</code>, computes area as <code>length * breadth</code> and perimeter as <code>2 * (length + breadth)</code>, and prints both.</div>
   <div class="elabel">Input</div>
@@ -6840,7 +6851,8 @@ Type of total: &lt;class &#x27;float&#x27;&gt;</pre>
 Perimeter: 16.0</pre>
 </article>
 <article class="eq">
-  <h3>E7 <span class="eid">LAB-010</span></h3>
+  
+  <h3 class="eq-heading">E7 <span class="eid">LAB-010</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two integers <code>a</code> and <code>b</code>, computes sum, difference, product, true division, floor division, remainder and power, and prints each result.</div>
   <div class="elabel">Input</div>
@@ -6856,7 +6868,8 @@ Remainder: 1
 Power: 1000</pre>
 </article>
 <article class="eq">
-  <h3>E8 <span class="eid">LAB-011</span></h3>
+  
+  <h3 class="eq-heading">E8 <span class="eid">LAB-011</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer <code>n</code>, decides whether it is even using <code>n % 2 == 0</code>, and prints <code>True</code> or <code>False</code>.</div>
   <div class="elabel">Input</div>
@@ -6865,7 +6878,8 @@ Power: 1000</pre>
   <pre class="esample">Even: True</pre>
 </article>
 <article class="eq">
-  <h3>E9 <span class="eid">LAB-012</span></h3>
+  
+  <h3 class="eq-heading">E9 <span class="eid">LAB-012</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two integers <code>a</code> and <code>b</code>, compares them with <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>, <code>==</code> and <code>!=</code>, and prints each comparison result.</div>
   <div class="elabel">Input</div>
@@ -6880,7 +6894,8 @@ a == b: False
 a != b: True</pre>
 </article>
 <article class="eq">
-  <h3>E10 <span class="eid">LAB-013</span></h3>
+  
+  <h3 class="eq-heading">E10 <span class="eid">LAB-013</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads <code>age</code> and <code>experience</code>, checks whether <code>age &gt;= 18</code> and <code>experience &gt;= 2</code>, and prints whether the candidate is eligible.</div>
   <div class="elabel">Input</div>
@@ -6890,7 +6905,8 @@ a != b: True</pre>
   <pre class="esample">Eligibility: Eligible</pre>
 </article>
 <article class="eq">
-  <h3>E11 <span class="eid">LAB-014</span></h3>
+  
+  <h3 class="eq-heading">E11 <span class="eid">LAB-014</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a word and a character, tests membership with <code>in</code> and <code>not in</code>, and prints both Boolean results.</div>
   <div class="elabel">Input</div>
@@ -6901,7 +6917,8 @@ y</pre>
 Not in word: False</pre>
 </article>
 <article class="eq">
-  <h3>E12 <span class="eid">LAB-015</span></h3>
+  
+  <h3 class="eq-heading">E12 <span class="eid">LAB-015</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads three integers into list <code>a</code>, sets <code>b = a</code> and <code>c</code> to a new list with the same three values, then prints the <code>is</code> / <code>is not</code> comparisons between <code>a</code>, <code>b</code> and <code>c</code>.</div>
   <div class="elabel">Input</div>
@@ -6915,7 +6932,8 @@ a is not b: False
 a is not c: True</pre>
 </article>
 <article class="eq">
-  <h3>E13 <span class="eid">LAB-017</span></h3>
+  
+  <h3 class="eq-heading">E13 <span class="eid">LAB-017</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads <code>principal</code>, <code>time_years</code> and <code>rate</code>, computes <code>SI = (principal * time_years * rate) / 100</code>, and prints the simple interest.</div>
   <div class="elabel">Input</div>
@@ -6926,7 +6944,8 @@ a is not c: True</pre>
   <pre class="esample">Simple interest: 100.0</pre>
 </article>
 <article class="eq">
-  <h3>E14 <span class="eid">LAB-019</span></h3>
+  
+  <h3 class="eq-heading">E14 <span class="eid">LAB-019</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads integers <code>a</code>, <code>b</code> and <code>c</code>, evaluates <code>a + b * c</code> and <code>(a + b) * c</code>, and prints both results.</div>
   <div class="elabel">Input</div>
@@ -6938,7 +6957,8 @@ a is not c: True</pre>
 With parentheses: 20</pre>
 </article>
 <article class="eq">
-  <h3>E15 <span class="eid">LAB-020</span></h3>
+  
+  <h3 class="eq-heading">E15 <span class="eid">LAB-020</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code>, computes the sum of the first <code>n</code> natural numbers using <code>n * (n + 1) / 2</code>, and prints the sum.</div>
   <div class="elabel">Input</div>
@@ -6947,7 +6967,8 @@ With parentheses: 20</pre>
   <pre class="esample">Sum: 55.0</pre>
 </article>
 <article class="eq">
-  <h3>E16 <span class="eid">EASY-021</span></h3>
+  
+  <h3 class="eq-heading">E16 <span class="eid">EASY-021</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer <code>n</code>, computes its square and cube, and prints both results.</div>
   <div class="elabel">Input</div>
@@ -6957,7 +6978,8 @@ With parentheses: 20</pre>
 Cube: 27</pre>
 </article>
 <article class="eq">
-  <h3>E17 <span class="eid">EASY-022</span></h3>
+  
+  <h3 class="eq-heading">E17 <span class="eid">EASY-022</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a floating-point <code>radius</code>, uses <code>pi = 3.14</code> to compute the area of a circle (<code>area = pi * radius * radius</code>) and the circumference of a circle (<code>circumference = 2 * pi * radius</code>), and prints both.</div>
   <div class="elabel">Input</div>
@@ -6967,7 +6989,8 @@ Cube: 27</pre>
 Circumference: 43.96</pre>
 </article>
 <article class="eq">
-  <h3>E18 <span class="eid">EASY-024</span></h3>
+  
+  <h3 class="eq-heading">E18 <span class="eid">EASY-024</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads non-negative <code>total_minutes</code>, computes <code>hours = total_minutes // 60</code> and <code>minutes = total_minutes % 60</code>, and prints both.</div>
   <div class="elabel">Input</div>
@@ -6977,7 +7000,8 @@ Circumference: 43.96</pre>
 Minutes: 15</pre>
 </article>
 <article class="eq">
-  <h3>E19 <span class="eid">EASY-027</span></h3>
+  
+  <h3 class="eq-heading">E19 <span class="eid">EASY-027</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads floating-point <code>base</code> and <code>height</code>, computes the area of a triangle (<code>area = 0.5 * base * height</code>), and prints the area.</div>
   <div class="elabel">Input</div>
@@ -6987,7 +7011,8 @@ Minutes: 15</pre>
   <pre class="esample">Area: 25.0</pre>
 </article>
 <article class="eq">
-  <h3>E20 <span class="eid">EASY-028</span></h3>
+  
+  <h3 class="eq-heading">E20 <span class="eid">EASY-028</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a non-negative integer <code>n</code>, computes the last digit as <code>n % 10</code>, and prints that digit.</div>
   <div class="elabel">Input</div>
@@ -6996,7 +7021,8 @@ Minutes: 15</pre>
   <pre class="esample">Last digit: 7</pre>
 </article>
 <article class="eq">
-  <h3>E21 <span class="eid">LAB-022</span></h3>
+  
+  <h3 class="eq-heading">E21 <span class="eid">LAB-022</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer <code>n</code>, classifies it as positive, negative or zero, and prints <code>The number &lt;n&gt; is positive.</code>, <code>The number &lt;n&gt; is negative.</code>, or <code>The number &lt;n&gt; is zero.</code></div>
   <div class="elabel">Input</div>
@@ -7005,7 +7031,8 @@ Minutes: 15</pre>
   <pre class="esample">The number 7 is positive.</pre>
 </article>
 <article class="eq">
-  <h3>E22 <span class="eid">LAB-026</span></h3>
+  
+  <h3 class="eq-heading">E22 <span class="eid">LAB-026</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer age, checks whether the person is eligible to vote (<code>age &gt;= 18</code>), and prints the result.</div>
   <div class="elabel">Input</div>
@@ -7014,7 +7041,8 @@ Minutes: 15</pre>
   <pre class="esample">Result: Eligible to vote</pre>
 </article>
 <article class="eq">
-  <h3>E23 <span class="eid">LAB-030</span></h3>
+  
+  <h3 class="eq-heading">E23 <span class="eid">LAB-030</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>N</code>, uses a <code>for</code> loop to print every integer from 1 to <code>N</code> inclusive, and prints one labeled line per number.</div>
   <div class="elabel">Input</div>
@@ -7025,7 +7053,8 @@ Number: 2
 Number: 3</pre>
 </article>
 <article class="eq">
-  <h3>E24 <span class="eid">LAB-055</span></h3>
+  
+  <h3 class="eq-heading">E24 <span class="eid">LAB-055</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a string, reverses it, and prints the reversed text.</div>
   <div class="elabel">Input</div>
@@ -7034,7 +7063,8 @@ Number: 3</pre>
   <pre class="esample">Reverse: nohtyP</pre>
 </article>
 <article class="eq">
-  <h3>E25 <span class="eid">LAB-067</span></h3>
+  
+  <h3 class="eq-heading">E25 <span class="eid">LAB-067</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two integers <code>a</code> and <code>b</code>, swaps them using <code>a, b = b, a</code>, and prints the values after the swap.</div>
   <div class="elabel">Input</div>
@@ -7042,9 +7072,10 @@ Number: 3</pre>
 9</pre>
   <div class="elabel">Output</div>
   <pre class="esample">After swap: 9 5</pre>
-</article><h2>Medium</h2>
+</article>
 <article class="eq">
-  <h3>M1 <span class="eid">LAB-023</span></h3>
+  <p class="elevel">Medium</p>
+  <h3 class="eq-heading">M1 <span class="eid">LAB-023</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads three floating-point numbers <code>a</code>, <code>b</code> and <code>c</code>, finds the largest value using nested <code>if</code> statements, and prints it.</div>
   <div class="elabel">Input</div>
@@ -7055,7 +7086,8 @@ Number: 3</pre>
   <pre class="esample">Largest: 9.2</pre>
 </article>
 <article class="eq">
-  <h3>M2 <span class="eid">LAB-025</span></h3>
+  
+  <h3 class="eq-heading">M2 <span class="eid">LAB-025</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer year, checks whether it is a leap year, and prints the result. A year is a leap year if it is divisible by 400, or divisible by 4 but not by 100.</div>
   <div class="elabel">Input</div>
@@ -7064,7 +7096,8 @@ Number: 3</pre>
   <pre class="esample">Result: Leap year</pre>
 </article>
 <article class="eq">
-  <h3>M3 <span class="eid">LAB-027</span></h3>
+  
+  <h3 class="eq-heading">M3 <span class="eid">LAB-027</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer mark between 0 and 100, assigns a grade letter, and prints it. Use <code>A</code> if <code>mark &gt;= 90</code>, <code>B</code> if <code>80 &lt;= mark &lt; 90</code>, <code>C</code> if <code>70 &lt;= mark &lt; 80</code>, and <code>D</code> otherwise.</div>
   <div class="elabel">Input</div>
@@ -7073,7 +7106,8 @@ Number: 3</pre>
   <pre class="esample">Grade: B</pre>
 </article>
 <article class="eq">
-  <h3>M4 <span class="eid">LAB-028</span></h3>
+  
+  <h3 class="eq-heading">M4 <span class="eid">LAB-028</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code>, checks whether it is prime, and prints the result. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Treat <code>1</code> as not prime.</div>
   <div class="elabel">Input</div>
@@ -7082,7 +7116,8 @@ Number: 3</pre>
   <pre class="esample">Result: Prime</pre>
 </article>
 <article class="eq">
-  <h3>M5 <span class="eid">LAB-029</span></h3>
+  
+  <h3 class="eq-heading">M5 <span class="eid">LAB-029</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads three floating-point angles in degrees, checks whether they form a valid triangle, and prints the result. The triangle is valid only if every angle is greater than 0 and the three angles add up to 180.</div>
   <div class="elabel">Input</div>
@@ -7093,7 +7128,8 @@ Number: 3</pre>
   <pre class="esample">Triangle: Valid</pre>
 </article>
 <article class="eq">
-  <h3>M6 <span class="eid">LAB-031</span></h3>
+  
+  <h3 class="eq-heading">M6 <span class="eid">LAB-031</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer <code>n</code>, computes the sum of its decimal digits using the absolute value of <code>n</code>, and prints the digit sum.</div>
   <div class="elabel">Input</div>
@@ -7102,7 +7138,8 @@ Number: 3</pre>
   <pre class="esample">Digit sum: 6</pre>
 </article>
 <article class="eq">
-  <h3>M7 <span class="eid">LAB-032</span></h3>
+  
+  <h3 class="eq-heading">M7 <span class="eid">LAB-032</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a non-negative integer <code>n</code>, forms the integer made by reversing its decimal digits, and prints the reversed value. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21.</div>
   <div class="elabel">Input</div>
@@ -7111,7 +7148,8 @@ Number: 3</pre>
   <pre class="esample">Reversed: 21</pre>
 </article>
 <article class="eq">
-  <h3>M8 <span class="eid">LAB-033</span></h3>
+  
+  <h3 class="eq-heading">M8 <span class="eid">LAB-033</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code>, prints its multiplication table for multipliers 1 through 10, and uses one line per product.</div>
   <div class="elabel">Input</div>
@@ -7129,7 +7167,8 @@ Number: 3</pre>
 3 x 10 = 30</pre>
 </article>
 <article class="eq">
-  <h3>M9 <span class="eid">LAB-034</span></h3>
+  
+  <h3 class="eq-heading">M9 <span class="eid">LAB-034</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a non-negative integer <code>n</code>, computes <code>n!</code>, and prints the factorial. Use <code>0! = 1</code> and <code>n! = 1 * 2 * ... * n</code> for <code>n &gt;= 1</code>.</div>
   <div class="elabel">Input</div>
@@ -7138,7 +7177,8 @@ Number: 3</pre>
   <pre class="esample">Factorial: 120</pre>
 </article>
 <article class="eq">
-  <h3>M10 <span class="eid">LAB-036</span></h3>
+  
+  <h3 class="eq-heading">M10 <span class="eid">LAB-036</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>N</code> and then <code>N</code> integers, finds the largest among those integers, and prints it.</div>
   <div class="elabel">Input</div>
@@ -7151,7 +7191,8 @@ Number: 3</pre>
   <pre class="esample">Largest: 25</pre>
 </article>
 <article class="eq">
-  <h3>M11 <span class="eid">LAB-038</span></h3>
+  
+  <h3 class="eq-heading">M11 <span class="eid">LAB-038</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>N</code>, prints the first <code>N</code> terms of the Fibonacci sequence, and uses <code>F1 = 0</code>, <code>F2 = 1</code>, with each later term equal to the sum of the two preceding terms.</div>
   <div class="elabel">Input</div>
@@ -7164,7 +7205,8 @@ Term 4: 2
 Term 5: 3</pre>
 </article>
 <article class="eq">
-  <h3>M12 <span class="eid">LAB-040</span></h3>
+  
+  <h3 class="eq-heading">M12 <span class="eid">LAB-040</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a non-negative integer <code>n</code>, checks whether it is a palindrome, and prints the result. A number is a palindrome if its decimal digits read the same forwards and backwards. A single-digit number is a palindrome.</div>
   <div class="elabel">Input</div>
@@ -7173,7 +7215,8 @@ Term 5: 3</pre>
   <pre class="esample">Result: Palindrome</pre>
 </article>
 <article class="eq">
-  <h3>M13 <span class="eid">LAB-052</span></h3>
+  
+  <h3 class="eq-heading">M13 <span class="eid">LAB-052</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a first name and a last name, builds the full name, repeats the first name three times with no separator, takes the first three characters of the last name, and prints all three results. Assume the last name has at least 3 characters.</div>
   <div class="elabel">Input</div>
@@ -7185,7 +7228,8 @@ Repeated: AnuAnuAnu
 Prefix: Sha</pre>
 </article>
 <article class="eq">
-  <h3>M14 <span class="eid">LAB-053</span></h3>
+  
+  <h3 class="eq-heading">M14 <span class="eid">LAB-053</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a sentence as a string, finds its length, uppercase form, lowercase form, stripped form and word list from <code>split()</code>, and prints each result.</div>
   <div class="elabel">Input</div>
@@ -7198,7 +7242,8 @@ Stripped: Hello World
 Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
 </article>
 <article class="eq">
-  <h3>M15 <span class="eid">LAB-054</span></h3>
+  
+  <h3 class="eq-heading">M15 <span class="eid">LAB-054</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a string, removes spaces, treats uppercase and lowercase as the same, checks whether the cleaned text is a palindrome, and prints the result.</div>
   <div class="elabel">Input</div>
@@ -7207,7 +7252,8 @@ Words: [&#x27;Hello&#x27;, &#x27;World&#x27;]</pre>
   <pre class="esample">Result: Palindrome</pre>
 </article>
 <article class="eq">
-  <h3>M16 <span class="eid">LAB-058</span></h3>
+  
+  <h3 class="eq-heading">M16 <span class="eid">LAB-058</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a string, counts how many times each character appears while ignoring the space character <code>&#x27; &#x27;</code>, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as <code>&lt;character&gt;:&lt;count&gt;</code>.</div>
   <div class="elabel">Input</div>
@@ -7222,7 +7268,8 @@ r:1
 d:1</pre>
 </article>
 <article class="eq">
-  <h3>M17 <span class="eid">LAB-060</span></h3>
+  
+  <h3 class="eq-heading">M17 <span class="eid">LAB-060</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads five integers into a list named <code>numbers</code>, prints the full list, and then prints each element on its own line.</div>
   <div class="elabel">Input</div>
@@ -7240,7 +7287,8 @@ Element: 40
 Element: 50</pre>
 </article>
 <article class="eq">
-  <h3>M18 <span class="eid">LAB-061</span></h3>
+  
+  <h3 class="eq-heading">M18 <span class="eid">LAB-061</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that builds a list named <code>numbers</code> and then changes it step by step.
 
@@ -7272,7 +7320,8 @@ After sort(): [10, 15, 30, 40]
 After reverse(): [40, 30, 15, 10]</pre>
 </article>
 <article class="eq">
-  <h3>M19 <span class="eid">LAB-062</span></h3>
+  
+  <h3 class="eq-heading">M19 <span class="eid">LAB-062</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads five integers into a list named <code>numbers</code>, finds the largest and smallest values, and prints both.</div>
   <div class="elabel">Input</div>
@@ -7286,7 +7335,8 @@ After reverse(): [40, 30, 15, 10]</pre>
 Smallest: 5</pre>
 </article>
 <article class="eq">
-  <h3>M20 <span class="eid">LAB-065</span></h3>
+  
+  <h3 class="eq-heading">M20 <span class="eid">LAB-065</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named <code>student</code>, prints the whole tuple, and then prints each field on its own labeled line.
 
@@ -7306,7 +7356,8 @@ Roll: 101
 CGPA: 8.5</pre>
 </article>
 <article class="eq">
-  <h3>M21 <span class="eid">LAB-069</span></h3>
+  
+  <h3 class="eq-heading">M21 <span class="eid">LAB-069</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads three course codes into empty set <code>set_a</code> and three course codes into empty set <code>set_b</code>, then computes the union, the intersection and the difference <code>set_a - set_b</code>, and prints all three results.
 
@@ -7335,7 +7386,8 @@ Intersection: [&#x27;CS103&#x27;, &#x27;MA102&#x27;]
 Difference: [&#x27;PY101&#x27;]</pre>
 </article>
 <article class="eq">
-  <h3>M22 <span class="eid">LAB-070</span></h3>
+  
+  <h3 class="eq-heading">M22 <span class="eid">LAB-070</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that builds a set named <code>values</code> and then changes it step by step.
 
@@ -7367,7 +7419,8 @@ Hint for output: convert the set to a sorted list before printing, for example <
 Values: [1, 3]</pre>
 </article>
 <article class="eq">
-  <h3>M23 <span class="eid">LAB-072</span></h3>
+  
+  <h3 class="eq-heading">M23 <span class="eid">LAB-072</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines <code>rectangle_area_perimeter(length, breadth)</code> to return area and perimeter, reads floating-point <code>length</code> and <code>breadth</code>, calls the function, and prints both results. Area is <code>length * breadth</code>. Perimeter is <code>2 * (length + breadth)</code>.</div>
   <div class="elabel">Input</div>
@@ -7378,7 +7431,8 @@ Values: [1, 3]</pre>
 Perimeter: 16.0</pre>
 </article>
 <article class="eq">
-  <h3>M24 <span class="eid">LAB-080</span></h3>
+  
+  <h3 class="eq-heading">M24 <span class="eid">LAB-080</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that uses <code>grocery = {&quot;rice&quot;: 60, &quot;oil&quot;: 140, &quot;sugar&quot;: 45}</code>, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly <code>Item not found</code>. The payable amount is price times quantity.</div>
   <div class="elabel">Input</div>
@@ -7388,7 +7442,8 @@ Perimeter: 16.0</pre>
   <pre class="esample">Payable: 280</pre>
 </article>
 <article class="eq">
-  <h3>M25 <span class="eid">LAB-088</span></h3>
+  
+  <h3 class="eq-heading">M25 <span class="eid">LAB-088</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that creates this nested dictionary named <code>records</code>:
 
@@ -7403,9 +7458,10 @@ Read one integer roll number. If that roll number is a key in <code>records</cod
   <pre class="esample">102</pre>
   <div class="elabel">Output</div>
   <pre class="esample">Student: {&#x27;name&#x27;: &#x27;Bala&#x27;, &#x27;marks&#x27;: 72, &#x27;grade&#x27;: &#x27;B&#x27;}</pre>
-</article><h2>Difficult</h2>
+</article>
 <article class="eq">
-  <h3>D1 <span class="eid">LAB-046</span></h3>
+  <p class="elevel">Difficult</p>
+  <h3 class="eq-heading">D1 <span class="eid">LAB-046</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code> and prints a right-angled triangle of stars. Row <code>i</code> contains <code>i</code> stars separated by a single space, with no leading or trailing spaces.</div>
   <div class="elabel">Input</div>
@@ -7417,7 +7473,8 @@ Read one integer roll number. If that roll number is a key in <code>records</cod
 * * * *</pre>
 </article>
 <article class="eq">
-  <h3>D2 <span class="eid">LAB-047</span></h3>
+  
+  <h3 class="eq-heading">D2 <span class="eid">LAB-047</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code> and prints an inverted right-angled triangle of stars. The first row has <code>n</code> stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces.</div>
   <div class="elabel">Input</div>
@@ -7429,7 +7486,8 @@ Read one integer roll number. If that roll number is a key in <code>records</cod
 *</pre>
 </article>
 <article class="eq">
-  <h3>D3 <span class="eid">LAB-048</span></h3>
+  
+  <h3 class="eq-heading">D3 <span class="eid">LAB-048</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code> and prints a centred number pyramid of <code>n</code> rows. Row <code>i</code> contains the integers <code>1</code> to <code>i</code> separated by single spaces, and is preceded by exactly <code>n - i</code> leading spaces. There are no trailing spaces.</div>
   <div class="elabel">Input</div>
@@ -7441,7 +7499,8 @@ Read one integer roll number. If that roll number is a key in <code>records</cod
 1 2 3 4</pre>
 </article>
 <article class="eq">
-  <h3>D4 <span class="eid">LAB-050</span></h3>
+  
+  <h3 class="eq-heading">D4 <span class="eid">LAB-050</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a positive integer <code>n</code> and prints the first <code>n</code> rows of Pascal&#x27;s triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces.</div>
   <div class="elabel">Input</div>
@@ -7454,7 +7513,8 @@ Read one integer roll number. If that roll number is a key in <code>records</cod
 1 4 6 4 1</pre>
 </article>
 <article class="eq">
-  <h3>D5 <span class="eid">LAB-073</span></h3>
+  
+  <h3 class="eq-heading">D5 <span class="eid">LAB-073</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines <code>discounted_price(price, discount=10)</code> to return the price after a percentage discount using <code>price * (100 - discount) / 100</code>. Read a floating-point <code>price</code>. Print the result with the default 10% discount, then with a second-argument discount of 25, then with the keyword argument <code>discount=5</code>.</div>
   <div class="elabel">Input</div>
@@ -7465,7 +7525,8 @@ Custom discount: 750.0
 Keyword discount: 950.0</pre>
 </article>
 <article class="eq">
-  <h3>D6 <span class="eid">LAB-076</span></h3>
+  
+  <h3 class="eq-heading">D6 <span class="eid">LAB-076</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a recursive function <code>factorial(n)</code> that returns <code>n!</code>, reads a non-negative integer <code>n</code>, calls <code>factorial(n)</code>, and prints the result. Use <code>0! = 1</code> and <code>n! = n * factorial(n - 1)</code> for <code>n &gt;= 1</code>.</div>
   <div class="elabel">Input</div>
@@ -7474,7 +7535,8 @@ Keyword discount: 950.0</pre>
   <pre class="esample">Factorial: 120</pre>
 </article>
 <article class="eq">
-  <h3>D7 <span class="eid">LAB-078</span></h3>
+  
+  <h3 class="eq-heading">D7 <span class="eid">LAB-078</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a recursive function <code>gcd(a, b)</code> with <code>gcd(a, 0) = a</code> and <code>gcd(a, b) = gcd(b, a % b)</code> for <code>b &gt; 0</code>, reads two non-negative integers <code>a</code> and <code>b</code>, calls <code>gcd(a, b)</code>, and prints the result.</div>
   <div class="elabel">Input</div>
@@ -7484,7 +7546,8 @@ Keyword discount: 950.0</pre>
   <pre class="esample">GCD: 6</pre>
 </article>
 <article class="eq">
-  <h3>D8 <span class="eid">LAB-082</span></h3>
+  
+  <h3 class="eq-heading">D8 <span class="eid">LAB-082</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads a sentence, splits it on whitespace, counts the frequency of each word after converting words to lowercase, and prints each word with its count in first-occurrence order.</div>
   <div class="elabel">Input</div>
@@ -7496,7 +7559,8 @@ or: 1
 not: 1</pre>
 </article>
 <article class="eq">
-  <h3>D9 <span class="eid">LAB-095</span></h3>
+  
+  <h3 class="eq-heading">D9 <span class="eid">LAB-095</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two strings <code>a</code> and <code>b</code>, converts both to floating-point numbers with <code>float</code>, computes <code>a / b</code> inside <code>try</code>/<code>except</code>, and prints either an error message or the quotient. Catch only <code>ValueError</code>. On <code>ValueError</code> print <code>Error: Invalid number</code>. On success print <code>Quotient: &lt;value&gt;</code>. Assume that when both convert successfully, <code>b</code> is not zero.</div>
   <div class="elabel">Input</div>
@@ -7506,7 +7570,8 @@ not: 1</pre>
   <pre class="esample">Quotient: 3.0</pre>
 </article>
 <article class="eq">
-  <h3>D10 <span class="eid">LAB-096</span></h3>
+  
+  <h3 class="eq-heading">D10 <span class="eid">LAB-096</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that uses <code>data = [10, 20, 30]</code>, reads an index as a string, converts it with <code>int</code>, reads <code>data[index]</code>, and prints either the value or an error message. Use separate <code>except</code> blocks: catch <code>ValueError</code> for a non-integer index and print <code>Error: Invalid index</code>; catch <code>IndexError</code> for an out-of-range index and print <code>Error: Index out of range</code>. On success print <code>Value: &lt;value&gt;</code>.</div>
   <div class="elabel">Input</div>
@@ -7515,7 +7580,8 @@ not: 1</pre>
   <pre class="esample">Value: 20</pre>
 </article>
 <article class="eq">
-  <h3>D11 <span class="eid">LAB-097</span></h3>
+  
+  <h3 class="eq-heading">D11 <span class="eid">LAB-097</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two operands as strings, converts both with <code>float</code>, computes the quotient using <code>try</code>, <code>except</code>, <code>else</code> and <code>finally</code>, and prints the required messages. Catch <code>ValueError</code> and <code>ZeroDivisionError</code> (one <code>except</code> may handle both). On those errors print <code>Error: Error in input or division</code>. In <code>else</code> print <code>Success: &lt;quotient&gt;</code>. In <code>finally</code> always print <code>Status: Program finished.</code>.</div>
   <div class="elabel">Input</div>
@@ -7526,7 +7592,8 @@ not: 1</pre>
 Status: Program finished.</pre>
 </article>
 <article class="eq">
-  <h3>D12 <span class="eid">LAB-098</span></h3>
+  
+  <h3 class="eq-heading">D12 <span class="eid">LAB-098</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads two operands as strings, converts both with <code>float</code>, computes their quotient, and handles errors as follows: print <code>Quotient: &lt;value&gt;</code> on success; catch <code>ValueError</code> and print <code>Error: Invalid number</code>; catch <code>ZeroDivisionError</code> and print <code>Error: Cannot divide by zero</code>; always print <code>Status: Program finished.</code> after the attempt (use <code>finally</code> or an equivalent always-run print).</div>
   <div class="elabel">Input</div>
@@ -7537,7 +7604,8 @@ Status: Program finished.</pre>
 Status: Program finished.</pre>
 </article>
 <article class="eq">
-  <h3>D13 <span class="eid">LAB-099</span></h3>
+  
+  <h3 class="eq-heading">D13 <span class="eid">LAB-099</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that reads an integer age, raises <code>ValueError</code> with the message <code>Invalid age</code> if the age is negative, catches <code>ValueError</code>, and prints either <code>Error: Invalid age</code> or <code>Age: &lt;age&gt;</code>.</div>
   <div class="elabel">Input</div>
@@ -7546,7 +7614,8 @@ Status: Program finished.</pre>
   <pre class="esample">Age: 21</pre>
 </article>
 <article class="eq">
-  <h3>D14 <span class="eid">LAB-100</span></h3>
+  
+  <h3 class="eq-heading">D14 <span class="eid">LAB-100</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a custom exception class <code>InvalidMarkError</code>, reads an integer mark, raises <code>InvalidMarkError</code> with the message <code>Mark must be between 0 and 100</code> if the mark is not between 0 and 100 inclusive, catches <code>InvalidMarkError</code>, and prints either <code>Error: Mark must be between 0 and 100</code> or <code>Mark: &lt;mark&gt;</code>.</div>
   <div class="elabel">Input</div>
@@ -7555,7 +7624,8 @@ Status: Program finished.</pre>
   <pre class="esample">Mark: 88</pre>
 </article>
 <article class="eq">
-  <h3>D15 <span class="eid">LAB-102</span></h3>
+  
+  <h3 class="eq-heading">D15 <span class="eid">LAB-102</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a class <code>Student</code> with instance attributes <code>name</code> and <code>marks</code>, and an instance method <code>display()</code> that prints <code>Name: &lt;name&gt;, Marks: &lt;marks&gt;</code>. Read the values, create one object, print the attributes, then call <code>display()</code>.
 
@@ -7573,7 +7643,8 @@ Marks: 90
 Name: Anu, Marks: 90</pre>
 </article>
 <article class="eq">
-  <h3>D16 <span class="eid">LAB-103</span></h3>
+  
+  <h3 class="eq-heading">D16 <span class="eid">LAB-103</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a class <code>Student</code> whose constructor (<code>__init__</code>) sets <code>name</code> and <code>marks</code>. Read the values, create the object, and print both fields as <code>Name: &lt;name&gt;, Marks: &lt;marks&gt;</code>.
 
@@ -7587,7 +7658,8 @@ obj = Student(name, marks)</div>
   <pre class="esample">Name: Anu, Marks: 90</pre>
 </article>
 <article class="eq">
-  <h3>D17 <span class="eid">LAB-104</span></h3>
+  
+  <h3 class="eq-heading">D17 <span class="eid">LAB-104</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a class <code>Demo</code> with:
 - a class attribute <code>college</code> set to <code>NRIU</code>
@@ -7607,7 +7679,8 @@ Class: NRIU
 Static: utility message</pre>
 </article>
 <article class="eq">
-  <h3>D18 <span class="eid">LAB-105</span></h3>
+  
+  <h3 class="eq-heading">D18 <span class="eid">LAB-105</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a class <code>Person</code> with public attribute <code>name</code>, protected attribute <code>_code</code>, and private attribute <code>__salary</code>. The constructor sets all three. Provide <code>get_salary()</code> to return the private salary. Read the values, create the object, and print the three values.
 
@@ -7623,7 +7696,8 @@ E01
   <pre class="esample">Name: Anu, Code: E01, Salary: 50000</pre>
 </article>
 <article class="eq">
-  <h3>D19 <span class="eid">LAB-106</span></h3>
+  
+  <h3 class="eq-heading">D19 <span class="eid">LAB-106</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that defines a class <code>Student</code> with private attribute <code>__marks</code> starting at <code>0</code>, and methods <code>get_marks()</code> and <code>set_marks(value)</code>. If <code>value</code> is negative, print exactly <code>Error: Invalid marks</code> and leave <code>__marks</code> unchanged. Read two integers: first a valid marks value, then an invalid marks value. Create one object, call <code>set_marks</code> with the valid value, print <code>Marks: &lt;value&gt;</code> from <code>get_marks()</code>, then call <code>set_marks</code> with the invalid value.
 
@@ -7638,7 +7712,8 @@ obj = Student()</div>
 Error: Invalid marks</pre>
 </article>
 <article class="eq">
-  <h3>D20 <span class="eid">LAB-107</span></h3>
+  
+  <h3 class="eq-heading">D20 <span class="eid">LAB-107</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates single inheritance. Define class <code>Person</code> with attribute <code>name</code>. Define subclass <code>Student</code> that also stores <code>roll</code>. Read the values, create the object, and print both fields.
 
@@ -7652,7 +7727,8 @@ obj = Student(name, roll)</div>
   <pre class="esample">Name: Anu, Roll: 101</pre>
 </article>
 <article class="eq">
-  <h3>D21 <span class="eid">LAB-108</span></h3>
+  
+  <h3 class="eq-heading">D21 <span class="eid">LAB-108</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates multiple inheritance.
 - class <code>Person</code> stores <code>name</code>
@@ -7670,7 +7746,8 @@ emp = Employee(name, salary)</div>
   <pre class="esample">Employee: Srinivas, Salary: 50000</pre>
 </article>
 <article class="eq">
-  <h3>D22 <span class="eid">LAB-108B</span></h3>
+  
+  <h3 class="eq-heading">D22 <span class="eid">LAB-108B</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates multilevel inheritance.
 - class <code>Worker</code> stores <code>name</code>
@@ -7689,7 +7766,8 @@ CSE</pre>
 Department: Srinivas manages CSE</pre>
 </article>
 <article class="eq">
-  <h3>D23 <span class="eid">LAB-110</span></h3>
+  
+  <h3 class="eq-heading">D23 <span class="eid">LAB-110</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates polymorphism with method overriding. Define class <code>Shape</code> with <code>area()</code> returning <code>0</code>. Define <code>Square</code> with a side whose <code>area()</code> returns side times side. Define <code>Circle</code> with a radius whose <code>area()</code> returns <code>round(3.14 * radius * radius, 2)</code>. Read the side and radius, create one <code>Square</code> and one <code>Circle</code>, put them in a list in that order, and print each object&#x27;s area as <code>Area: &lt;value&gt;</code>.
 
@@ -7704,7 +7782,8 @@ shapes = [Square(side), Circle(radius)]</div>
 Area: 28.26</pre>
 </article>
 <article class="eq">
-  <h3>D24 <span class="eid">LAB-111</span></h3>
+  
+  <h3 class="eq-heading">D24 <span class="eid">LAB-111</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates operator overloading. Define class <code>Point</code> with attributes <code>x</code> and <code>y</code>. Overload <code>+</code> so that <code>Point + Point</code> returns a new <code>Point</code> with summed coordinates. Overload <code>__str__</code> so that printing a point shows <code>(x, y)</code> with a comma and one space. Read four integers for two points, create the points, and print their sum as <code>Sum: &lt;point&gt;</code>.
 
@@ -7723,7 +7802,8 @@ p2 = Point(x2, y2)</div>
   <pre class="esample">Sum: (4, 6)</pre>
 </article>
 <article class="eq">
-  <h3>D25 <span class="eid">LAB-112</span></h3>
+  
+  <h3 class="eq-heading">D25 <span class="eid">LAB-112</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">Write a Python program that demonstrates abstraction with the <code>abc</code> module. Define abstract class <code>Shape</code> with abstract method <code>area()</code>. Define concrete subclass <code>Square</code> that stores a side and implements <code>area()</code> as side times side. Read the side, create <code>Square(side)</code>, and print <code>Area: &lt;value&gt;</code>. Do not instantiate <code>Shape</code>.
 
@@ -7786,16 +7866,27 @@ obj = Square(side)</div>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Export</title>
+  <title>External Lab Question Bank</title>
   <style>
-    @page { size: A4 portrait; margin: 12mm; }
-    * { box-sizing: border-box; }
+    @page {
+      size: A4 portrait;
+      margin: 16mm 14mm 16mm 14mm;
+    }
+    html, body { height: auto; }
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
     body {
       margin: 0;
-      padding: 16px;
+      padding: 12mm 10mm;
       color: #111;
       background: #fff;
-      font: 15px/1.5 Georgia, "Times New Roman", Times, serif;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", "Times New Roman", Times, serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      text-rendering: optimizeLegibility;
     }
     .toolbar {
       position: sticky;
@@ -7804,53 +7895,75 @@ obj = Square(side)</div>
       display: flex;
       justify-content: flex-end;
       gap: 8px;
-      padding: 8px 0 12px;
+      padding: 0 0 12px;
       background: #fff;
     }
     .toolbar button {
       min-height: 40px;
       padding: 8px 14px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
+      border: 1px solid #888;
+      border-radius: 0;
       background: #f7f7f7;
       font: 600 0.9rem "Segoe UI", Tahoma, sans-serif;
       cursor: pointer;
     }
-    h2 {
-      margin: 20px 0 10px;
-      font: 700 1.15rem "Segoe UI", Tahoma, sans-serif;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-      page-break-after: avoid;
+    .sheet-header {
+      text-align: center;
+      margin: 0 0 14pt;
+      padding: 0 0 10pt;
+      border-bottom: 2.5px double #222;
     }
-    h2:first-of-type { margin-top: 0; }
+    .sheet-header .subject {
+      font-size: 13pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 4pt;
+    }
+    .sheet-header .paper-title {
+      font-size: 11.5pt;
+      font-weight: 600;
+      margin: 0;
+    }
     .eq {
-      break-inside: avoid;
-      page-break-inside: avoid;
-      margin: 0 0 14px;
-      padding: 0 0 12px;
-      border-bottom: 1px solid #e5e5e5;
+      margin: 0 0 18pt;
+      padding: 0;
     }
-    .eq h3 {
-      margin: 0 0 8px;
-      font: 700 1rem Consolas, "Courier New", monospace;
+    .elevel {
+      margin: 0 0 8pt;
+      font-size: 11pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .eq-heading {
+      font-size: 12.5pt;
+      font-weight: 700;
+      margin: 0 0 10pt;
+      padding: 0 0 4pt;
+      border-bottom: 1px solid #999;
     }
     .eid {
-      margin-left: 8px;
+      margin-left: 0.5em;
       font-weight: 600;
-      font-size: 0.85rem;
-      color: #555;
+      font-size: 11pt;
+      color: #333;
+      font-family: Consolas, "Courier New", monospace;
     }
     .elabel {
-      margin: 8px 0 4px;
-      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
-      letter-spacing: 0.06em;
+      margin: 10pt 0 4pt;
+      font-size: 10pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #555;
+      color: #333;
     }
     .eprose {
+      text-align: justify;
+      hyphens: auto;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
+      word-wrap: break-word;
     }
     .eprose code {
       font-family: Consolas, "Courier New", monospace;
@@ -7859,17 +7972,50 @@ obj = Square(side)</div>
     }
     .esample {
       margin: 0;
-      padding: 8px 10px;
-      border: 1px solid #ddd;
-      background: #fafafa;
-      font: 0.9rem/1.45 Consolas, "Courier New", monospace;
+      padding: 7pt 8pt;
+      border: 1px solid #bbb;
+      background: #f7f7f7;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 10pt;
+      line-height: 1.4;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
+      word-break: break-word;
     }
     @media print {
       .toolbar { display: none !important; }
-      body { padding: 0; }
-      .eq { border-bottom-color: #ccc; }
+      body {
+        padding: 0;
+        font-size: 11.5pt;
+        line-height: 1.45;
+      }
+      .sheet-header {
+        border-bottom-color: #000;
+        margin-bottom: 10pt;
+      }
+      .eq {
+        break-before: page;
+        page-break-before: always;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin: 0;
+      }
+      .eq:first-of-type {
+        break-before: auto;
+        page-break-before: auto;
+      }
+      .eq-heading {
+        break-after: avoid-page;
+        page-break-after: avoid;
+      }
+      .elabel {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .esample {
+        background: #f2f2f2;
+        border-color: #999;
+      }
     }
   </style>
 </head>

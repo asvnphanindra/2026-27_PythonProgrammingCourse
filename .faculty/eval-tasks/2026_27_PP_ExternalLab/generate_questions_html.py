@@ -137,16 +137,20 @@ def bank_sort_key(q: dict) -> tuple:
     return ("Z", 0, q["id"])
 
 
-def render_export_question(q: dict) -> str:
-    """Minimal card for the export/print page (active bank only)."""
+def render_export_question(q: dict, *, level: str, show_level: bool) -> str:
+    """One print page per task — styled like the lab eval sheet PDF."""
     bank = html.escape(q.get("bank_no") or q["id"])
     lab_id = html.escape(q["id"])
     task = format_inline(q.get("task") or "")
     inp = html.escape(q.get("input") or "")
     out = html.escape(q.get("output") or "")
+    level_line = (
+        f'<p class="elevel">{html.escape(level)}</p>' if show_level else ""
+    )
     return f"""
 <article class="eq">
-  <h3>{bank} <span class="eid">{lab_id}</span></h3>
+  {level_line}
+  <h3 class="eq-heading">{bank} <span class="eid">{lab_id}</span></h3>
   <div class="elabel">Task</div>
   <div class="eprose">{task}</div>
   <div class="elabel">Input</div>
@@ -157,13 +161,22 @@ def render_export_question(q: dict) -> str:
 
 
 def build_export_body(by_level: dict[str, list[dict]]) -> str:
-    parts: list[str] = []
+    parts: list[str] = [
+        """
+<header class="sheet-header">
+  <p class="subject">Python Programming</p>
+  <p class="paper-title">External Lab Question Bank</p>
+</header>
+"""
+    ]
     for level in LEVELS:
         items = sorted(by_level.get(level, []), key=bank_sort_key)
         if not items:
             continue
-        parts.append(f"<h2>{html.escape(level)}</h2>")
-        parts.extend(render_export_question(q) for q in items)
+        for i, q in enumerate(items):
+            parts.append(
+                render_export_question(q, level=level, show_level=(i == 0))
+            )
     return "".join(parts)
 
 
@@ -902,16 +915,27 @@ def main() -> None:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Export</title>
+  <title>External Lab Question Bank</title>
   <style>
-    @page {{ size: A4 portrait; margin: 12mm; }}
-    * {{ box-sizing: border-box; }}
+    @page {{
+      size: A4 portrait;
+      margin: 16mm 14mm 16mm 14mm;
+    }}
+    html, body {{ height: auto; }}
+    * {{
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }}
     body {{
       margin: 0;
-      padding: 16px;
+      padding: 12mm 10mm;
       color: #111;
       background: #fff;
-      font: 15px/1.5 Georgia, "Times New Roman", Times, serif;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", "Times New Roman", Times, serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      text-rendering: optimizeLegibility;
     }}
     .toolbar {{
       position: sticky;
@@ -920,53 +944,75 @@ def main() -> None:
       display: flex;
       justify-content: flex-end;
       gap: 8px;
-      padding: 8px 0 12px;
+      padding: 0 0 12px;
       background: #fff;
     }}
     .toolbar button {{
       min-height: 40px;
       padding: 8px 14px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
+      border: 1px solid #888;
+      border-radius: 0;
       background: #f7f7f7;
       font: 600 0.9rem "Segoe UI", Tahoma, sans-serif;
       cursor: pointer;
     }}
-    h2 {{
-      margin: 20px 0 10px;
-      font: 700 1.15rem "Segoe UI", Tahoma, sans-serif;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-      page-break-after: avoid;
+    .sheet-header {{
+      text-align: center;
+      margin: 0 0 14pt;
+      padding: 0 0 10pt;
+      border-bottom: 2.5px double #222;
     }}
-    h2:first-of-type {{ margin-top: 0; }}
+    .sheet-header .subject {{
+      font-size: 13pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 4pt;
+    }}
+    .sheet-header .paper-title {{
+      font-size: 11.5pt;
+      font-weight: 600;
+      margin: 0;
+    }}
     .eq {{
-      break-inside: avoid;
-      page-break-inside: avoid;
-      margin: 0 0 14px;
-      padding: 0 0 12px;
-      border-bottom: 1px solid #e5e5e5;
+      margin: 0 0 18pt;
+      padding: 0;
     }}
-    .eq h3 {{
-      margin: 0 0 8px;
-      font: 700 1rem Consolas, "Courier New", monospace;
+    .elevel {{
+      margin: 0 0 8pt;
+      font-size: 11pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }}
+    .eq-heading {{
+      font-size: 12.5pt;
+      font-weight: 700;
+      margin: 0 0 10pt;
+      padding: 0 0 4pt;
+      border-bottom: 1px solid #999;
     }}
     .eid {{
-      margin-left: 8px;
+      margin-left: 0.5em;
       font-weight: 600;
-      font-size: 0.85rem;
-      color: #555;
+      font-size: 11pt;
+      color: #333;
+      font-family: Consolas, "Courier New", monospace;
     }}
     .elabel {{
-      margin: 8px 0 4px;
-      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
-      letter-spacing: 0.06em;
+      margin: 10pt 0 4pt;
+      font-size: 10pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #555;
+      color: #333;
     }}
     .eprose {{
+      text-align: justify;
+      hyphens: auto;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
+      word-wrap: break-word;
     }}
     .eprose code {{
       font-family: Consolas, "Courier New", monospace;
@@ -975,17 +1021,50 @@ def main() -> None:
     }}
     .esample {{
       margin: 0;
-      padding: 8px 10px;
-      border: 1px solid #ddd;
-      background: #fafafa;
-      font: 0.9rem/1.45 Consolas, "Courier New", monospace;
+      padding: 7pt 8pt;
+      border: 1px solid #bbb;
+      background: #f7f7f7;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 10pt;
+      line-height: 1.4;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
+      word-break: break-word;
     }}
     @media print {{
       .toolbar {{ display: none !important; }}
-      body {{ padding: 0; }}
-      .eq {{ border-bottom-color: #ccc; }}
+      body {{
+        padding: 0;
+        font-size: 11.5pt;
+        line-height: 1.45;
+      }}
+      .sheet-header {{
+        border-bottom-color: #000;
+        margin-bottom: 10pt;
+      }}
+      .eq {{
+        break-before: page;
+        page-break-before: always;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin: 0;
+      }}
+      .eq:first-of-type {{
+        break-before: auto;
+        page-break-before: auto;
+      }}
+      .eq-heading {{
+        break-after: avoid-page;
+        page-break-after: avoid;
+      }}
+      .elabel {{
+        break-after: avoid;
+        page-break-after: avoid;
+      }}
+      .esample {{
+        background: #f2f2f2;
+        border-color: #999;
+      }}
     }}
   </style>
 </head>
