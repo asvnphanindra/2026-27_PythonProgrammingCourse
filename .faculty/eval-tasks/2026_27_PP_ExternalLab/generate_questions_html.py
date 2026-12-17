@@ -46,14 +46,14 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
     if q.get("new") and q.get("description"):
         desc = f'<p class="desc">{html.escape(q["description"])}</p>'
     note = ""
-    if q.get("stdin_testable") is False:
+    if q.get("review_note"):
+        note = f'<p class="review-note">{html.escape(q["review_note"])}</p>'
+    elif q.get("stdin_testable") is False:
         note = (
             '<p class="review-note">Needs reframing: no stdin. '
             "Rewrite so the program reads input and prints output, "
             "then public/private tests can use different inputs.</p>"
         )
-        if q.get("review_note"):
-            note = f'<p class="review-note">{html.escape(q["review_note"])}</p>'
     if q.get("task") and q.get("input") is not None and q.get("output") is not None:
         combined = (
             f"Task:\n{q['task']}\n\nInput:\n{q['input']}\n\nOutput:\n{q['output']}"
@@ -72,12 +72,15 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
     stdin_ok = "true" if q.get("stdin_testable", True) else "false"
     badges = f'<span class="badge level {level}">{html.escape(q["level"])}</span>'
     if q.get("skipped"):
-        badges += '<span class="badge skipped">Skipped</span>'
+        badges += '<span class="badge skipped">Skipped · validation</span>'
+    elif q.get("held"):
+        badges += '<span class="badge held">Held · quota</span>'
     elif q.get("stdin_testable") is False:
         badges += '<span class="badge needs-input">No stdin</span>'
     skipped_attr = "true" if q.get("skipped") else "false"
+    held_attr = "true" if q.get("held") else "false"
     return f"""
-<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}" data-skipped="{skipped_attr}">
+<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}" data-skipped="{skipped_attr}" data-held="{held_attr}">
   <header class="q-head">
     <div class="q-head-main">
       <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {qid}" aria-pressed="false">{MARK_ICON}</button>
@@ -146,8 +149,10 @@ def render_extra_view(
 
 def main() -> None:
     questions = json.loads(SRC.read_text(encoding="utf-8"))
-    active = [q for q in questions if not q.get("skipped")]
+    # Active bank excludes validation skips and quota holds.
+    active = [q for q in questions if not q.get("skipped") and not q.get("held")]
     skipped = [q for q in questions if q.get("skipped")]
+    held = [q for q in questions if q.get("held")]
     counts = Counter(q["level"] for q in active)
     needs_input = [q for q in active if q.get("stdin_testable") is False]
     by_level = {level: [q for q in active if q["level"] == level] for level in LEVELS}
@@ -167,10 +172,19 @@ def main() -> None:
     views.append(
         render_extra_view(
             "skipped",
-            "Skipped",
-            f"Skipped · {len(skipped)} questions · excluded from the active Easy/Medium/Difficult bank",
+            "Skipped (validation)",
+            f"Skipped · validation · {len(skipped)} questions · not suitable for public/private stdin tests",
             skipped,
             id_prefix="skipped-",
+        )
+    )
+    views.append(
+        render_extra_view(
+            "held",
+            "Held (quota)",
+            f"Held · quota · {len(held)} questions · stdin-testable but outside the 25-per-level active bank",
+            held,
+            id_prefix="held-",
         )
     )
     tabs = []
@@ -186,7 +200,11 @@ def main() -> None:
     )
     tabs.append(
         f'<button type="button" class="tab tab-skipped" data-view="skipped">'
-        f"Skipped ({len(skipped)})</button>"
+        f"Skipped · validation ({len(skipped)})</button>"
+    )
+    tabs.append(
+        f'<button type="button" class="tab tab-held" data-view="held">'
+        f"Held · quota ({len(held)})</button>"
     )
     tabs.append(
         '<button type="button" class="tab tab-marked" data-view="marked">'
@@ -391,6 +409,7 @@ def main() -> None:
     .tab[data-view="difficult"].active {{ background: #b71c1c; }}
     .tab[data-view="needs-input"].active {{ background: #ef6c00; }}
     .tab[data-view="skipped"].active {{ background: #546e7a; }}
+    .tab[data-view="held"].active {{ background: #6a1b9a; }}
     .tab[data-view="marked"].active {{ background: #e65100; }}
     .view-summary {{
       margin: 0 0 14px;
@@ -467,7 +486,8 @@ def main() -> None:
     .badge.level.medium {{ background: var(--medium-bg); color: var(--medium-fg); }}
     .badge.level.difficult {{ background: var(--difficult-bg); color: var(--difficult-fg); }}
     .badge.needs-input,
-    .badge.skipped {{
+    .badge.skipped,
+    .badge.held {{
       display: inline-flex;
       align-items: center;
       padding: 2px 8px;
@@ -487,6 +507,14 @@ def main() -> None:
     html[data-theme="dark"] .badge.skipped {{
       background: #37474f;
       color: #cfd8dc;
+    }}
+    .badge.held {{
+      background: #f3e5f5;
+      color: #6a1b9a;
+    }}
+    html[data-theme="dark"] .badge.held {{
+      background: #4a148c;
+      color: #e1bee7;
     }}
     .review-note {{
       margin: 0;
@@ -761,7 +789,7 @@ def main() -> None:
     </button>
   </div>
   <h1>Python Programming — External Lab Question Bank</h1>
-  <p class="sub">2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped {len(skipped)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
+  <p class="sub">2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped (validation) {len(skipped)} · Held (quota) {len(held)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
     {"".join(tabs)}
   </nav>
@@ -872,7 +900,7 @@ def main() -> None:
       copyMarkedBtn.disabled = ids.length === 0;
       ids.forEach((qid) => {{
         const source = document.querySelector(
-          `.level-view[data-view="easy"] article.q[data-qid="${{qid}}"], .level-view[data-view="medium"] article.q[data-qid="${{qid}}"], .level-view[data-view="difficult"] article.q[data-qid="${{qid}}"], .level-view[data-view="needs-input"] article.q[data-qid="${{qid}}"], .level-view[data-view="skipped"] article.q[data-qid="${{qid}}"]`
+          `.level-view[data-view="easy"] article.q[data-qid="${{qid}}"], .level-view[data-view="medium"] article.q[data-qid="${{qid}}"], .level-view[data-view="difficult"] article.q[data-qid="${{qid}}"], .level-view[data-view="needs-input"] article.q[data-qid="${{qid}}"], .level-view[data-view="skipped"] article.q[data-qid="${{qid}}"], .level-view[data-view="held"] article.q[data-qid="${{qid}}"]`
         );
         if (!source) return;
         const card = source.cloneNode(true);

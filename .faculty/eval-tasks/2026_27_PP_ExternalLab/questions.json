@@ -166,7 +166,9 @@
     "task": "Write a Python program that reads integers `p`, `q` and `r`, evaluates `p - q + r * 2`, and prints the result with a short note on operator precedence.",
     "input": "10\n4\n3",
     "output": "Result: 12\nMultiplication is performed before subtraction and addition.",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-017",
@@ -192,7 +194,9 @@
     "task": "Write a Python program that reads `principal`, `time_years` and `rate`, computes `Amount = principal * (1 + rate / 100) ** time_years` and `CI = Amount - principal`, and prints both.",
     "input": "1000\n2\n5",
     "output": "Amount: 1102.5\nCompound interest: 102.5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-019",
@@ -260,7 +264,9 @@
     "task": "Write a Python program that reads three floating-point numbers `a`, `b` and `c`, computes `average = (a + b + c) / 3`, and prints the average.",
     "input": "10\n20\n30",
     "output": "Average: 20.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-024",
@@ -288,7 +294,9 @@
     "task": "Write a Python program that reads a floating-point `side`, computes the area of a square (`area = side * side`) and the perimeter of a square (`perimeter = 4 * side`), and prints both.",
     "input": "4",
     "output": "Area: 16.0\nPerimeter: 16.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-026",
@@ -302,7 +310,9 @@
     "task": "Write a Python program that reads a floating-point distance in kilometres, converts it with `metres = km * 1000`, and prints the result in metres.",
     "input": "2.5",
     "output": "Metres: 2500.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-027",
@@ -344,7 +354,9 @@
     "task": "Write a Python program that reads a Fahrenheit temperature, converts it with `celsius = (fahrenheit - 32) * 5 / 9`, and prints the Celsius value.",
     "input": "98.6",
     "output": "Celsius: 37.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-030",
@@ -358,7 +370,9 @@
     "task": "Write a Python program that reads a floating-point `side`, computes the volume of a cube (`volume = side * side * side`), and prints the volume.",
     "input": "3",
     "output": "Volume: 27.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-031",
@@ -372,7 +386,9 @@
     "task": "Write a Python program that reads a single character `ch`, computes `code = ord(ch)`, and prints the ASCII code.",
     "input": "A",
     "output": "ASCII: 65",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-032",
@@ -386,7 +402,9 @@
     "task": "Write a Python program that reads a floating-point `value`, rounds it to 2 decimal places with `round(value, 2)`, and prints the rounded result.",
     "input": "3.14159",
     "output": "Rounded: 3.14",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "EASY-033",
@@ -400,7 +418,9 @@
     "task": "Write a Python program that reads two integers `a` and `b`, computes `abs(a - b)`, and prints the absolute difference.",
     "input": "10\n3",
     "output": "Absolute difference: 7",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-022",
@@ -439,7 +459,9 @@
     "task": "Write a Python program that reads three floating-point numbers `a`, `b` and `c`, finds the smallest value using nested `if` statements, and prints it.",
     "input": "4.5\n9.2\n7.1",
     "output": "Smallest: 4.5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-025",
@@ -582,7 +604,9 @@
     "task": "Write a Python program that reads a positive integer `N`, finds all prime numbers from 1 to `N` inclusive, and prints them. Do not print `1`. If there is no prime in that range, print exactly `Prime: none`.",
     "input": "10",
     "output": "Prime: 2\nPrime: 3\nPrime: 5\nPrime: 7",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-036",
@@ -608,7 +632,9 @@
     "task": "Write a Python program that reads a positive integer `N` and then `N` floating-point numbers, computes their sum and average, and prints both.",
     "input": "3\n10\n20\n30",
     "output": "Sum: 60.0\nAverage: 20.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-038",
@@ -634,7 +660,9 @@
     "task": "Write a Python program that reads a positive 3-digit integer `n`, checks whether it is an Armstrong number, and prints the result. It is Armstrong if the sum of the cubes of its digits equals `n`.",
     "input": "153",
     "output": "Result: Armstrong",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-040",
@@ -660,7 +688,9 @@
     "task": "Write a Python program that reads a positive integer `n`, uses a `while` loop to print its multiplication table for multipliers 1 through 10, and prints one line per product in the form `<n> x <i> = <product>`.",
     "input": "3",
     "output": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15\n3 x 6 = 18\n3 x 7 = 21\n3 x 8 = 24\n3 x 9 = 27\n3 x 10 = 30",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-042",
@@ -673,7 +703,9 @@
     "task": "Write a Python program that reads a non-negative integer `n`, counts how many decimal digits it has, and prints the count. For example, `1205` has 4 digits and `0` has 1 digit.",
     "input": "1205",
     "output": "Digits: 4",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-043",
@@ -798,7 +830,9 @@
     "task": "Write a Python program that reads a positive integer `n` and prints Floyd's triangle with `n` rows. Consecutive positive integers start from 1. Row `i` has `i` numbers separated by single spaces, with no leading or trailing spaces.",
     "input": "4",
     "output": "1\n2 3\n4 5 6\n7 8 9 10",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-052",
@@ -863,7 +897,9 @@
     "task": "Write a Python program that reads a sentence, counts vowels (`a e i o u`, either case), consonants (other letters), digit characters and space characters, and prints the four counts.",
     "input": "Hi 2 you!",
     "output": "Vowels: 3, Consonants: 2, Digits: 1, Spaces: 2",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-058",
@@ -889,7 +925,9 @@
     "task": "Write a Python program that reads two strings, ignores letter case and spaces, checks whether they are anagrams of each other, and prints the result. Two strings are anagrams if they contain exactly the same characters with the same frequencies.",
     "input": "Listen\nSilent",
     "output": "Result: Anagram",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-060",
@@ -941,7 +979,9 @@
     "task": "Write a Python program that reads a positive integer `n` and then `n` integers, builds a new list with duplicates removed while keeping the first occurrence of each value, and prints the new list.",
     "input": "6\n1\n2\n2\n3\n1\n4",
     "output": "Unique: [1, 2, 3, 4]",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-065",
@@ -967,7 +1007,9 @@
     "task": "Write a Python program that reads four integers for two points, builds `point1 = (x1, y1)` and `point2 = (x2, y2)`, combines them into one tuple, takes the last two values, unpacks `point1` into two variables, and prints all three results.\n\nHint: create the tuples from input values, for example:\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\npoint1 = (x1, y1)\npoint2 = (x2, y2)",
     "input": "2\n5\n7\n1",
     "output": "Combined: (2, 5, 7, 1)\nLast two: (7, 1)\nUnpacked: 2 5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-067",
@@ -993,7 +1035,9 @@
     "task": "Write a Python program that reads four integer scores into an empty list, converts the list to a tuple named `scores`, finds the maximum and minimum values, and prints both.\n\nHint: start with an empty list and add the input values, for example:\nvalues = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nvalues.append(element1)\nvalues.append(element2)\nvalues.append(element3)\nvalues.append(element4)\nscores = tuple(values)",
     "input": "18\n22\n15\n25",
     "output": "Maximum: 25\nMinimum: 15",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-069",
@@ -1032,7 +1076,9 @@
     "task": "Write a Python program that reads five roll numbers into an empty list, converts the list to a set, counts the unique roll numbers, and prints the count.\n\nHint: start with an empty list and add the input values, for example:\nrolls = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nelement4 = int(input())\nelement5 = int(input())\nrolls.append(element1)\nrolls.append(element2)\nrolls.append(element3)\nrolls.append(element4)\nrolls.append(element5)",
     "input": "11\n12\n11\n13\n12",
     "output": "Unique rolls: 3",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-072",
@@ -1114,7 +1160,9 @@
     "task": "Write a Python program that defines a recursive function `fib(k)` with `fib(0) = 0` and `fib(1) = 1`, reads a positive integer `n`, and prints `fib(0)` through `fib(n - 1)`.",
     "input": "5",
     "output": "Term 0: 0\nTerm 1: 1\nTerm 2: 1\nTerm 3: 2\nTerm 4: 3",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-078",
@@ -1168,7 +1216,9 @@
     "task": "Write a Python program that starts with an empty dictionary named `phonebook`, reads two names and two phone numbers, stores them in the dictionary, then reads a new number for the first name and updates that entry. Print the keys, values and items as lists, print the second name's number using `get`, remove the second name using `pop`, and print the final dictionary.\n\nHint: start with an empty dictionary and add key-value pairs, for example:\nphonebook = {}\nname1 = input()\nnumber1 = input()\nname2 = input()\nnumber2 = input()\nphonebook[name1] = number1\nphonebook[name2] = number2\nThen read `new_number` and update with `phonebook[name1] = new_number`.",
     "input": "Anu\n9876500001\nBala\n9876500002\n9999900001",
     "output": "Keys: ['Anu', 'Bala']\nValues: ['9999900001', '9876500002']\nItems: [('Anu', '9999900001'), ('Bala', '9876500002')]\nBala: 9876500002\nPhonebook: {'Anu': '9999900001'}",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-082",
@@ -1209,7 +1259,9 @@
     "task": "Write a Python program that starts with an empty dictionary named `marks`, reads three student names and three integer marks, stores each name-mark pair in the dictionary, then iterates through the dictionary in insertion order and prints each student as `Name: <name>, Marks: <marks>`.\n\nHint: start with an empty dictionary and add elements, for example:\nmarks = {}\nname1 = input()\nmark1 = int(input())\nname2 = input()\nmark2 = int(input())\nname3 = input()\nmark3 = int(input())\nmarks[name1] = mark1\nmarks[name2] = mark2\nmarks[name3] = mark3",
     "input": "Anu\n88\nBala\n72\nChitra\n95",
     "output": "Name: Anu, Marks: 88\nName: Bala, Marks: 72\nName: Chitra, Marks: 95",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-085",
@@ -1448,7 +1500,9 @@
     "task": "Write a Python program that keeps reading lines until a valid integer is entered, catches `ValueError` from `int(...)` for each invalid line, prints `Error: Invalid input, try again` for each such line, then prints `Integer: <value>` for the valid integer and stops. A valid integer is any line that `int(...)` accepts, including negative integers.",
     "input": "abc\n12.5\n7",
     "output": "Error: Invalid input, try again\nError: Invalid input, try again\nInteger: 7",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
+    "held": true
   },
   {
     "id": "LAB-102",
