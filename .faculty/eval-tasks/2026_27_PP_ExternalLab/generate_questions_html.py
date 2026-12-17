@@ -165,7 +165,7 @@ def build_export_body(by_level: dict[str, list[dict]]) -> str:
         """
 <header class="sheet-header">
   <p class="subject">Python Programming</p>
-  <p class="paper-title">External Lab Question Bank</p>
+  <p class="paper-title">External Lab Questions</p>
   <p class="paper-meta">Academic Year 2026–27 · Semester 1</p>
 </header>
 <section class="instructions">
@@ -289,7 +289,7 @@ def main() -> None:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>2026-27 PP External Lab — Question Bank</title>
+  <title>2026-27 PP External Lab — Questions</title>
   <style>
     @page {{ size: A4 portrait; margin: 14mm; }}
     *, *::before, *::after {{ box-sizing: border-box; }}
@@ -868,7 +868,7 @@ def main() -> None:
       <span id="theme-toggle-label">Dark</span>
     </button>
   </div>
-  <h1>Python Programming — External Lab Question Bank</h1>
+  <h1>Python Programming — External Lab Questions</h1>
   <p class="sub">2026-27 · {len(active)} active · Easy {counts["Easy"]} · Medium {counts["Medium"]} · Difficult {counts["Difficult"]} · Skipped (validation) {len(skipped)} · Held (quota) {len(held)} · Needs input {len(needs_input)} · bookmark to mark · Copy for portal pastes Task/Input/Output text</p>
   <nav class="tabs" aria-label="Question views">
     {"".join(tabs)}
@@ -927,11 +927,17 @@ def main() -> None:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>External Lab Question Bank</title>
+  <title>External Lab Questions</title>
   <style>
     @page {{
       size: A4 portrait;
-      margin: 16mm 14mm 16mm 14mm;
+      margin: 16mm 14mm 18mm 14mm;
+      @bottom-center {{
+        content: counter(page);
+        font-family: "Palatino Linotype", Palatino, "Book Antiqua", "Times New Roman", Times, serif;
+        font-size: 9pt;
+        color: #333;
+      }}
     }}
     html, body {{ height: auto; }}
     * {{
