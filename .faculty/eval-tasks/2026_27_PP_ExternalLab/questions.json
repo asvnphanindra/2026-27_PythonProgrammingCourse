@@ -10,7 +10,8 @@
     "task": "Write a Python program that reads a name and an age, computes `age_next_year = age + 1` and `birth_year = 2026 - age`, and prints the results.",
     "input": "Anu\n20",
     "output": "Name: Anu\nAge: 20\nAge next year: 21\nBirth year: 2006",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E1"
   },
   {
     "id": "LAB-005",
@@ -23,7 +24,8 @@
     "task": "Write a Python program that reads two floating-point numbers `a` and `b`, computes sum (`a + b`), difference (`a - b`), product (`a * b`) and average (`(a + b) / 2`), and prints the results.",
     "input": "12.5\n7.5",
     "output": "Sum: 20.0\nDifference: 5.0\nProduct: 93.75\nAverage: 10.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E2"
   },
   {
     "id": "LAB-006",
@@ -36,7 +38,8 @@
     "task": "Write a Python program that reads an integer `quantity` and a floating-point `price`, computes `total = quantity * price`, and prints the total together with the types of `quantity`, `price` and `total`.",
     "input": "3\n12.5",
     "output": "Total: 37.5\nType of quantity: <class 'int'>\nType of price: <class 'float'>\nType of total: <class 'float'>",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E3"
   },
   {
     "id": "LAB-007",
@@ -49,7 +52,8 @@
     "task": "Write a Python program that reads a Celsius temperature, converts it with `fahrenheit = (celsius * 9 / 5) + 32`, and prints the Fahrenheit value.",
     "input": "25",
     "output": "Fahrenheit: 77.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E4"
   },
   {
     "id": "LAB-008",
@@ -62,7 +66,8 @@
     "task": "Write a Python program that reads two integers `a` and `b`, swaps them without a third named variable, and prints the values after the swap.",
     "input": "10\n20",
     "output": "After swap: 20 10",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E5"
   },
   {
     "id": "LAB-009",
@@ -75,7 +80,8 @@
     "task": "Write a Python program that reads floating-point `length` and `breadth`, computes area as `length * breadth` and perimeter as `2 * (length + breadth)`, and prints both.",
     "input": "5\n3",
     "output": "Area: 15.0\nPerimeter: 16.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E6"
   },
   {
     "id": "LAB-010",
@@ -88,7 +94,8 @@
     "task": "Write a Python program that reads two integers `a` and `b`, computes sum, difference, product, true division, floor division, remainder and power, and prints each result.",
     "input": "10\n3",
     "output": "Sum: 13\nDifference: 7\nProduct: 30\nDivision: 3.3333333333333335\nFloor division: 3\nRemainder: 1\nPower: 1000",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E7"
   },
   {
     "id": "LAB-011",
@@ -101,7 +108,8 @@
     "task": "Write a Python program that reads an integer `n`, decides whether it is even using `n % 2 == 0`, and prints `True` or `False`.",
     "input": "8",
     "output": "Even: True",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E8"
   },
   {
     "id": "LAB-012",
@@ -114,7 +122,8 @@
     "task": "Write a Python program that reads two integers `a` and `b`, compares them with `>`, `<`, `>=`, `<=`, `==` and `!=`, and prints each comparison result.",
     "input": "5\n3",
     "output": "a > b: True\na < b: False\na >= b: True\na <= b: False\na == b: False\na != b: True",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E9"
   },
   {
     "id": "LAB-013",
@@ -127,7 +136,8 @@
     "task": "Write a Python program that reads `age` and `experience`, checks whether `age >= 18` and `experience >= 2`, and prints whether the candidate is eligible.",
     "input": "20\n3",
     "output": "Eligibility: Eligible",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E10"
   },
   {
     "id": "LAB-014",
@@ -140,7 +150,8 @@
     "task": "Write a Python program that reads a word and a character, tests membership with `in` and `not in`, and prints both Boolean results.",
     "input": "python\ny",
     "output": "In word: True\nNot in word: False",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E11"
   },
   {
     "id": "LAB-015",
@@ -153,7 +164,8 @@
     "task": "Write a Python program that reads three integers into list `a`, sets `b = a` and `c` to a new list with the same three values, then prints the `is` / `is not` comparisons between `a`, `b` and `c`.",
     "input": "1\n2\n3",
     "output": "a is b: True\na is c: False\na is not b: False\na is not c: True",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E12"
   },
   {
     "id": "LAB-016",
@@ -162,10 +174,10 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Task:\nWrite a Python program that reads integers `p`, `q` and `r`, evaluates `p - q + r * 2`, and prints the result with a short note on operator precedence.\n\nInput:\n10\n4\n3\n\nOutput:\nResult: 12\nMultiplication is performed before subtraction and addition.",
-    "task": "Write a Python program that reads integers `p`, `q` and `r`, evaluates `p - q + r * 2`, and prints the result with a short note on operator precedence.",
+    "text": "Task:\nWrite a Python program that reads integers `p`, `q` and `r`, evaluates `p - q + r * 2`, and prints the result.\n\nInput:\n10\n4\n3\n\nOutput:\nResult: 12",
+    "task": "Write a Python program that reads integers `p`, `q` and `r`, evaluates `p - q + r * 2`, and prints the result.",
     "input": "10\n4\n3",
-    "output": "Result: 12\nMultiplication is performed before subtraction and addition.",
+    "output": "Result: 12",
     "stdin_testable": true,
     "review_note": "Held: outside the 25-per-level active bank (syllabus quota). Still stdin-testable; not excluded for validation reasons.",
     "held": true
@@ -181,7 +193,8 @@
     "task": "Write a Python program that reads `principal`, `time_years` and `rate`, computes `SI = (principal * time_years * rate) / 100`, and prints the simple interest.",
     "input": "1000\n2\n5",
     "output": "Simple interest: 100.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E13"
   },
   {
     "id": "LAB-018",
@@ -205,11 +218,12 @@
     "topic": "Python fundamentals",
     "level": "Easy",
     "marks": 25,
-    "text": "Task:\nWrite a Python program that reads integers `a`, `b` and `c`, evaluates `a + b * c` and `(a + b) * c`, and prints both results with a note that parentheses change the order of evaluation.\n\nInput:\n2\n3\n4\n\nOutput:\nWithout parentheses: 14\nWith parentheses: 20\nParentheses change the order of evaluation, so the two results may differ.",
-    "task": "Write a Python program that reads integers `a`, `b` and `c`, evaluates `a + b * c` and `(a + b) * c`, and prints both results with a note that parentheses change the order of evaluation.",
+    "text": "Task:\nWrite a Python program that reads integers `a`, `b` and `c`, evaluates `a + b * c` and `(a + b) * c`, and prints both results.\n\nInput:\n2\n3\n4\n\nOutput:\nWithout parentheses: 14\nWith parentheses: 20",
+    "task": "Write a Python program that reads integers `a`, `b` and `c`, evaluates `a + b * c` and `(a + b) * c`, and prints both results.",
     "input": "2\n3\n4",
-    "output": "Without parentheses: 14\nWith parentheses: 20\nParentheses change the order of evaluation, so the two results may differ.",
-    "stdin_testable": true
+    "output": "Without parentheses: 14\nWith parentheses: 20",
+    "stdin_testable": true,
+    "bank_no": "E14"
   },
   {
     "id": "LAB-020",
@@ -222,7 +236,8 @@
     "task": "Write a Python program that reads a positive integer `n`, computes the sum of the first `n` natural numbers using `n * (n + 1) / 2`, and prints the sum.",
     "input": "10",
     "output": "Sum: 55.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E15"
   },
   {
     "id": "EASY-021",
@@ -236,7 +251,8 @@
     "task": "Write a Python program that reads an integer `n`, computes its square and cube, and prints both results.",
     "input": "3",
     "output": "Square: 9\nCube: 27",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E16"
   },
   {
     "id": "EASY-022",
@@ -250,7 +266,8 @@
     "task": "Write a Python program that reads a floating-point `radius`, uses `pi = 3.14` to compute the area of a circle (`area = pi * radius * radius`) and the circumference of a circle (`circumference = 2 * pi * radius`), and prints both.",
     "input": "7",
     "output": "Area: 153.86\nCircumference: 43.96",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E17"
   },
   {
     "id": "EASY-023",
@@ -280,7 +297,8 @@
     "task": "Write a Python program that reads non-negative `total_minutes`, computes `hours = total_minutes // 60` and `minutes = total_minutes % 60`, and prints both.",
     "input": "135",
     "output": "Hours: 2\nMinutes: 15",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E18"
   },
   {
     "id": "EASY-025",
@@ -326,7 +344,8 @@
     "task": "Write a Python program that reads floating-point `base` and `height`, computes the area of a triangle (`area = 0.5 * base * height`), and prints the area.",
     "input": "10\n5",
     "output": "Area: 25.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E19"
   },
   {
     "id": "EASY-028",
@@ -340,7 +359,8 @@
     "task": "Write a Python program that reads a non-negative integer `n`, computes the last digit as `n % 10`, and prints that digit.",
     "input": "457",
     "output": "Last digit: 7",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E20"
   },
   {
     "id": "EASY-029",
@@ -433,7 +453,8 @@
     "task": "Write a Python program that reads an integer `n`, classifies it as positive, negative or zero, and prints `The number <n> is positive.`, `The number <n> is negative.`, or `The number <n> is zero.`",
     "input": "7",
     "output": "The number 7 is positive.",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E21"
   },
   {
     "id": "LAB-023",
@@ -446,7 +467,8 @@
     "task": "Write a Python program that reads three floating-point numbers `a`, `b` and `c`, finds the largest value using nested `if` statements, and prints it.",
     "input": "4.5\n9.2\n7.1",
     "output": "Largest: 9.2",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M1"
   },
   {
     "id": "LAB-024",
@@ -474,7 +496,8 @@
     "task": "Write a Python program that reads an integer year, checks whether it is a leap year, and prints the result. A year is a leap year if it is divisible by 400, or divisible by 4 but not by 100.",
     "input": "2024",
     "output": "Result: Leap year",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M2"
   },
   {
     "id": "LAB-026",
@@ -487,7 +510,8 @@
     "task": "Write a Python program that reads an integer age, checks whether the person is eligible to vote (`age >= 18`), and prints the result.",
     "input": "20",
     "output": "Result: Eligible to vote",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E22"
   },
   {
     "id": "LAB-027",
@@ -500,7 +524,8 @@
     "task": "Write a Python program that reads an integer mark between 0 and 100, assigns a grade letter, and prints it. Use `A` if `mark >= 90`, `B` if `80 <= mark < 90`, `C` if `70 <= mark < 80`, and `D` otherwise.",
     "input": "85",
     "output": "Grade: B",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M3"
   },
   {
     "id": "LAB-028",
@@ -513,7 +538,8 @@
     "task": "Write a Python program that reads a positive integer `n`, checks whether it is prime, and prints the result. A prime number is an integer greater than 1 with no positive divisor other than 1 and itself. Treat `1` as not prime.",
     "input": "7",
     "output": "Result: Prime",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M4"
   },
   {
     "id": "LAB-029",
@@ -526,7 +552,8 @@
     "task": "Write a Python program that reads three floating-point angles in degrees, checks whether they form a valid triangle, and prints the result. The triangle is valid only if every angle is greater than 0 and the three angles add up to 180.",
     "input": "60\n60\n60",
     "output": "Triangle: Valid",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M5"
   },
   {
     "id": "LAB-030",
@@ -539,7 +566,8 @@
     "task": "Write a Python program that reads a positive integer `N`, uses a `for` loop to print every integer from 1 to `N` inclusive, and prints one labeled line per number.",
     "input": "3",
     "output": "Number: 1\nNumber: 2\nNumber: 3",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E23"
   },
   {
     "id": "LAB-031",
@@ -552,7 +580,8 @@
     "task": "Write a Python program that reads an integer `n`, computes the sum of its decimal digits using the absolute value of `n`, and prints the digit sum.",
     "input": "-123",
     "output": "Digit sum: 6",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M6"
   },
   {
     "id": "LAB-032",
@@ -565,7 +594,8 @@
     "task": "Write a Python program that reads a non-negative integer `n`, forms the integer made by reversing its decimal digits, and prints the reversed value. Leading zeros in the reverse need not be kept; for example, 120 reversed is 21.",
     "input": "120",
     "output": "Reversed: 21",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M7"
   },
   {
     "id": "LAB-033",
@@ -578,7 +608,8 @@
     "task": "Write a Python program that reads a positive integer `n`, prints its multiplication table for multipliers 1 through 10, and uses one line per product.",
     "input": "3",
     "output": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15\n3 x 6 = 18\n3 x 7 = 21\n3 x 8 = 24\n3 x 9 = 27\n3 x 10 = 30",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M8"
   },
   {
     "id": "LAB-034",
@@ -591,7 +622,8 @@
     "task": "Write a Python program that reads a non-negative integer `n`, computes `n!`, and prints the factorial. Use `0! = 1` and `n! = 1 * 2 * ... * n` for `n >= 1`.",
     "input": "5",
     "output": "Factorial: 120",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M9"
   },
   {
     "id": "LAB-035",
@@ -619,7 +651,8 @@
     "task": "Write a Python program that reads a positive integer `N` and then `N` integers, finds the largest among those integers, and prints it.",
     "input": "4\n12\n7\n25\n9",
     "output": "Largest: 25",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M10"
   },
   {
     "id": "LAB-037",
@@ -647,7 +680,8 @@
     "task": "Write a Python program that reads a positive integer `N`, prints the first `N` terms of the Fibonacci sequence, and uses `F1 = 0`, `F2 = 1`, with each later term equal to the sum of the two preceding terms.",
     "input": "5",
     "output": "Term 1: 0\nTerm 2: 1\nTerm 3: 1\nTerm 4: 2\nTerm 5: 3",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M11"
   },
   {
     "id": "LAB-039",
@@ -675,7 +709,8 @@
     "task": "Write a Python program that reads a non-negative integer `n`, checks whether it is a palindrome, and prints the result. A number is a palindrome if its decimal digits read the same forwards and backwards. A single-digit number is a palindrome.",
     "input": "121",
     "output": "Result: Palindrome",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M12"
   },
   {
     "id": "LAB-041",
@@ -763,7 +798,8 @@
     "task": "Write a Python program that reads a positive integer `n` and prints a right-angled triangle of stars. Row `i` contains `i` stars separated by a single space, with no leading or trailing spaces.",
     "input": "4",
     "output": "*\n* *\n* * *\n* * * *",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D1"
   },
   {
     "id": "LAB-047",
@@ -776,7 +812,8 @@
     "task": "Write a Python program that reads a positive integer `n` and prints an inverted right-angled triangle of stars. The first row has `n` stars and each next row has one fewer. Stars on a row are separated by a single space, with no leading or trailing spaces.",
     "input": "4",
     "output": "* * * *\n* * *\n* *\n*",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D2"
   },
   {
     "id": "LAB-048",
@@ -789,7 +826,8 @@
     "task": "Write a Python program that reads a positive integer `n` and prints a centred number pyramid of `n` rows. Row `i` contains the integers `1` to `i` separated by single spaces, and is preceded by exactly `n - i` leading spaces. There are no trailing spaces.",
     "input": "4",
     "output": "   1\n  1 2\n 1 2 3\n1 2 3 4",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D3"
   },
   {
     "id": "LAB-049",
@@ -817,7 +855,8 @@
     "task": "Write a Python program that reads a positive integer `n` and prints the first `n` rows of Pascal's triangle. Entries on the same row are separated by a single space, with no leading or trailing spaces.",
     "input": "5",
     "output": "1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D4"
   },
   {
     "id": "LAB-051",
@@ -845,7 +884,8 @@
     "task": "Write a Python program that reads a first name and a last name, builds the full name, repeats the first name three times with no separator, takes the first three characters of the last name, and prints all three results. Assume the last name has at least 3 characters.",
     "input": "Anu\nSharma",
     "output": "Full name: Anu Sharma\nRepeated: AnuAnuAnu\nPrefix: Sha",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M13"
   },
   {
     "id": "LAB-053",
@@ -858,7 +898,8 @@
     "task": "Write a Python program that reads a sentence as a string, finds its length, uppercase form, lowercase form, stripped form and word list from `split()`, and prints each result.",
     "input": "  Hello World  ",
     "output": "Length: 15\nUpper:   HELLO WORLD  \nLower:   hello world  \nStripped: Hello World\nWords: ['Hello', 'World']",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M14"
   },
   {
     "id": "LAB-054",
@@ -871,7 +912,8 @@
     "task": "Write a Python program that reads a string, removes spaces, treats uppercase and lowercase as the same, checks whether the cleaned text is a palindrome, and prints the result.",
     "input": "A man a plan a canal Panama",
     "output": "Result: Palindrome",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M15"
   },
   {
     "id": "LAB-055",
@@ -884,7 +926,8 @@
     "task": "Write a Python program that reads a string, reverses it, and prints the reversed text.",
     "input": "Python",
     "output": "Reverse: nohtyP",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E24"
   },
   {
     "id": "LAB-056",
@@ -912,7 +955,8 @@
     "task": "Write a Python program that reads a string, counts how many times each character appears while ignoring the space character `' '`, and prints each character with its count. Counting is case-sensitive. Print characters in first-occurrence order, one per line, as `<character>:<count>`.",
     "input": "hello world",
     "output": "h:1\ne:1\nl:3\no:2\nw:1\nr:1\nd:1",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M16"
   },
   {
     "id": "LAB-059",
@@ -940,7 +984,8 @@
     "task": "Write a Python program that reads five integers into a list named `numbers`, prints the full list, and then prints each element on its own line.",
     "input": "10\n20\n30\n40\n50",
     "output": "Numbers: [10, 20, 30, 40, 50]\nElement: 10\nElement: 20\nElement: 30\nElement: 40\nElement: 50",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M17"
   },
   {
     "id": "LAB-061",
@@ -953,7 +998,8 @@
     "task": "Write a Python program that builds a list named `numbers` and then changes it step by step.\n\n1. Start with `numbers = []`.\n2. Read three integers and append each one to `numbers` (do not print yet). One of these three values will be `20`, so `remove(20)` later is safe.\n3. Call `numbers.append(40)`, then print `After append(40): <list>`.\n4. Call `numbers.insert(1, 15)`, then print `After insert(1, 15): <list>`.\n5. Call `numbers.remove(20)`, then print `After remove(20): <list>`.\n6. Call `numbers.sort()`, then print `After sort(): <list>`.\n7. Call `numbers.reverse()`, then print `After reverse(): <list>`.\n\nHint example for steps 1–2:\nnumbers = []\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nnumbers.append(element1)\nnumbers.append(element2)\nnumbers.append(element3)",
     "input": "10\n20\n30",
     "output": "After append(40): [10, 20, 30, 40]\nAfter insert(1, 15): [10, 15, 20, 30, 40]\nAfter remove(20): [10, 15, 30, 40]\nAfter sort(): [10, 15, 30, 40]\nAfter reverse(): [40, 30, 15, 10]",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M18"
   },
   {
     "id": "LAB-062",
@@ -966,7 +1012,8 @@
     "task": "Write a Python program that reads five integers into a list named `numbers`, finds the largest and smallest values, and prints both.",
     "input": "12\n5\n28\n9\n17",
     "output": "Largest: 28\nSmallest: 5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M19"
   },
   {
     "id": "LAB-063",
@@ -994,7 +1041,8 @@
     "task": "Write a Python program that reads a name, a roll number and a CGPA, stores them in a tuple named `student`, prints the whole tuple, and then prints each field on its own labeled line.\n\nHint: build the tuple from the input values, for example:\nname = input()\nroll = int(input())\ncgpa = float(input())\nstudent = (name, roll, cgpa)",
     "input": "Anu\n101\n8.5",
     "output": "Student: ('Anu', 101, 8.5)\nName: Anu\nRoll: 101\nCGPA: 8.5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M20"
   },
   {
     "id": "LAB-066",
@@ -1022,7 +1070,8 @@
     "task": "Write a Python program that reads two integers `a` and `b`, swaps them using `a, b = b, a`, and prints the values after the swap.",
     "input": "5\n9",
     "output": "After swap: 9 5",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "E25"
   },
   {
     "id": "LAB-068",
@@ -1050,7 +1099,8 @@
     "task": "Write a Python program that reads three course codes into empty set `set_a` and three course codes into empty set `set_b`, then computes the union, the intersection and the difference `set_a - set_b`, and prints all three results.\n\nHint: start with empty sets and add elements, for example:\nset_a = set()\nset_b = set()\na1 = input()\na2 = input()\na3 = input()\nset_a.add(a1)\nset_a.add(a2)\nset_a.add(a3)\nDo the same for `set_b` with three more inputs.\n\nHint for output: convert each result to a sorted list before printing, for example `print(f\"Union: {sorted(set_a | set_b)}\")`, so the order is fixed.",
     "input": "PY101\nMA102\nCS103\nMA102\nCS103\nEN104",
     "output": "Union: ['CS103', 'EN104', 'MA102', 'PY101']\nIntersection: ['CS103', 'MA102']\nDifference: ['PY101']",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M21"
   },
   {
     "id": "LAB-070",
@@ -1063,7 +1113,8 @@
     "task": "Write a Python program that builds a set named `values` and then changes it step by step.\n\n1. Start with `values = set()`.\n2. Read three integers. Add each one with `values.add(...)`.\n3. Read one integer `to_remove`. Call `values.remove(to_remove)`. Assume this value is already in the set.\n4. Read one integer `to_discard`. Call `values.discard(to_discard)`. This must not raise an error if the value is missing.\n5. Print whether `3` is in the set as `Contains 3: <True or False>`.\n6. Print the final set as `Values: <list>`.\n\nHint example for steps 1–2:\nvalues = set()\nelement1 = int(input())\nelement2 = int(input())\nelement3 = int(input())\nvalues.add(element1)\nvalues.add(element2)\nvalues.add(element3)\n\nHint for output: convert the set to a sorted list before printing, for example `print(f\"Values: {sorted(values)}\")`, so the order is fixed.",
     "input": "1\n2\n3\n2\n9",
     "output": "Contains 3: True\nValues: [1, 3]",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M22"
   },
   {
     "id": "LAB-071",
@@ -1091,7 +1142,8 @@
     "task": "Write a Python program that defines `rectangle_area_perimeter(length, breadth)` to return area and perimeter, reads floating-point `length` and `breadth`, calls the function, and prints both results. Area is `length * breadth`. Perimeter is `2 * (length + breadth)`.",
     "input": "5\n3",
     "output": "Area: 15.0\nPerimeter: 16.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M23"
   },
   {
     "id": "LAB-073",
@@ -1104,7 +1156,8 @@
     "task": "Write a Python program that defines `discounted_price(price, discount=10)` to return the price after a percentage discount using `price * (100 - discount) / 100`. Read a floating-point `price`. Print the result with the default 10% discount, then with a second-argument discount of 25, then with the keyword argument `discount=5`.",
     "input": "1000",
     "output": "Default discount: 900.0\nCustom discount: 750.0\nKeyword discount: 950.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D5"
   },
   {
     "id": "LAB-074",
@@ -1147,7 +1200,8 @@
     "task": "Write a Python program that defines a recursive function `factorial(n)` that returns `n!`, reads a non-negative integer `n`, calls `factorial(n)`, and prints the result. Use `0! = 1` and `n! = n * factorial(n - 1)` for `n >= 1`.",
     "input": "5",
     "output": "Factorial: 120",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D6"
   },
   {
     "id": "LAB-077",
@@ -1175,7 +1229,8 @@
     "task": "Write a Python program that defines a recursive function `gcd(a, b)` with `gcd(a, 0) = a` and `gcd(a, b) = gcd(b, a % b)` for `b > 0`, reads two non-negative integers `a` and `b`, calls `gcd(a, b)`, and prints the result.",
     "input": "48\n18",
     "output": "GCD: 6",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D7"
   },
   {
     "id": "LAB-079",
@@ -1203,7 +1258,8 @@
     "task": "Write a Python program that uses `grocery = {\"rice\": 60, \"oil\": 140, \"sugar\": 45}`, reads an item name and an integer quantity, and prints the payable amount if the item exists, or prints exactly `Item not found`. The payable amount is price times quantity.",
     "input": "oil\n2",
     "output": "Payable: 280",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M24"
   },
   {
     "id": "LAB-081",
@@ -1231,7 +1287,8 @@
     "task": "Write a Python program that reads a sentence, splits it on whitespace, counts the frequency of each word after converting words to lowercase, and prints each word with its count in first-occurrence order.",
     "input": "To be or not to be",
     "output": "to: 2\nbe: 2\nor: 1\nnot: 1",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D8"
   },
   {
     "id": "LAB-083",
@@ -1319,7 +1376,8 @@
     "task": "Write a Python program that creates this nested dictionary named `records`:\n\nrecords = {\n  101: {\"name\": \"Anu\", \"marks\": 88, \"grade\": \"A\"},\n  102: {\"name\": \"Bala\", \"marks\": 72, \"grade\": \"B\"},\n  103: {\"name\": \"Chitra\", \"marks\": 95, \"grade\": \"A\"}\n}\n\nRead one integer roll number. If that roll number is a key in `records`, print `Student: <inner dictionary>`; otherwise print exactly `Student: Not found`.",
     "input": "102",
     "output": "Student: {'name': 'Bala', 'marks': 72, 'grade': 'B'}",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "M25"
   },
   {
     "id": "LAB-089",
@@ -1422,7 +1480,8 @@
     "task": "Write a Python program that reads two strings `a` and `b`, converts both to floating-point numbers with `float`, computes `a / b` inside `try`/`except`, and prints either an error message or the quotient. Catch only `ValueError`. On `ValueError` print `Error: Invalid number`. On success print `Quotient: <value>`. Assume that when both convert successfully, `b` is not zero.",
     "input": "12\n4",
     "output": "Quotient: 3.0",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D9"
   },
   {
     "id": "LAB-096",
@@ -1435,7 +1494,8 @@
     "task": "Write a Python program that uses `data = [10, 20, 30]`, reads an index as a string, converts it with `int`, reads `data[index]`, and prints either the value or an error message. Use separate `except` blocks: catch `ValueError` for a non-integer index and print `Error: Invalid index`; catch `IndexError` for an out-of-range index and print `Error: Index out of range`. On success print `Value: <value>`.",
     "input": "1",
     "output": "Value: 20",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D10"
   },
   {
     "id": "LAB-097",
@@ -1448,7 +1508,8 @@
     "task": "Write a Python program that reads two operands as strings, converts both with `float`, computes the quotient using `try`, `except`, `else` and `finally`, and prints the required messages. Catch `ValueError` and `ZeroDivisionError` (one `except` may handle both). On those errors print `Error: Error in input or division`. In `else` print `Success: <quotient>`. In `finally` always print `Status: Program finished.`.",
     "input": "12\n4",
     "output": "Success: 3.0\nStatus: Program finished.",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D11"
   },
   {
     "id": "LAB-098",
@@ -1461,7 +1522,8 @@
     "task": "Write a Python program that reads two operands as strings, converts both with `float`, computes their quotient, and handles errors as follows: print `Quotient: <value>` on success; catch `ValueError` and print `Error: Invalid number`; catch `ZeroDivisionError` and print `Error: Cannot divide by zero`; always print `Status: Program finished.` after the attempt (use `finally` or an equivalent always-run print).",
     "input": "12\n4",
     "output": "Quotient: 3.0\nStatus: Program finished.",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D12"
   },
   {
     "id": "LAB-099",
@@ -1474,7 +1536,8 @@
     "task": "Write a Python program that reads an integer age, raises `ValueError` with the message `Invalid age` if the age is negative, catches `ValueError`, and prints either `Error: Invalid age` or `Age: <age>`.",
     "input": "21",
     "output": "Age: 21",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D13"
   },
   {
     "id": "LAB-100",
@@ -1487,7 +1550,8 @@
     "task": "Write a Python program that defines a custom exception class `InvalidMarkError`, reads an integer mark, raises `InvalidMarkError` with the message `Mark must be between 0 and 100` if the mark is not between 0 and 100 inclusive, catches `InvalidMarkError`, and prints either `Error: Mark must be between 0 and 100` or `Mark: <mark>`.",
     "input": "88",
     "output": "Mark: 88",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D14"
   },
   {
     "id": "LAB-101",
@@ -1515,7 +1579,8 @@
     "task": "Write a Python program that defines a class `Student` with instance attributes `name` and `marks`, and an instance method `display()` that prints `Name: <name>, Marks: <marks>`. Read the values, create one object, print the attributes, then call `display()`.\n\nname = input()\nmarks = int(input())\nobj = Student()\nobj.name = name\nobj.marks = marks",
     "input": "Anu\n90",
     "output": "Name: Anu\nMarks: 90\nName: Anu, Marks: 90",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D15"
   },
   {
     "id": "LAB-103",
@@ -1528,7 +1593,8 @@
     "task": "Write a Python program that defines a class `Student` whose constructor (`__init__`) sets `name` and `marks`. Read the values, create the object, and print both fields as `Name: <name>, Marks: <marks>`.\n\nname = input()\nmarks = int(input())\nobj = Student(name, marks)",
     "input": "Anu\n90",
     "output": "Name: Anu, Marks: 90",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D16"
   },
   {
     "id": "LAB-104",
@@ -1541,7 +1607,8 @@
     "task": "Write a Python program that defines a class `Demo` with:\n- a class attribute `college` set to `NRIU`\n- an instance method `set_name(self, name)` that stores `name` in `self.name` and prints `Instance: <name>`\n- a class method `show_college(cls)` with `@classmethod` that prints `Class: <college>`\n- a static method `info()` with `@staticmethod` that prints `Static: utility message`\n\nRead a name string, create one `Demo` object, call `obj.set_name(name)`, then call `Demo.show_college()` and `Demo.info()`.\n\nname = input()\nobj = Demo()",
     "input": "Anu",
     "output": "Instance: Anu\nClass: NRIU\nStatic: utility message",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D17"
   },
   {
     "id": "LAB-105",
@@ -1554,7 +1621,8 @@
     "task": "Write a Python program that defines a class `Person` with public attribute `name`, protected attribute `_code`, and private attribute `__salary`. The constructor sets all three. Provide `get_salary()` to return the private salary. Read the values, create the object, and print the three values.\n\nname = input()\ncode = input()\nsalary = int(input())\nobj = Person(name, code, salary)",
     "input": "Anu\nE01\n50000",
     "output": "Name: Anu, Code: E01, Salary: 50000",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D18"
   },
   {
     "id": "LAB-106",
@@ -1567,7 +1635,8 @@
     "task": "Write a Python program that defines a class `Student` with private attribute `__marks` starting at `0`, and methods `get_marks()` and `set_marks(value)`. If `value` is negative, print exactly `Error: Invalid marks` and leave `__marks` unchanged. Read two integers: first a valid marks value, then an invalid marks value. Create one object, call `set_marks` with the valid value, print `Marks: <value>` from `get_marks()`, then call `set_marks` with the invalid value.\n\nvalid_marks = int(input())\ninvalid_marks = int(input())\nobj = Student()",
     "input": "85\n-1",
     "output": "Marks: 85\nError: Invalid marks",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D19"
   },
   {
     "id": "LAB-107",
@@ -1580,7 +1649,8 @@
     "task": "Write a Python program that demonstrates single inheritance. Define class `Person` with attribute `name`. Define subclass `Student` that also stores `roll`. Read the values, create the object, and print both fields.\n\nname = input()\nroll = int(input())\nobj = Student(name, roll)",
     "input": "Anu\n101",
     "output": "Name: Anu, Roll: 101",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D20"
   },
   {
     "id": "LAB-108",
@@ -1594,7 +1664,8 @@
     "output": "Employee: Srinivas, Salary: 50000",
     "text": "Task:\nWrite a Python program that demonstrates multiple inheritance.\n- class `Person` stores `name`\n- class `Job` stores `salary`\n- class `Employee(Person, Job)` has a constructor that sets both, and a method `details()` that prints `Employee: <name>, Salary: <salary>`\nRead `name` and `salary`, create one `Employee`, and call `details()`.\n\nname = input()\nsalary = int(input())\nemp = Employee(name, salary)\n\nInput:\nSrinivas\n50000\n\nOutput:\nEmployee: Srinivas, Salary: 50000",
     "stdin_testable": true,
-    "description": "Multiple inheritance with Employee(Person, Job)."
+    "description": "Multiple inheritance with Employee(Person, Job).",
+    "bank_no": "D21"
   },
   {
     "id": "LAB-108B",
@@ -1609,7 +1680,8 @@
     "output": "Role: Srinivas is an employee\nDepartment: Srinivas manages CSE",
     "text": "Task:\nWrite a Python program that demonstrates multilevel inheritance.\n- class `Worker` stores `name`\n- class `Staff(Worker)` has `show_role()` that prints `Role: <name> is an employee`\n- class `Manager(Staff)` has `show_department(dept)` that prints `Department: <name> manages <dept>`\nRead `name` and `dept`, create one `Manager`, call `show_role()`, then call `show_department(dept)`.\n\nname = input()\ndept = input()\nmgr = Manager(name)\n\nInput:\nSrinivas\nCSE\n\nOutput:\nRole: Srinivas is an employee\nDepartment: Srinivas manages CSE",
     "stdin_testable": true,
-    "description": "Multilevel inheritance with Worker → Staff → Manager."
+    "description": "Multilevel inheritance with Worker → Staff → Manager.",
+    "bank_no": "D22"
   },
   {
     "id": "LAB-109",
@@ -1637,7 +1709,8 @@
     "task": "Write a Python program that demonstrates polymorphism with method overriding. Define class `Shape` with `area()` returning `0`. Define `Square` with a side whose `area()` returns side times side. Define `Circle` with a radius whose `area()` returns `round(3.14 * radius * radius, 2)`. Read the side and radius, create one `Square` and one `Circle`, put them in a list in that order, and print each object's area as `Area: <value>`.\n\nside = int(input())\nradius = int(input())\nshapes = [Square(side), Circle(radius)]",
     "input": "4\n3",
     "output": "Area: 16\nArea: 28.26",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D23"
   },
   {
     "id": "LAB-111",
@@ -1650,7 +1723,8 @@
     "task": "Write a Python program that demonstrates operator overloading. Define class `Point` with attributes `x` and `y`. Overload `+` so that `Point + Point` returns a new `Point` with summed coordinates. Overload `__str__` so that printing a point shows `(x, y)` with a comma and one space. Read four integers for two points, create the points, and print their sum as `Sum: <point>`.\n\nx1 = int(input())\ny1 = int(input())\nx2 = int(input())\ny2 = int(input())\np1 = Point(x1, y1)\np2 = Point(x2, y2)",
     "input": "1\n2\n3\n4",
     "output": "Sum: (4, 6)",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D24"
   },
   {
     "id": "LAB-112",
@@ -1663,7 +1737,8 @@
     "task": "Write a Python program that demonstrates abstraction with the `abc` module. Define abstract class `Shape` with abstract method `area()`. Define concrete subclass `Square` that stores a side and implements `area()` as side times side. Read the side, create `Square(side)`, and print `Area: <value>`. Do not instantiate `Shape`.\n\nside = int(input())\nobj = Square(side)",
     "input": "5",
     "output": "Area: 25",
-    "stdin_testable": true
+    "stdin_testable": true,
+    "bank_no": "D25"
   },
   {
     "id": "LAB-113",

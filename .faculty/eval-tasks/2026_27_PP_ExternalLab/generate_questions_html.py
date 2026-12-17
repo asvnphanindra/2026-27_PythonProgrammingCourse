@@ -67,6 +67,8 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
         combined = q["text"]
         body = section_block("Question", q["text"], "task")
     qid = html.escape(q["id"])
+    bank_no = q.get("bank_no")
+    title = html.escape(bank_no) if bank_no else qid
     copy_id = html.escape(f"{id_prefix}{q['id']}-all")
     level = html.escape(q["level"].lower())
     stdin_ok = "true" if q.get("stdin_testable", True) else "false"
@@ -79,20 +81,26 @@ def render_question(q: dict, *, id_prefix: str = "") -> str:
         badges += '<span class="badge needs-input">No stdin</span>'
     skipped_attr = "true" if q.get("skipped") else "false"
     held_attr = "true" if q.get("held") else "false"
+    bank_attr = html.escape(bank_no) if bank_no else ""
+    ref_bits = []
+    if bank_no:
+        ref_bits.append(f'<span class="lab-ref" title="Original lab id">{qid}</span>')
+    ref_bits.append(f"<span>{html.escape(source)}</span>")
+    ref_bits.append('<span class="dot" aria-hidden="true">·</span>')
+    ref_bits.append(f'<span>{html.escape(q["topic"])}</span>')
+    submeta = "\n          ".join(ref_bits)
     return f"""
-<article class="q" data-qid="{qid}" data-level="{level}" data-stdin-testable="{stdin_ok}" data-skipped="{skipped_attr}" data-held="{held_attr}">
+<article class="q" data-qid="{qid}" data-bank-no="{bank_attr}" data-level="{level}" data-stdin-testable="{stdin_ok}" data-skipped="{skipped_attr}" data-held="{held_attr}">
   <header class="q-head">
     <div class="q-head-main">
-      <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {qid}" aria-pressed="false">{MARK_ICON}</button>
+      <button type="button" class="mark" data-qid="{qid}" title="Mark question" aria-label="Mark {html.escape(bank_no or q['id'])}" aria-pressed="false">{MARK_ICON}</button>
       <div class="q-titles">
         <div class="q-title-row">
-          <span class="qid">{qid}</span>
+          <span class="qid">{title}</span>
           {badges}
         </div>
         <div class="q-submeta">
-          <span>{html.escape(source)}</span>
-          <span class="dot" aria-hidden="true">·</span>
-          <span>{html.escape(q["topic"])}</span>
+          {submeta}
         </div>
       </div>
     </div>
@@ -472,6 +480,10 @@ def main() -> None:
     .qid {{
       font: 700 1rem Consolas, "Courier New", monospace;
       color: var(--text);
+    }}
+    .lab-ref {{
+      font: 600 0.85rem Consolas, "Courier New", monospace;
+      color: var(--text-muted);
     }}
     .badge.level {{
       display: inline-flex;
