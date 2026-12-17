@@ -6773,7 +6773,19 @@ Integer: 7</textarea>
 <header class="sheet-header">
   <p class="subject">Python Programming</p>
   <p class="paper-title">External Lab Question Bank</p>
+  <p class="paper-meta">Academic Year 2026–27 · Semester 1</p>
 </header>
+<section class="instructions">
+  <h2>Instructions</h2>
+  <ol>
+    <li>Each page is one task. Read the <strong>Task</strong>, then use the sample <strong>Input</strong> and <strong>Output</strong> as the required I/O format.</li>
+    <li>Write a complete Python program for the assigned task. Match the exact output text and labels shown in the sample.</li>
+    <li>Every <code>input</code> call must include a clear prompt string — do not use empty <code>input()</code>.</li>
+    <li>Use 4-space indentation; do not mix tabs and spaces.</li>
+    <li>Use meaningful <code>snake_case</code> names for variables and functions; use <code>PascalCase</code> for classes. Do not use cryptic single-letter or abbreviated names unless the question itself requires them.</li>
+    <li>Put spaces around operators. Follow the sample Input: one value per line, in the order shown.</li>
+  </ol>
+</section>
 
 <article class="eq">
   <p class="elevel">Easy</p>
@@ -7923,7 +7935,39 @@ obj = Square(side)</div>
     .sheet-header .paper-title {
       font-size: 11.5pt;
       font-weight: 600;
+      margin: 0 0 4pt;
+    }
+    .sheet-header .paper-meta {
+      font-size: 10.5pt;
+      font-weight: 600;
       margin: 0;
+      color: #222;
+    }
+    .instructions {
+      margin: 0 0 14pt;
+      padding: 8pt 10pt;
+      border: 1px solid #888;
+      font-size: 10pt;
+      line-height: 1.35;
+    }
+    .instructions h2 {
+      font-size: 11pt;
+      font-weight: 700;
+      margin: 0 0 6pt;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+    .instructions ol {
+      margin: 0;
+      padding-left: 1.35em;
+    }
+    .instructions li {
+      margin: 0 0 3pt;
+    }
+    .instructions code {
+      font-family: Consolas, "Courier New", monospace;
+      font-weight: 700;
+      font-size: 0.95em;
     }
     .eq {
       margin: 0 0 18pt;
@@ -7993,16 +8037,18 @@ obj = Square(side)</div>
         border-bottom-color: #000;
         margin-bottom: 10pt;
       }
+      .instructions {
+        font-size: 9.5pt;
+        margin-bottom: 0;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
       .eq {
         break-before: page;
         page-break-before: always;
         break-inside: avoid;
         page-break-inside: avoid;
         margin: 0;
-      }
-      .eq:first-of-type {
-        break-before: auto;
-        page-break-before: auto;
       }
       .eq-heading {
         break-after: avoid-page;
