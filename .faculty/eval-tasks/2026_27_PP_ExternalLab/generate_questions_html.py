@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -129,6 +130,43 @@ def render_level_view(level: str, questions: list[dict], active: bool) -> str:
 </section>"""
 
 
+def bank_sort_key(q: dict) -> tuple:
+    m = re.match(r"([EMD])(\d+)$", q.get("bank_no") or "")
+    if m:
+        return (m.group(1), int(m.group(2)))
+    return ("Z", 0, q["id"])
+
+
+def render_export_question(q: dict) -> str:
+    """Minimal card for the export/print page (active bank only)."""
+    bank = html.escape(q.get("bank_no") or q["id"])
+    lab_id = html.escape(q["id"])
+    task = format_inline(q.get("task") or "")
+    inp = html.escape(q.get("input") or "")
+    out = html.escape(q.get("output") or "")
+    return f"""
+<article class="eq">
+  <h3>{bank} <span class="eid">{lab_id}</span></h3>
+  <div class="elabel">Task</div>
+  <div class="eprose">{task}</div>
+  <div class="elabel">Input</div>
+  <pre class="esample">{inp}</pre>
+  <div class="elabel">Output</div>
+  <pre class="esample">{out}</pre>
+</article>"""
+
+
+def build_export_body(by_level: dict[str, list[dict]]) -> str:
+    parts: list[str] = []
+    for level in LEVELS:
+        items = sorted(by_level.get(level, []), key=bank_sort_key)
+        if not items:
+            continue
+        parts.append(f"<h2>{html.escape(level)}</h2>")
+        parts.extend(render_export_question(q) for q in items)
+    return "".join(parts)
+
+
 def render_extra_view(
     view_id: str,
     title: str,
@@ -218,6 +256,8 @@ def main() -> None:
         '<button type="button" class="tab tab-marked" data-view="marked">'
         f"{MARK_ICON}<span>Marked (<span id=\"marked-count\">0</span>)</span></button>"
     )
+
+    export_body = build_export_body(by_level)
 
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -337,7 +377,8 @@ def main() -> None:
       gap: 8px;
       margin: 0 0 4px;
     }}
-    .theme-toggle {{
+    .theme-toggle,
+    .export-btn {{
       display: inline-flex;
       align-items: center;
       gap: 8px;
@@ -764,6 +805,7 @@ def main() -> None:
       .copy,
       .copy-marked,
       .theme-toggle,
+      .export-btn,
       .topbar,
       .marked-toolbar,
       .comment-wrap,
@@ -794,6 +836,7 @@ def main() -> None:
 </head>
 <body>
   <div class="topbar">
+    <button type="button" class="export-btn" id="export-btn" aria-label="Export active questions">Export</button>
     <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
       <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5V2m0 20v-2.5M4.5 12H2m20 0h-2.5M6.3 6.3 4.5 4.5m13.2 13.2 1.8 1.8m0-15-1.8 1.8M6.3 17.7 4.5 19.5M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A7.5 7.5 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/></svg>
@@ -806,6 +849,7 @@ def main() -> None:
     {"".join(tabs)}
   </nav>
   {"".join(views)}
+  <template id="export-template">{export_body}</template>
   <section class="marked-view" id="view-marked" data-view="marked" hidden>
     <p class="view-summary">Marked questions</p>
     <div class="marked-toolbar">
@@ -825,6 +869,8 @@ def main() -> None:
     const copyMarkedBtn = document.getElementById("copy-marked");
     const themeToggle = document.getElementById("theme-toggle");
     const themeToggleLabel = document.getElementById("theme-toggle-label");
+    const exportBtn = document.getElementById("export-btn");
+    const exportTemplate = document.getElementById("export-template");
 
     function currentTheme() {{
       return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
@@ -843,6 +889,117 @@ def main() -> None:
     themeToggle.addEventListener("click", () => {{
       applyTheme(currentTheme() === "dark" ? "light" : "dark");
     }});
+
+    function openExport() {{
+      const bodyHtml = exportTemplate ? exportTemplate.innerHTML : "";
+      const win = window.open("", "_blank");
+      if (!win) {{
+        alert("Pop-up blocked. Allow pop-ups to export.");
+        return;
+      }}
+      win.document.write(`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Export</title>
+  <style>
+    @page {{ size: A4 portrait; margin: 12mm; }}
+    * {{ box-sizing: border-box; }}
+    body {{
+      margin: 0;
+      padding: 16px;
+      color: #111;
+      background: #fff;
+      font: 15px/1.5 Georgia, "Times New Roman", Times, serif;
+    }}
+    .toolbar {{
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      padding: 8px 0 12px;
+      background: #fff;
+    }}
+    .toolbar button {{
+      min-height: 40px;
+      padding: 8px 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #f7f7f7;
+      font: 600 0.9rem "Segoe UI", Tahoma, sans-serif;
+      cursor: pointer;
+    }}
+    h2 {{
+      margin: 20px 0 10px;
+      font: 700 1.15rem "Segoe UI", Tahoma, sans-serif;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 4px;
+      page-break-after: avoid;
+    }}
+    h2:first-of-type {{ margin-top: 0; }}
+    .eq {{
+      break-inside: avoid;
+      page-break-inside: avoid;
+      margin: 0 0 14px;
+      padding: 0 0 12px;
+      border-bottom: 1px solid #e5e5e5;
+    }}
+    .eq h3 {{
+      margin: 0 0 8px;
+      font: 700 1rem Consolas, "Courier New", monospace;
+    }}
+    .eid {{
+      margin-left: 8px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: #555;
+    }}
+    .elabel {{
+      margin: 8px 0 4px;
+      font: 700 0.72rem "Segoe UI", Tahoma, sans-serif;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #555;
+    }}
+    .eprose {{
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }}
+    .eprose code {{
+      font-family: Consolas, "Courier New", monospace;
+      font-weight: 700;
+      font-size: 0.95em;
+    }}
+    .esample {{
+      margin: 0;
+      padding: 8px 10px;
+      border: 1px solid #ddd;
+      background: #fafafa;
+      font: 0.9rem/1.45 Consolas, "Courier New", monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }}
+    @media print {{
+      .toolbar {{ display: none !important; }}
+      body {{ padding: 0; }}
+      .eq {{ border-bottom-color: #ccc; }}
+    }}
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+  ${{bodyHtml}}
+</body>
+</html>`);
+      win.document.close();
+    }}
+
+    exportBtn.addEventListener("click", openExport);
 
     function loadMarks() {{
       try {{
