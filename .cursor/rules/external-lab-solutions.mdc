@@ -1,0 +1,29 @@
+---
+description: Conventions for the private External Lab solutions builder and specs
+globs: .faculty/eval-tasks/2026_27_PP_ExternalLab/**
+alwaysApply: false
+---
+
+# External Lab Solutions
+
+Read `.faculty/eval-tasks/2026_27_PP_ExternalLab/_SOLUTIONS_README.md` first.
+
+- Solutions are PRIVATE: never commit `external_lab_solutions.html`, `_build_easy_solutions.py`,
+  `_*_specs.py`, `_question_titles.py` or `_solutions_meta.json` to this repo. Never `git add -f` them.
+- Edit specs, then regenerate with `python _build_easy_solutions.py`; never hand-edit the HTML.
+- Keep existing bank IDs. Every question: 2 sample + 4 hidden test cases, short title.
+- Pattern solutions use nested `for` loops with `rows`, `columns`, `row_loop_var`, `col_loop_var`,
+  and a trailing space after every character:
+
+```python
+rows = int(input())
+for row_loop_var in range(1, rows + 1):
+    columns = row_loop_var
+    for col_loop_var in range(1, columns + 1):
+        print("*", end=" ")
+    print()
+```
+
+- Pattern Output format shows spaces as `·` (`show_spaces: True`); example output and test cases keep real spaces.
+- Copied text must not contain backticks.
+- If in doubt, ask the faculty one question at a time; do not invent data.
